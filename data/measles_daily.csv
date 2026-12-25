@@ -1,0 +1,2598 @@
+location_name,location_id,location_type,date,outcome_type,value,FIPS
+"Adair, Missouri",29001,county,2026-11-19,case_lab-confirmed,1,29001
+"Adair, Missouri",29001,county,2026-12-03,case_lab-confirmed,1,29001
+"Adams, Colorado",8001,county,2025-08-13,case_lab-confirmed,1,
+"Adams, Colorado",8001,county,2025-08-15,case_lab-confirmed,2,
+"Adams, Colorado",8001,county,2025-08-28,case_lab-confirmed,1,
+"Adams, Colorado",8001,county,2026-03-06,case_lab-confirmed,5,
+"Adams, Indiana",18001,county,2026-09-25,case_lab-confirmed,2,18001
+"Adams, Indiana",18001,county,2026-10-02,case_lab-confirmed,1,18001
+"Adams, Indiana",18001,county,2026-10-09,case_lab-confirmed,1,18001
+"Adams, Indiana",18001,county,2026-10-16,case_lab-confirmed,4,18001
+"Adams, Indiana",18001,county,2026-10-22,case_lab-confirmed,2,18001
+"Adams, Indiana",18001,county,2026-10-30,case_lab-confirmed,7,18001
+"Adams, Indiana",18001,county,2026-11-06,case_lab-confirmed,1,18001
+"Adams, Indiana",18001,county,2026-11-12,case_lab-confirmed,2,18001
+"Adams, Indiana",18001,county,2026-11-24,case_lab-confirmed,11,18001
+"Adams, Indiana",18001,county,2026-12-02,case_lab-confirmed,27,18001
+"Adams, Indiana",18001,county,2026-12-04,case_lab-confirmed,5,18001
+"Adams, Indiana",18001,county,2026-12-07,case_lab-confirmed,2,18001
+"Adams, Indiana",18001,county,2026-12-09,case_lab-confirmed,1,18001
+"Adams, Indiana",18001,county,2026-12-11,case_lab-confirmed,2,18001
+"Adams, Indiana",18001,county,2026-12-16,case_lab-confirmed,10,18001
+"Adams, Indiana",18001,county,2026-12-18,case_lab-confirmed,6,18001
+"Adams, Pennsylvania",42001,county,2026-08-31,case_lab-confirmed,1,42001
+"Adams, Pennsylvania",42001,county,2026-12-14,case_lab-confirmed,1,42001
+"Adams, Pennsylvania",42001,county,2026-12-18,case_lab-confirmed,1,42001
+"Alachua, Florida",12001,county,2026-01-25,case_lab-confirmed,1,12001
+"Alachua, Florida",12001,county,2026-02-07,case_lab-confirmed,1,12001
+"Allegan, Michigan",26005,county,2025-06-06,case_lab-confirmed,1,26005
+"Allegany, New York",36003,county,2026-08-06,case_lab-confirmed,1,36003
+"Allegany, New York",36003,county,2026-08-12,case_lab-confirmed,1,36003
+"Allegany, New York",36003,county,2026-08-18,case_lab-confirmed,1,36003
+"Allegany, New York",36003,county,2026-09-01,case_lab-confirmed,2,36003
+"Allegany, New York",36003,county,2026-09-19,case_lab-confirmed,1,36003
+"Allegany, New York",36003,county,2026-12-12,case_lab-confirmed,1,36003
+"Allegheny, Pennsylvania",42003,county,2026-10-09,case_lab-confirmed,2,42003
+"Allen, Indiana",18003,county,2025-04-07,case_lab-confirmed,1,18003
+"Allen, Indiana",18003,county,2025-04-09,case_lab-confirmed,5,18003
+"Allen, Indiana",18003,county,2025-04-23,case_lab-confirmed,2,18003
+"Allen, Indiana",18003,county,2026-09-25,case_lab-confirmed,1,18003
+"Allen, Indiana",18003,county,2026-10-16,case_lab-confirmed,1,18003
+"Allen, Indiana",18003,county,2026-10-30,case_lab-confirmed,3,18003
+"Allen, Indiana",18003,county,2026-11-06,case_lab-confirmed,3,18003
+"Allen, Indiana",18003,county,2026-11-24,case_lab-confirmed,11,18003
+"Allen, Indiana",18003,county,2026-12-02,case_lab-confirmed,31,18003
+"Allen, Indiana",18003,county,2026-12-04,case_lab-confirmed,7,18003
+"Allen, Indiana",18003,county,2026-12-07,case_lab-confirmed,1,18003
+"Allen, Indiana",18003,county,2026-12-08,case_lab-confirmed,2,18003
+"Allen, Indiana",18003,county,2026-12-09,case_lab-confirmed,1,18003
+"Allen, Indiana",18003,county,2026-12-10,case_lab-confirmed,3,18003
+"Allen, Indiana",18003,county,2026-12-11,case_lab-confirmed,3,18003
+"Allen, Indiana",18003,county,2026-12-15,case_lab-confirmed,7,18003
+"Allen, Indiana",18003,county,2026-12-18,case_lab-confirmed,2,18003
+"Allen, Kentucky",21003,county,2026-11-06,case_lab-confirmed,1,21003
+"Allen, Kentucky",21003,county,2026-11-13,case_lab-confirmed,1,21003
+"Allen, Ohio",39003,county,2025-03-14,case_lab-confirmed,1,39003
+"Allen, Ohio",39003,county,2026-12-10,case_lab-confirmed,1,39003
+"Anchorage, Alaska",2020,county,2025-01-16,case_lab-confirmed,1,
+"Anchorage, Alaska",2020,county,2025-05-22,case_lab-confirmed,1,
+"Anchorage, Alaska",2020,county,2025-10-16,case_lab-confirmed,1,
+"Andrews, Texas",48003,county,2025-03-20,case_lab-confirmed,1,48003
+"Andrews, Texas",48003,county,2025-04-15,case_lab-confirmed,1,48003
+"Andrews, Texas",48003,county,2025-04-25,case_lab-confirmed,1,48003
+"Anne Arundel, Maryland",24003,county,2026-04-24,case_lab-confirmed,2,24003
+"Anoka, Minnesota",27003,county,2026-10-15,case_lab-confirmed,6,27003
+"Arapahoe, Colorado",8005,county,2025-05-13,case_lab-confirmed,1,
+"Arapahoe, Colorado",8005,county,2025-05-28,case_lab-confirmed,1,
+"Arapahoe, Colorado",8005,county,2025-05-30,case_lab-confirmed,1,
+"Arapahoe, Colorado",8005,county,2025-06-02,case_lab-confirmed,1,
+"Arapahoe, Colorado",8005,county,2025-06-09,case_lab-confirmed,1,
+"Arapahoe, Colorado",8005,county,2026-02-09,case_lab-confirmed,1,
+"Archuleta, Colorado",8007,county,2025-04-09,case_lab-confirmed,1,
+"Armstrong, Pennsylvania",42005,county,2026-09-04,case_lab-confirmed,1,42005
+"Armstrong, Pennsylvania",42005,county,2026-09-23,case_lab-confirmed,1,42005
+"Armstrong, Pennsylvania",42005,county,2026-10-16,case_lab-confirmed,1,42005
+"Armstrong, Pennsylvania",42005,county,2026-11-06,case_lab-confirmed,1,42005
+"Armstrong, Pennsylvania",42005,county,2026-12-11,case_lab-confirmed,2,42005
+"Ashland, Ohio",39005,county,2026-09-29,case_lab-confirmed,1,39005
+"Ashland, Ohio",39005,county,2026-11-04,case_lab-confirmed,7,39005
+"Ashland, Ohio",39005,county,2026-11-24,case_lab-confirmed,5,39005
+"Ashland, Ohio",39005,county,2026-12-02,case_lab-confirmed,2,39005
+"Ashland, Ohio",39005,county,2026-12-10,case_lab-confirmed,1,39005
+"Ashtabula, Ohio",39007,county,2025-02-24,case_lab-confirmed,1,39007
+"Ashtabula, Ohio",39007,county,2025-02-25,case_lab-confirmed,1,39007
+"Ashtabula, Ohio",39007,county,2025-03-07,case_lab-confirmed,1,39007
+"Ashtabula, Ohio",39007,county,2025-03-08,case_lab-confirmed,1,39007
+"Ashtabula, Ohio",39007,county,2025-03-09,case_lab-confirmed,6,39007
+"Ashtabula, Ohio",39007,county,2025-04-01,case_lab-confirmed,1,39007
+"Ashtabula, Ohio",39007,county,2025-04-11,case_lab-confirmed,3,39007
+"Ashtabula, Ohio",39007,county,2025-04-12,case_lab-confirmed,2,39007
+"Ashtabula, Ohio",39007,county,2026-07-13,case_lab-confirmed,1,39007
+"Ashtabula, Ohio",39007,county,2026-07-15,case_lab-confirmed,1,39007
+"Ashtabula, Ohio",39007,county,2026-07-26,case_lab-confirmed,2,39007
+"Ashtabula, Ohio",39007,county,2026-07-27,case_lab-confirmed,2,39007
+"Ashtabula, Ohio",39007,county,2026-07-28,case_lab-confirmed,1,39007
+"Ashtabula, Ohio",39007,county,2026-08-14,case_lab-confirmed,10,39007
+"Ashtabula, Ohio",39007,county,2026-08-21,case_lab-confirmed,7,39007
+"Ashtabula, Ohio",39007,county,2026-09-04,case_lab-confirmed,3,39007
+"Ashtabula, Ohio",39007,county,2026-09-08,case_lab-confirmed,3,39007
+"Ashtabula, Ohio",39007,county,2026-09-15,case_lab-confirmed,2,39007
+"Ashtabula, Ohio",39007,county,2026-10-07,case_lab-confirmed,9,39007
+"Ashtabula, Ohio",39007,county,2026-10-13,case_lab-confirmed,3,39007
+"Ashtabula, Ohio",39007,county,2026-10-28,case_lab-confirmed,3,39007
+"Ashtabula, Ohio",39007,county,2026-11-10,case_lab-confirmed,6,39007
+"Ashtabula, Ohio",39007,county,2026-11-18,case_lab-confirmed,5,39007
+"Ashtabula, Ohio",39007,county,2026-12-02,case_lab-confirmed,8,39007
+"Ashtabula, Ohio",39007,county,2026-12-17,case_lab-confirmed,12,39007
+"Atascosa, Texas",48013,county,2025-04-25,case_lab-confirmed,1,48013
+"Bailey, Texas",48017,county,2025-04-23,case_lab-confirmed,2,48017
+"Baltimore City, Maryland",24510,county,2026-11-30,case_lab-confirmed,3,24510
+"Baltimore, Maryland",24005,county,2026-04-19,case_lab-confirmed,1,24005
+"Bandera, Texas",48019,county,2026-03-11,case_lab-confirmed,5,48019
+"Barbour, West Virginia",54001,county,2026-07-28,case_lab-confirmed,1,54001
+"Barren, Kentucky",21009,county,2026-09-04,case_lab-confirmed,5,21009
+"Barren, Kentucky",21009,county,2026-12-15,case_lab-confirmed,1,21009
+"Barron, Wisconsin",55005,county,2026-11-13,case_lab-confirmed,1,55005
+"Barron, Wisconsin",55005,county,2026-12-04,case_lab-confirmed,17,55005
+"Barron, Wisconsin",55005,county,2026-12-11,case_lab-confirmed,4,55005
+"Barron, Wisconsin",55005,county,2026-12-18,case_lab-confirmed,16,55005
+"Bath, Kentucky",21011,county,2026-10-16,case_lab-confirmed,1,21011
+"Bath, Kentucky",21011,county,2026-10-23,case_lab-confirmed,13,21011
+"Bath, Kentucky",21011,county,2026-10-30,case_lab-confirmed,1,21011
+"Bath, Kentucky",21011,county,2026-11-13,case_lab-confirmed,5,21011
+"Bath, Kentucky",21011,county,2026-11-20,case_lab-confirmed,3,21011
+"Bath, Kentucky",21011,county,2026-12-01,case_lab-confirmed,5,21011
+"Bath, Kentucky",21011,county,2026-12-04,case_lab-confirmed,2,21011
+"Bath, Kentucky",21011,county,2026-12-11,case_lab-confirmed,11,21011
+"Bath, Kentucky",21011,county,2026-12-18,case_lab-confirmed,3,21011
+"Bear River, Utah",0,county,2025-09-22,case_lab-confirmed,1,
+"Bear River, Utah",0,county,2025-09-25,case_lab-confirmed,3,
+"Bear River, Utah",0,county,2026-02-24,case_lab-confirmed,1,
+"Bear River, Utah",0,county,2026-03-03,case_lab-confirmed,2,
+"Bear River, Utah",0,county,2026-03-10,case_lab-confirmed,3,
+"Bear River, Utah",0,county,2026-03-17,case_lab-confirmed,1,
+"Bear River, Utah",0,county,2026-03-24,case_lab-confirmed,1,
+"Bear River, Utah",0,county,2026-03-31,case_lab-confirmed,1,
+"Bear River, Utah",0,county,2026-05-19,case_lab-confirmed,1,
+"Beaufort, South Carolina",45013,county,2026-06-11,case_lab-confirmed,1,45013
+"Bedford, Pennsylvania",42009,county,2026-07-31,case_lab-confirmed,1,42009
+"Bedford, Pennsylvania",42009,county,2026-08-21,case_lab-confirmed,1,42009
+"Bedford, Pennsylvania",42009,county,2026-12-14,case_lab-confirmed,1,42009
+"Bell, Texas",48027,county,2025-06-17,case_lab-confirmed,1,48027
+"Benton, Arkansas",5007,county,2025-06-16,case_lab-confirmed,1,
+"Benton, Missouri",29015,county,2026-10-16,case_lab-confirmed,3,29015
+"Benton, Missouri",29015,county,2026-10-20,case_lab-confirmed,4,29015
+"Bergen, New Jersey",34003,county,2025-02-14,case_lab-confirmed,1,34003
+"Bergen, New Jersey",34003,county,2025-02-17,case_lab-confirmed,2,34003
+"Bergen, New Jersey",34003,county,2025-09-03,case_lab-confirmed,1,34003
+"Berks, Pennsylvania",42011,county,2026-06-05,case_lab-confirmed,1,42011
+"Berks, Pennsylvania",42011,county,2026-06-26,case_lab-confirmed,1,42011
+"Berks, Pennsylvania",42011,county,2026-07-10,case_lab-confirmed,1,42011
+"Berks, Pennsylvania",42011,county,2026-07-22,case_lab-confirmed,1,42011
+"Berks, Pennsylvania",42011,county,2026-09-25,case_lab-confirmed,1,42011
+"Berks, Pennsylvania",42011,county,2026-10-02,case_lab-confirmed,1,42011
+"Berks, Pennsylvania",42011,county,2026-10-16,case_lab-confirmed,1,42011
+"Berks, Pennsylvania",42011,county,2026-11-13,case_lab-confirmed,1,42011
+"Berks, Pennsylvania",42011,county,2026-11-20,case_lab-confirmed,2,42011
+"Berks, Pennsylvania",42011,county,2026-12-09,case_lab-confirmed,1,42011
+"Berrien, Michigan",26021,county,2026-12-02,case_lab-confirmed,1,26021
+"Berrien, Michigan",26021,county,2026-12-03,case_lab-confirmed,1,26021
+"Berrien, Michigan",26021,county,2026-12-17,case_lab-confirmed,1,26021
+"Bexar, Texas",48029,county,2025-07-01,case_lab-confirmed,1,48029
+"Bexar, Texas",48029,county,2025-08-12,case_lab-confirmed,1,48029
+"Bexar, Texas",48029,county,2026-03-13,case_lab-confirmed,1,48029
+"Blair, Pennsylvania",42013,county,2026-10-16,case_lab-confirmed,1,42013
+"Blair, Pennsylvania",42013,county,2026-10-28,case_lab-confirmed,1,42013
+"Blair, Pennsylvania",42013,county,2026-11-06,case_lab-confirmed,1,42013
+"Blair, Pennsylvania",42013,county,2026-11-23,case_lab-confirmed,1,42013
+"Blair, Pennsylvania",42013,county,2026-11-25,case_lab-confirmed,2,42013
+"Blair, Pennsylvania",42013,county,2026-12-02,case_lab-confirmed,3,42013
+"Blair, Pennsylvania",42013,county,2026-12-04,case_lab-confirmed,1,42013
+"Blair, Pennsylvania",42013,county,2026-12-09,case_lab-confirmed,2,42013
+"Bonner, Idaho",16017,county,2025-08-20,case_lab-confirmed,1,16017
+"Bonneville, Idaho",16019,county,2025-08-07,case_lab-confirmed,2,16019
+"Bonneville, Idaho",16019,county,2025-09-13,case_lab-confirmed,3,16019
+"Boone, Missouri",29019,county,2026-10-16,case_lab-confirmed,1,29019
+"Borden, Texas",48033,county,2025-04-08,case_lab-confirmed,1,48033
+"Boulder, Colorado",8013,county,2025-06-13,case_lab-confirmed,1,
+"Boundary, Idaho",16021,county,2025-10-21,case_lab-confirmed,1,16021
+"Boundary, Idaho",16021,county,2025-10-23,case_lab-confirmed,1,16021
+"Boundary, Idaho",16021,county,2025-11-01,case_lab-confirmed,1,16021
+"Boundary, Idaho",16021,county,2025-11-02,case_lab-confirmed,1,16021
+"Boundary, Idaho",16021,county,2025-11-07,case_lab-confirmed,2,16021
+"Bradford, Pennsylvania",42015,county,2026-09-16,case_lab-confirmed,1,42015
+"Branch, Michigan",26023,county,2026-12-17,case_lab-confirmed,5,26023
+"Brazoria, Texas",48039,county,2025-04-18,case_lab-confirmed,1,48039
+"Brewster, Texas",48043,county,2025-05-23,case_lab-confirmed,1,48043
+"Brookings, South Dakota",46011,county,2026-02-21,case_lab-confirmed,1,46011
+"Brookings, South Dakota",46011,county,2026-05-30,case_lab-confirmed,2,46011
+"Broomfield, Colorado",8014,county,2026-03-06,case_lab-confirmed,1,
+"Broomfield, Colorado",8014,county,2026-03-12,case_lab-confirmed,2,
+"Broomfield, Colorado",8014,county,2026-03-18,case_lab-confirmed,1,
+"Broomfield, Colorado",8014,county,2026-09-15,case_lab-confirmed,1,
+"Broward, Florida",12011,county,2025-04-22,case_lab-confirmed,1,12011
+"Broward, Florida",12011,county,2025-08-16,case_lab-confirmed,1,12011
+"Broward, Florida",12011,county,2026-01-25,case_lab-confirmed,1,12011
+"Broward, Florida",12011,county,2026-02-21,case_lab-confirmed,1,12011
+"Broward, Florida",12011,county,2026-03-14,case_lab-confirmed,1,12011
+"Broward, Florida",12011,county,2026-04-25,case_lab-confirmed,2,12011
+"Broward, Florida",12011,county,2026-11-07,case_lab-confirmed,1,12011
+"Brown, South Dakota",46013,county,2026-03-14,case_lab-confirmed,1,46013
+"Brown, Texas",48049,county,2025-04-04,case_lab-confirmed,1,48049
+"Bryan, Georgia",13029,county,2026-02-22,case_lab-confirmed,1,13029
+"Bucks, Pennsylvania",42017,county,2025-03-27,case_lab-confirmed,1,42017
+"Bucks, Pennsylvania",42017,county,2026-11-20,case_lab-confirmed,1,42017
+"Buffalo, Wisconsin",55011,county,2026-11-06,case_lab-confirmed,1,55011
+"Buffalo, Wisconsin",55011,county,2026-11-17,case_lab-confirmed,1,55011
+"Buncombe, North Carolina",37021,county,2026-01-06,case_lab-confirmed,3,37021
+"Buncombe, North Carolina",37021,county,2026-01-15,case_lab-confirmed,2,37021
+"Buncombe, North Carolina",37021,county,2026-01-23,case_lab-confirmed,1,37021
+"Buncombe, North Carolina",37021,county,2026-02-12,case_lab-confirmed,1,37021
+"Burke, North Carolina",37023,county,2026-03-06,case_lab-confirmed,1,37023
+"Burke, North Dakota",38013,county,2025-05-27,case_lab-confirmed,1,38013
+"Burnett, Wisconsin",55013,county,2026-12-08,case_lab-confirmed,1,55013
+"Burnett, Wisconsin",55013,county,2026-12-11,case_lab-confirmed,1,55013
+"Burnett, Wisconsin",55013,county,2026-12-18,case_lab-confirmed,6,55013
+"Butler, Pennsylvania",42019,county,2026-11-06,case_lab-confirmed,5,42019
+"Butte, South Dakota",46019,county,2025-11-29,case_lab-confirmed,1,46019
+"Butte, South Dakota",46019,county,2025-12-17,case_lab-confirmed,2,46019
+"Butte, South Dakota",46019,county,2025-12-24,case_lab-confirmed,1,46019
+"Cabarrus, North Carolina",37025,county,2026-01-23,case_lab-confirmed,2,37025
+"Caldwell, Kentucky",21033,county,2026-08-21,case_lab-confirmed,1,21033
+"Caldwell, Kentucky",21033,county,2026-09-04,case_lab-confirmed,1,21033
+"Caldwell, Kentucky",21033,county,2026-10-09,case_lab-confirmed,1,21033
+"Caldwell, Kentucky",21033,county,2026-10-16,case_lab-confirmed,3,21033
+"Caldwell, Kentucky",21033,county,2026-10-23,case_lab-confirmed,1,21033
+"Calhoun, Michigan",26025,county,2026-11-25,case_lab-confirmed,2,26025
+"Calhoun, Michigan",26025,county,2026-12-03,case_lab-confirmed,1,26025
+"Cambria, Pennsylvania",42021,county,2026-09-04,case_lab-confirmed,1,42021
+"Cambria, Pennsylvania",42021,county,2026-10-16,case_lab-confirmed,1,42021
+"Cambria, Pennsylvania",42021,county,2026-10-28,case_lab-confirmed,4,42021
+"Carbon, Montana",30009,county,2026-11-12,case_lab-confirmed,2,30009
+"Carbon, Wyoming",56007,county,2025-07-22,case_lab-confirmed,1,56007
+"Carbon, Wyoming",56007,county,2025-08-02,case_lab-confirmed,4,56007
+"Carbon, Wyoming",56007,county,2025-08-15,case_lab-confirmed,1,56007
+"Carbon, Wyoming",56007,county,2025-08-26,case_lab-confirmed,1,56007
+"Carroll, Kentucky",21041,county,2026-09-25,case_lab-confirmed,5,21041
+"Carroll, Maryland",24013,county,2026-07-15,case_lab-confirmed,5,24013
+"Carroll, Maryland",24013,county,2026-07-23,case_lab-confirmed,1,24013
+"Carroll, Maryland",24013,county,2026-08-24,case_lab-confirmed,2,24013
+"Carson, Texas",48065,county,2025-05-13,case_lab-confirmed,1,48065
+"Cascade, Montana",30013,county,2025-07-16,case_lab-confirmed,1,30013
+"Cass, North Dakota",38017,county,2025-05-01,case_lab-confirmed,1,38017
+"Cass, North Dakota",38017,county,2025-05-06,case_lab-confirmed,2,38017
+"Cass, North Dakota",38017,county,2025-05-12,case_lab-confirmed,1,38017
+"Cass, North Dakota",38017,county,2025-05-14,case_lab-confirmed,1,38017
+"Cass, North Dakota",38017,county,2025-05-15,case_lab-confirmed,1,38017
+"Cass, North Dakota",38017,county,2025-05-17,case_lab-confirmed,1,38017
+"Cass, North Dakota",38017,county,2026-05-14,case_lab-confirmed,1,38017
+"Cattaraugus, New York",36009,county,2026-10-31,case_lab-confirmed,2,36009
+"Cattaraugus, New York",36009,county,2026-11-14,case_lab-confirmed,3,36009
+"Cattaraugus, New York",36009,county,2026-12-05,case_lab-confirmed,1,36009
+"Cayuga, New York",36011,county,2026-09-08,case_lab-confirmed,1,36011
+"Cayuga, New York",36011,county,2026-10-17,case_lab-confirmed,1,36011
+"Cayuga, New York",36011,county,2026-10-24,case_lab-confirmed,1,36011
+"Cayuga, New York",36011,county,2026-11-07,case_lab-confirmed,2,36011
+"Cayuga, New York",36011,county,2026-11-14,case_lab-confirmed,1,36011
+"Cayuga, New York",36011,county,2026-11-21,case_lab-confirmed,1,36011
+"Cecil, Maryland",24015,county,2026-08-07,case_lab-confirmed,4,24015
+"Cecil, Maryland",24015,county,2026-08-24,case_lab-confirmed,1,24015
+"Cecil, Maryland",24015,county,2026-11-30,case_lab-confirmed,8,24015
+"Cedar, Missouri",29039,county,2025-06-23,case_lab-confirmed,1,29039
+"Cedar, Missouri",29039,county,2025-07-01,case_lab-confirmed,1,29039
+"Cedar, Missouri",29039,county,2025-07-03,case_lab-confirmed,3,29039
+"Central Region, Virginia",0,county,2025-12-24,case_lab-confirmed,1,
+"Central Region, Virginia",0,county,2026-01-06,case_lab-confirmed,1,
+"Central Region, Virginia",0,county,2026-05-13,case_lab-confirmed,12,
+"Central Region, Virginia",0,county,2026-05-20,case_lab-confirmed,5,
+"Central Region, Virginia",0,county,2026-05-28,case_lab-confirmed,24,
+"Central Region, Virginia",0,county,2026-06-02,case_lab-confirmed,27,
+"Central Region, Virginia",0,county,2026-06-11,case_lab-confirmed,20,
+"Central Region, Virginia",0,county,2026-06-18,case_lab-confirmed,18,
+"Central Region, Virginia",0,county,2026-07-02,case_lab-confirmed,16,
+"Central Region, Virginia",0,county,2026-07-09,case_lab-confirmed,32,
+"Central Region, Virginia",0,county,2026-11-05,case_lab-confirmed,3,
+"Central Region, Virginia",0,county,2026-11-12,case_lab-confirmed,2,
+"Central Region, Virginia",0,county,2026-11-19,case_lab-confirmed,35,
+"Central Region, Virginia",0,county,2026-11-24,case_lab-confirmed,8,
+"Central Region, Virginia",0,county,2026-12-01,case_lab-confirmed,2,
+"Central Region, Virginia",0,county,2026-12-10,case_lab-confirmed,7,
+"Central Region, Virginia",0,county,2026-12-15,case_lab-confirmed,2,
+"Central, Iowa",19,county,2025-05-23,case_lab-confirmed,1,
+"Central, Iowa",19,county,2025-12-16,case_lab-confirmed,1,
+"Central, Utah",0,county,2025-11-18,case_lab-confirmed,2,
+"Central, Utah",0,county,2025-12-16,case_lab-confirmed,1,
+"Central, Utah",0,county,2026-01-06,case_lab-confirmed,2,
+"Central, Utah",0,county,2026-02-17,case_lab-confirmed,1,
+"Central, Utah",0,county,2026-02-24,case_lab-confirmed,3,
+"Central, Utah",0,county,2026-03-03,case_lab-confirmed,14,
+"Central, Utah",0,county,2026-03-10,case_lab-confirmed,5,
+"Central, Utah",0,county,2026-03-17,case_lab-confirmed,1,
+"Central, Utah",0,county,2026-03-24,case_lab-confirmed,7,
+"Central, Utah",0,county,2026-03-31,case_lab-confirmed,10,
+"Central, Utah",0,county,2026-04-07,case_lab-confirmed,4,
+"Central, Utah",0,county,2026-04-21,case_lab-confirmed,2,
+"Central, Utah",0,county,2026-04-28,case_lab-confirmed,13,
+"Central, Utah",0,county,2026-05-05,case_lab-confirmed,5,
+"Central, Utah",0,county,2026-05-12,case_lab-confirmed,13,
+"Central, Utah",0,county,2026-05-19,case_lab-confirmed,4,
+"Central, Utah",0,county,2026-06-02,case_lab-confirmed,1,
+"Central, Utah",0,county,2026-06-09,case_lab-confirmed,1,
+"Central, Utah",0,county,2026-06-16,case_lab-confirmed,8,
+"Central, Utah",0,county,2026-06-23,case_lab-confirmed,8,
+"Central, Utah",0,county,2026-06-30,case_lab-confirmed,1,
+"Central, Utah",0,county,2026-07-21,case_lab-confirmed,2,
+"Central, Utah",0,county,2026-08-04,case_lab-confirmed,2,
+"Central, Utah",0,county,2026-08-11,case_lab-confirmed,1,
+"Central, Utah",0,county,2026-09-22,case_lab-confirmed,9,
+"Central, Utah",0,county,2026-11-03,case_lab-confirmed,1,
+"Centre, Pennsylvania",42027,county,2026-08-07,case_lab-confirmed,2,42027
+"Centre, Pennsylvania",42027,county,2026-08-14,case_lab-confirmed,4,42027
+"Centre, Pennsylvania",42027,county,2026-08-21,case_lab-confirmed,7,42027
+"Centre, Pennsylvania",42027,county,2026-08-28,case_lab-confirmed,2,42027
+"Centre, Pennsylvania",42027,county,2026-09-04,case_lab-confirmed,2,42027
+"Centre, Pennsylvania",42027,county,2026-09-11,case_lab-confirmed,1,42027
+"Centre, Pennsylvania",42027,county,2026-09-18,case_lab-confirmed,1,42027
+"Centre, Pennsylvania",42027,county,2026-10-02,case_lab-confirmed,2,42027
+"Centre, Pennsylvania",42027,county,2026-10-09,case_lab-confirmed,7,42027
+"Centre, Pennsylvania",42027,county,2026-10-16,case_lab-confirmed,4,42027
+"Centre, Pennsylvania",42027,county,2026-10-21,case_lab-confirmed,5,42027
+"Centre, Pennsylvania",42027,county,2026-10-28,case_lab-confirmed,4,42027
+"Centre, Pennsylvania",42027,county,2026-11-13,case_lab-confirmed,2,42027
+"Centre, Pennsylvania",42027,county,2026-11-20,case_lab-confirmed,7,42027
+"Centre, Pennsylvania",42027,county,2026-12-02,case_lab-confirmed,8,42027
+"Centre, Pennsylvania",42027,county,2026-12-04,case_lab-confirmed,1,42027
+"Centre, Pennsylvania",42027,county,2026-12-11,case_lab-confirmed,2,42027
+"Centre, Pennsylvania",42027,county,2026-12-16,case_lab-confirmed,8,42027
+"Charles, Maryland",24017,county,2026-08-24,case_lab-confirmed,1,24017
+"Charles, Maryland",24017,county,2026-11-30,case_lab-confirmed,5,24017
+"Chautauqua, New York",36013,county,2026-08-31,case_lab-confirmed,1,36013
+"Chautauqua, New York",36013,county,2026-09-19,case_lab-confirmed,1,36013
+"Chautauqua, New York",36013,county,2026-09-26,case_lab-confirmed,1,36013
+"Chautauqua, New York",36013,county,2026-10-17,case_lab-confirmed,1,36013
+"Chautauqua, New York",36013,county,2026-10-24,case_lab-confirmed,2,36013
+"Chautauqua, New York",36013,county,2026-10-31,case_lab-confirmed,1,36013
+"Chautauqua, New York",36013,county,2026-11-07,case_lab-confirmed,1,36013
+"Chautauqua, New York",36013,county,2026-11-14,case_lab-confirmed,2,36013
+"Chautauqua, New York",36013,county,2026-11-21,case_lab-confirmed,2,36013
+"Chaves, New Mexico",35005,county,2025-04-08,case_lab-confirmed,1,35005
+"Chemung, New York",36015,county,2026-09-19,case_lab-confirmed,1,36015
+"Chenango, New York",36017,county,2026-09-19,case_lab-confirmed,1,36017
+"Chenango, New York",36017,county,2026-10-06,case_lab-confirmed,2,36017
+"Cherokee, South Carolina",45021,county,2026-03-19,case_lab-confirmed,36,45021
+"Chester, Pennsylvania",42029,county,2026-02-17,case_lab-confirmed,1,42029
+"Chester, Pennsylvania",42029,county,2026-07-01,case_lab-confirmed,2,42029
+"Chester, Pennsylvania",42029,county,2026-07-10,case_lab-confirmed,2,42029
+"Chester, Pennsylvania",42029,county,2026-07-17,case_lab-confirmed,2,42029
+"Chester, Pennsylvania",42029,county,2026-07-22,case_lab-confirmed,4,42029
+"Chester, Pennsylvania",42029,county,2026-07-31,case_lab-confirmed,8,42029
+"Chester, Pennsylvania",42029,county,2026-08-07,case_lab-confirmed,3,42029
+"Chester, Pennsylvania",42029,county,2026-08-14,case_lab-confirmed,15,42029
+"Chester, Pennsylvania",42029,county,2026-08-21,case_lab-confirmed,4,42029
+"Chester, Pennsylvania",42029,county,2026-08-28,case_lab-confirmed,2,42029
+"Chester, Pennsylvania",42029,county,2026-08-31,case_lab-confirmed,7,42029
+"Chester, Pennsylvania",42029,county,2026-09-04,case_lab-confirmed,6,42029
+"Chester, Pennsylvania",42029,county,2026-09-11,case_lab-confirmed,9,42029
+"Chester, Pennsylvania",42029,county,2026-09-18,case_lab-confirmed,7,42029
+"Chester, Pennsylvania",42029,county,2026-09-25,case_lab-confirmed,10,42029
+"Chester, Pennsylvania",42029,county,2026-10-02,case_lab-confirmed,1,42029
+"Chester, Pennsylvania",42029,county,2026-10-09,case_lab-confirmed,4,42029
+"Chester, Pennsylvania",42029,county,2026-10-16,case_lab-confirmed,4,42029
+"Chester, Pennsylvania",42029,county,2026-10-21,case_lab-confirmed,1,42029
+"Chester, Pennsylvania",42029,county,2026-10-28,case_lab-confirmed,1,42029
+"Chester, Pennsylvania",42029,county,2026-11-06,case_lab-confirmed,1,42029
+"Chester, Pennsylvania",42029,county,2026-11-13,case_lab-confirmed,2,42029
+"Chester, Pennsylvania",42029,county,2026-11-20,case_lab-confirmed,4,42029
+"Chester, Pennsylvania",42029,county,2026-11-23,case_lab-confirmed,1,42029
+"Chester, Pennsylvania",42029,county,2026-11-25,case_lab-confirmed,1,42029
+"Chester, Pennsylvania",42029,county,2026-12-02,case_lab-confirmed,12,42029
+"Chester, Pennsylvania",42029,county,2026-12-04,case_lab-confirmed,1,42029
+"Chester, Pennsylvania",42029,county,2026-12-16,case_lab-confirmed,12,42029
+"Chester, Pennsylvania",42029,county,2026-12-18,case_lab-confirmed,1,42029
+"Chippewa, Wisconsin",55017,county,2026-09-22,case_lab-confirmed,1,55017
+"Chippewa, Wisconsin",55017,county,2026-10-02,case_lab-confirmed,9,55017
+"Chippewa, Wisconsin",55017,county,2026-10-09,case_lab-confirmed,1,55017
+"Chippewa, Wisconsin",55017,county,2026-10-30,case_lab-confirmed,22,55017
+"Chippewa, Wisconsin",55017,county,2026-11-06,case_lab-confirmed,11,55017
+"Chippewa, Wisconsin",55017,county,2026-11-13,case_lab-confirmed,1,55017
+"Chippewa, Wisconsin",55017,county,2026-11-24,case_lab-confirmed,2,55017
+"Chippewa, Wisconsin",55017,county,2026-12-01,case_lab-confirmed,1,55017
+"Chippewa, Wisconsin",55017,county,2026-12-04,case_lab-confirmed,4,55017
+"Chippewa, Wisconsin",55017,county,2026-12-08,case_lab-confirmed,1,55017
+"Chippewa, Wisconsin",55017,county,2026-12-11,case_lab-confirmed,4,55017
+"Chippewa, Wisconsin",55017,county,2026-12-18,case_lab-confirmed,1,55017
+"Christian, Kentucky",21047,county,2026-08-14,case_lab-confirmed,1,21047
+"Christian, Kentucky",21047,county,2026-08-21,case_lab-confirmed,9,21047
+"Christian, Kentucky",21047,county,2026-08-28,case_lab-confirmed,4,21047
+"Christian, Kentucky",21047,county,2026-09-11,case_lab-confirmed,4,21047
+"Christian, Kentucky",21047,county,2026-09-18,case_lab-confirmed,2,21047
+"Christian, Kentucky",21047,county,2026-09-25,case_lab-confirmed,7,21047
+"Christian, Kentucky",21047,county,2026-10-02,case_lab-confirmed,17,21047
+"Christian, Kentucky",21047,county,2026-10-16,case_lab-confirmed,7,21047
+"Christian, Kentucky",21047,county,2026-10-23,case_lab-confirmed,14,21047
+"Christian, Kentucky",21047,county,2026-11-06,case_lab-confirmed,3,21047
+"Christian, Kentucky",21047,county,2026-11-20,case_lab-confirmed,2,21047
+"Christian, Kentucky",21047,county,2026-11-24,case_lab-confirmed,1,21047
+"Christian, Kentucky",21047,county,2026-12-01,case_lab-confirmed,6,21047
+"Christian, Kentucky",21047,county,2026-12-04,case_lab-confirmed,5,21047
+"Christian, Kentucky",21047,county,2026-12-07,case_lab-confirmed,1,21047
+"Christian, Kentucky",21047,county,2026-12-18,case_lab-confirmed,6,21047
+"Christian, Missouri",29043,county,2026-11-05,case_lab-confirmed,1,29043
+"Clackamas, Oregon",41005,county,2026-01-16,case_lab-confirmed,1,41005
+"Clackamas, Oregon",41005,county,2026-02-26,case_lab-confirmed,1,41005
+"Clarion, Pennsylvania",42031,county,2026-08-07,case_lab-confirmed,1,42031
+"Clarion, Pennsylvania",42031,county,2026-08-14,case_lab-confirmed,1,42031
+"Clarion, Pennsylvania",42031,county,2026-09-04,case_lab-confirmed,3,42031
+"Clarion, Pennsylvania",42031,county,2026-09-18,case_lab-confirmed,1,42031
+"Clarion, Pennsylvania",42031,county,2026-09-25,case_lab-confirmed,2,42031
+"Clarion, Pennsylvania",42031,county,2026-10-02,case_lab-confirmed,1,42031
+"Clarion, Pennsylvania",42031,county,2026-10-09,case_lab-confirmed,1,42031
+"Clarion, Pennsylvania",42031,county,2026-10-16,case_lab-confirmed,2,42031
+"Clarion, Pennsylvania",42031,county,2026-10-21,case_lab-confirmed,4,42031
+"Clarion, Pennsylvania",42031,county,2026-10-28,case_lab-confirmed,6,42031
+"Clarion, Pennsylvania",42031,county,2026-11-06,case_lab-confirmed,3,42031
+"Clarion, Pennsylvania",42031,county,2026-11-13,case_lab-confirmed,1,42031
+"Clarion, Pennsylvania",42031,county,2026-11-20,case_lab-confirmed,1,42031
+"Clark, Indiana",18019,county,2026-11-06,case_lab-confirmed,1,18019
+"Clark, Indiana",18019,county,2026-11-17,case_lab-confirmed,2,18019
+"Clark, Nevada",32003,county,2025-11-07,case_lab-confirmed,1,32003
+"Clark, Washington",53011,county,2026-01-23,case_lab-confirmed,1,53011
+"Clark, Washington",53011,county,2026-02-03,case_lab-confirmed,6,53011
+"Clark, Washington",53011,county,2026-02-06,case_lab-confirmed,1,53011
+"Clark, Washington",53011,county,2026-07-22,case_lab-confirmed,1,53011
+"Clark, Washington",53011,county,2026-07-30,case_lab-confirmed,7,53011
+"Clark, Washington",53011,county,2026-08-13,case_lab-confirmed,2,53011
+"Clark, Washington",53011,county,2026-08-26,case_lab-confirmed,1,53011
+"Clark, Washington",53011,county,2026-09-24,case_lab-confirmed,2,53011
+"Clark, Wisconsin",55019,county,2026-11-13,case_lab-confirmed,4,55019
+"Clark, Wisconsin",55019,county,2026-11-17,case_lab-confirmed,1,55019
+"Clark, Wisconsin",55019,county,2026-11-24,case_lab-confirmed,6,55019
+"Clark, Wisconsin",55019,county,2026-12-01,case_lab-confirmed,8,55019
+"Clark, Wisconsin",55019,county,2026-12-04,case_lab-confirmed,6,55019
+"Clark, Wisconsin",55019,county,2026-12-08,case_lab-confirmed,14,55019
+"Clark, Wisconsin",55019,county,2026-12-11,case_lab-confirmed,23,55019
+"Clark, Wisconsin",55019,county,2026-12-15,case_lab-confirmed,2,55019
+"Clark, Wisconsin",55019,county,2026-12-18,case_lab-confirmed,5,55019
+"Clearfield, Pennsylvania",42033,county,2026-08-14,case_lab-confirmed,4,42033
+"Clearfield, Pennsylvania",42033,county,2026-08-21,case_lab-confirmed,4,42033
+"Clearfield, Pennsylvania",42033,county,2026-08-28,case_lab-confirmed,1,42033
+"Clearfield, Pennsylvania",42033,county,2026-08-31,case_lab-confirmed,1,42033
+"Clearfield, Pennsylvania",42033,county,2026-09-04,case_lab-confirmed,2,42033
+"Clearfield, Pennsylvania",42033,county,2026-09-11,case_lab-confirmed,4,42033
+"Clearfield, Pennsylvania",42033,county,2026-09-18,case_lab-confirmed,3,42033
+"Clearfield, Pennsylvania",42033,county,2026-09-25,case_lab-confirmed,7,42033
+"Clearfield, Pennsylvania",42033,county,2026-10-02,case_lab-confirmed,7,42033
+"Clearfield, Pennsylvania",42033,county,2026-10-09,case_lab-confirmed,13,42033
+"Clearfield, Pennsylvania",42033,county,2026-10-16,case_lab-confirmed,1,42033
+"Clearfield, Pennsylvania",42033,county,2026-10-21,case_lab-confirmed,1,42033
+"Clearfield, Pennsylvania",42033,county,2026-10-28,case_lab-confirmed,1,42033
+"Clearfield, Pennsylvania",42033,county,2026-11-06,case_lab-confirmed,2,42033
+"Clearwater, Minnesota",27029,county,2026-12-03,case_lab-confirmed,1,27029
+"Clinton, Pennsylvania",42035,county,2026-08-21,case_lab-confirmed,1,42035
+"Clinton, Pennsylvania",42035,county,2026-08-28,case_lab-confirmed,1,42035
+"Clinton, Pennsylvania",42035,county,2026-09-04,case_lab-confirmed,2,42035
+"Clinton, Pennsylvania",42035,county,2026-09-18,case_lab-confirmed,1,42035
+"Clinton, Pennsylvania",42035,county,2026-09-25,case_lab-confirmed,1,42035
+"Clinton, Pennsylvania",42035,county,2026-10-02,case_lab-confirmed,10,42035
+"Clinton, Pennsylvania",42035,county,2026-10-09,case_lab-confirmed,16,42035
+"Clinton, Pennsylvania",42035,county,2026-10-16,case_lab-confirmed,3,42035
+"Clinton, Pennsylvania",42035,county,2026-10-21,case_lab-confirmed,1,42035
+"Clinton, Pennsylvania",42035,county,2026-10-28,case_lab-confirmed,5,42035
+"Clinton, Pennsylvania",42035,county,2026-11-06,case_lab-confirmed,5,42035
+"Clinton, Pennsylvania",42035,county,2026-11-13,case_lab-confirmed,8,42035
+"Clinton, Pennsylvania",42035,county,2026-11-20,case_lab-confirmed,5,42035
+"Clinton, Pennsylvania",42035,county,2026-12-02,case_lab-confirmed,8,42035
+"Clinton, Pennsylvania",42035,county,2026-12-04,case_lab-confirmed,1,42035
+"Clinton, Pennsylvania",42035,county,2026-12-11,case_lab-confirmed,5,42035
+"Clinton, Pennsylvania",42035,county,2026-12-14,case_lab-confirmed,3,42035
+"Coastal Health District, Georgia",13,county,2026-01-12,case_lab-confirmed,1,
+"Cochran, Texas",48079,county,2025-03-18,case_lab-confirmed,7,48079
+"Cochran, Texas",48079,county,2025-03-20,case_lab-confirmed,1,48079
+"Cochran, Texas",48079,county,2025-04-04,case_lab-confirmed,1,48079
+"Cochran, Texas",48079,county,2025-04-08,case_lab-confirmed,1,48079
+"Cochran, Texas",48079,county,2025-04-11,case_lab-confirmed,1,48079
+"Cochran, Texas",48079,county,2025-04-15,case_lab-confirmed,1,48079
+"Cochran, Texas",48079,county,2025-04-25,case_lab-confirmed,2,48079
+"Coconino, Arizona",4005,county,2025-12-30,case_lab-confirmed,1,
+"Coconino, Arizona",4005,county,2026-03-24,case_lab-confirmed,1,
+"Coconino, Arizona",4005,county,2026-03-31,case_lab-confirmed,1,
+"Coconino, Arizona",4005,county,2026-04-21,case_lab-confirmed,2,
+"Coles, Illinois",17029,county,2026-11-12,case_lab-confirmed,2,17029
+"Collier, Florida",12021,county,2026-01-29,case_lab-confirmed,1,12021
+"Collier, Florida",12021,county,2026-01-31,case_lab-confirmed,3,12021
+"Collier, Florida",12021,county,2026-02-07,case_lab-confirmed,42,12021
+"Collier, Florida",12021,county,2026-02-14,case_lab-confirmed,20,12021
+"Collier, Florida",12021,county,2026-02-21,case_lab-confirmed,17,12021
+"Collier, Florida",12021,county,2026-02-28,case_lab-confirmed,10,12021
+"Collier, Florida",12021,county,2026-08-22,case_lab-confirmed,1,12021
+"Collier, Florida",12021,county,2026-08-29,case_lab-confirmed,2,12021
+"Collier, Florida",12021,county,2026-09-12,case_lab-confirmed,3,12021
+"Collin, Texas",48085,county,2025-04-25,case_lab-confirmed,1,48085
+"Collin, Texas",48085,county,2025-05-16,case_lab-confirmed,1,48085
+"Collin, Texas",48085,county,2025-06-02,case_lab-confirmed,1,48085
+"Collin, Texas",48085,county,2025-06-03,case_lab-confirmed,1,48085
+"Columbia, Pennsylvania",42037,county,2026-08-21,case_lab-confirmed,1,42037
+"Columbia, Pennsylvania",42037,county,2026-09-18,case_lab-confirmed,1,42037
+"Columbia, Pennsylvania",42037,county,2026-09-25,case_lab-confirmed,2,42037
+"Columbia, Pennsylvania",42037,county,2026-10-02,case_lab-confirmed,1,42037
+"Columbia, Wisconsin",55021,county,2026-11-06,case_lab-confirmed,33,55021
+"Columbia, Wisconsin",55021,county,2026-11-13,case_lab-confirmed,14,55021
+"Columbia, Wisconsin",55021,county,2026-11-24,case_lab-confirmed,54,55021
+"Columbia, Wisconsin",55021,county,2026-12-01,case_lab-confirmed,2,55021
+"Columbia, Wisconsin",55021,county,2026-12-04,case_lab-confirmed,28,55021
+"Columbia, Wisconsin",55021,county,2026-12-18,case_lab-confirmed,3,55021
+"Contra Costa, California",6013,county,2025-12-24,case_lab-confirmed,1,
+"Cook, Illinois",17031,county,2025-04-25,case_lab-confirmed,1,17031
+"Cook, Illinois",17031,county,2025-04-28,case_lab-confirmed,1,17031
+"Cook, Illinois",17031,county,2025-05-02,case_lab-confirmed,4,17031
+"Cook, Illinois",17031,county,2025-09-16,case_lab-confirmed,1,17031
+"Cook, Illinois",17031,county,2025-09-30,case_lab-confirmed,1,17031
+"Cook, Illinois",17031,county,2026-09-24,case_lab-confirmed,1,17031
+"Cortland, New York",36023,county,2026-09-19,case_lab-confirmed,2,36023
+"Cortland, New York",36023,county,2026-10-06,case_lab-confirmed,2,36023
+"Cortland, New York",36023,county,2026-11-21,case_lab-confirmed,1,36023
+"Coshocton, Ohio",39031,county,2026-11-24,case_lab-confirmed,3,39031
+"Coshocton, Ohio",39031,county,2026-12-02,case_lab-confirmed,2,39031
+"Coshocton, Ohio",39031,county,2026-12-10,case_lab-confirmed,4,39031
+"Coshocton, Ohio",39031,county,2026-12-14,case_lab-confirmed,1,39031
+"Crawford, Pennsylvania",42039,county,2026-10-21,case_lab-confirmed,1,42039
+"Crawford, Pennsylvania",42039,county,2026-11-13,case_lab-confirmed,1,42039
+"Crawford, Pennsylvania",42039,county,2026-11-20,case_lab-confirmed,8,42039
+"Crawford, Pennsylvania",42039,county,2026-11-23,case_lab-confirmed,1,42039
+"Crawford, Pennsylvania",42039,county,2026-11-25,case_lab-confirmed,5,42039
+"Crawford, Pennsylvania",42039,county,2026-11-30,case_lab-confirmed,2,42039
+"Crawford, Pennsylvania",42039,county,2026-12-09,case_lab-confirmed,2,42039
+"Crawford, Wisconsin",55023,county,2026-11-13,case_lab-confirmed,1,55023
+"Crawford, Wisconsin",55023,county,2026-11-24,case_lab-confirmed,12,55023
+"Crawford, Wisconsin",55023,county,2026-12-01,case_lab-confirmed,1,55023
+"Crawford, Wisconsin",55023,county,2026-12-04,case_lab-confirmed,7,55023
+"Crawford, Wisconsin",55023,county,2026-12-18,case_lab-confirmed,1,55023
+"Crow Wing, Minnesota",27035,county,2026-11-25,case_lab-confirmed,1,27035
+"Crow Wing, Minnesota",27035,county,2026-12-03,case_lab-confirmed,1,27035
+"Crow Wing, Minnesota",27035,county,2026-12-10,case_lab-confirmed,5,27035
+"Cumberland, Kentucky",21057,county,2026-12-16,case_lab-confirmed,3,21057
+"Cumberland, Pennsylvania",42041,county,2025-12-18,case_lab-confirmed,2,42041
+"Cumberland, Pennsylvania",42041,county,2026-08-31,case_lab-confirmed,1,42041
+"Cumberland, Pennsylvania",42041,county,2026-10-28,case_lab-confirmed,1,42041
+"Cumberland, Pennsylvania",42041,county,2026-11-06,case_lab-confirmed,1,42041
+"Curry, New Mexico",35009,county,2025-05-09,case_lab-confirmed,1,35009
+"Cuyahoga, Ohio",39035,county,2025-04-28,case_lab-confirmed,1,39035
+"Cuyahoga, Ohio",39035,county,2025-12-29,case_lab-confirmed,1,39035
+"Cuyahoga, Ohio",39035,county,2026-01-04,case_lab-confirmed,2,39035
+"Cuyahoga, Ohio",39035,county,2026-01-06,case_lab-confirmed,1,39035
+"Dakota, Minnesota",27037,county,2025-06-02,case_lab-confirmed,1,27037
+"Dakota, Minnesota",27037,county,2026-10-15,case_lab-confirmed,1,27037
+"Dakota, Minnesota",27037,county,2026-12-17,case_lab-confirmed,1,27037
+"Dallam, Texas",48111,county,2025-02-25,case_lab-confirmed,4,48111
+"Dallam, Texas",48111,county,2025-03-18,case_lab-confirmed,2,48111
+"Dallam, Texas",48111,county,2025-03-20,case_lab-confirmed,1,48111
+"Dallas, Texas",48113,county,2025-06-24,case_lab-confirmed,1,48113
+"Dallas, Texas",48113,county,2026-08-28,case_lab-confirmed,1,48113
+"Dane, Wisconsin",55025,county,2026-01-25,case_lab-confirmed,1,55025
+"Dauphin, Pennsylvania",42043,county,2026-05-27,case_lab-confirmed,1,42043
+"Dauphin, Pennsylvania",42043,county,2026-06-05,case_lab-confirmed,1,42043
+"Dauphin, Pennsylvania",42043,county,2026-08-14,case_lab-confirmed,1,42043
+"Dauphin, Pennsylvania",42043,county,2026-09-04,case_lab-confirmed,1,42043
+"Dauphin, Pennsylvania",42043,county,2026-09-18,case_lab-confirmed,3,42043
+"Dauphin, Pennsylvania",42043,county,2026-10-16,case_lab-confirmed,3,42043
+"Dauphin, Pennsylvania",42043,county,2026-10-28,case_lab-confirmed,1,42043
+"Dauphin, Pennsylvania",42043,county,2026-11-06,case_lab-confirmed,5,42043
+"Dauphin, Pennsylvania",42043,county,2026-11-13,case_lab-confirmed,1,42043
+"Dauphin, Pennsylvania",42043,county,2026-11-20,case_lab-confirmed,4,42043
+"Dauphin, Pennsylvania",42043,county,2026-11-25,case_lab-confirmed,8,42043
+"Dauphin, Pennsylvania",42043,county,2026-12-02,case_lab-confirmed,3,42043
+"Dauphin, Pennsylvania",42043,county,2026-12-04,case_lab-confirmed,2,42043
+"Dauphin, Pennsylvania",42043,county,2026-12-09,case_lab-confirmed,2,42043
+"Dauphin, Pennsylvania",42043,county,2026-12-18,case_lab-confirmed,1,42043
+"Daviess, Indiana",18027,county,2026-11-12,case_lab-confirmed,1,18027
+"Daviess, Indiana",18027,county,2026-11-17,case_lab-confirmed,3,18027
+"Daviess, Indiana",18027,county,2026-12-07,case_lab-confirmed,2,18027
+"Davis, Utah",49011,county,2025-12-02,case_lab-confirmed,1,49011
+"Davis, Utah",49011,county,2025-12-09,case_lab-confirmed,1,49011
+"Davis, Utah",49011,county,2026-02-10,case_lab-confirmed,1,49011
+"Davis, Utah",49011,county,2026-02-24,case_lab-confirmed,1,49011
+"Davis, Utah",49011,county,2026-03-03,case_lab-confirmed,1,49011
+"Davis, Utah",49011,county,2026-03-10,case_lab-confirmed,4,49011
+"Davis, Utah",49011,county,2026-03-17,case_lab-confirmed,3,49011
+"Davis, Utah",49011,county,2026-03-24,case_lab-confirmed,1,49011
+"Davis, Utah",49011,county,2026-03-31,case_lab-confirmed,2,49011
+"Dawson, Texas",48115,county,2025-02-21,case_lab-confirmed,6,48115
+"Dawson, Texas",48115,county,2025-02-25,case_lab-confirmed,1,48115
+"Dawson, Texas",48115,county,2025-02-28,case_lab-confirmed,1,48115
+"Dawson, Texas",48115,county,2025-03-18,case_lab-confirmed,3,48115
+"Dawson, Texas",48115,county,2025-03-20,case_lab-confirmed,3,48115
+"Dawson, Texas",48115,county,2025-04-04,case_lab-confirmed,6,48115
+"Dawson, Texas",48115,county,2025-04-11,case_lab-confirmed,1,48115
+"Dawson, Texas",48115,county,2025-04-18,case_lab-confirmed,3,48115
+"Dawson, Texas",48115,county,2025-04-25,case_lab-confirmed,1,48115
+"Dawson, Texas",48115,county,2025-05-02,case_lab-confirmed,1,48115
+"DeKalb, Illinois",17037,county,2026-09-24,case_lab-confirmed,1,17037
+"DeKalb, Indiana",18033,county,2026-10-02,case_lab-confirmed,1,18033
+"DeKalb, Indiana",18033,county,2026-10-16,case_lab-confirmed,1,18033
+"DeKalb, Indiana",18033,county,2026-10-22,case_lab-confirmed,1,18033
+"DeKalb, Indiana",18033,county,2026-10-30,case_lab-confirmed,2,18033
+"DeKalb, Indiana",18033,county,2026-11-24,case_lab-confirmed,1,18033
+"DeKalb, Indiana",18033,county,2026-11-25,case_lab-confirmed,3,18033
+"DeKalb, Indiana",18033,county,2026-12-04,case_lab-confirmed,1,18033
+"DeKalb, Indiana",18033,county,2026-12-09,case_lab-confirmed,1,18033
+"DeKalb, Indiana",18033,county,2026-12-15,case_lab-confirmed,1,18033
+"Defiance, Ohio",39039,county,2025-04-13,case_lab-confirmed,1,39039
+"Defiance, Ohio",39039,county,2026-12-02,case_lab-confirmed,1,39039
+"Defiance, Ohio",39039,county,2026-12-10,case_lab-confirmed,1,39039
+"Delta, Colorado",8029,county,2026-05-30,case_lab-confirmed,1,
+"Delta, Michigan",26041,county,2026-10-22,case_lab-confirmed,3,26041
+"Delta, Michigan",26041,county,2026-11-05,case_lab-confirmed,1,26041
+"Delta, Michigan",26041,county,2026-11-13,case_lab-confirmed,1,26041
+"Denton, Texas",48121,county,2025-05-02,case_lab-confirmed,1,48121
+"Denton, Texas",48121,county,2025-05-23,case_lab-confirmed,1,48121
+"Denver, Colorado",8031,county,2025-04-07,case_lab-confirmed,1,
+"Denver, Colorado",8031,county,2025-04-23,case_lab-confirmed,1,
+"Denver, Colorado",8031,county,2025-04-25,case_lab-confirmed,1,
+"Denver, Colorado",8031,county,2025-06-04,case_lab-confirmed,1,
+"Dickinson, Kansas",20041,county,2026-11-25,case_lab-confirmed,1,20041
+"Dickinson, Kansas",20041,county,2026-12-02,case_lab-confirmed,5,20041
+"Dickinson, Kansas",20041,county,2026-12-10,case_lab-confirmed,4,20041
+"Dona Ana, New Mexico",35013,county,2025-04-15,case_lab-confirmed,1,35013
+"Dona Ana, New Mexico",35013,county,2025-05-02,case_lab-confirmed,1,35013
+"Dona Ana, New Mexico",35013,county,2026-02-26,case_lab-confirmed,2,35013
+"Dona Ana, New Mexico",35013,county,2026-03-12,case_lab-confirmed,1,35013
+"Douglas, Illinois",17041,county,2026-09-02,case_lab-confirmed,4,17041
+"Douglas, Illinois",17041,county,2026-09-24,case_lab-confirmed,7,17041
+"Douglas, Illinois",17041,county,2026-11-25,case_lab-confirmed,1,17041
+"Douglas, Illinois",17041,county,2026-12-03,case_lab-confirmed,1,17041
+"DuPage, Illinois",17043,county,2026-10-21,case_lab-confirmed,1,17043
+"Dunn, North Dakota",38025,county,2026-04-30,case_lab-confirmed,1,38025
+"Dunn, Wisconsin",55033,county,2026-11-13,case_lab-confirmed,1,55033
+"Dunn, Wisconsin",55033,county,2026-12-01,case_lab-confirmed,7,55033
+"Duval, Florida",12031,county,2025-08-16,case_lab-confirmed,1,12031
+"Duval, Florida",12031,county,2026-01-21,case_lab-confirmed,4,12031
+"Duval, Florida",12031,county,2026-02-07,case_lab-confirmed,2,12031
+"Duval, Florida",12031,county,2026-09-18,case_lab-confirmed,1,12031
+"East Tennessee Region, Tennessee",0,county,2026-08-23,case_lab-confirmed,1,
+"East Tennessee Region, Tennessee",0,county,2026-09-04,case_lab-confirmed,2,
+"East Tennessee Region, Tennessee",0,county,2026-09-11,case_lab-confirmed,3,
+"East Tennessee Region, Tennessee",0,county,2026-11-06,case_lab-confirmed,1,
+"Eastern Region, Virginia",0,county,2025-09-03,case_lab-confirmed,1,
+"Eastern Region, Virginia",0,county,2026-03-25,case_lab-confirmed,1,
+"Eastern Region, Virginia",0,county,2026-12-15,case_lab-confirmed,1,
+"Eastern, Iowa",19,county,2025-06-09,case_lab-confirmed,1,
+"Eastern, Iowa",19,county,2025-06-11,case_lab-confirmed,1,
+"Eastern, Iowa",19,county,2025-06-12,case_lab-confirmed,3,
+"Eastern, Iowa",19,county,2025-07-14,case_lab-confirmed,1,
+"Eastland, Texas",48133,county,2025-05-02,case_lab-confirmed,2,48133
+"Eau Claire, Wisconsin",55035,county,2026-11-24,case_lab-confirmed,2,55035
+"Eau Claire, Wisconsin",55035,county,2026-12-01,case_lab-confirmed,4,55035
+"Eau Claire, Wisconsin",55035,county,2026-12-08,case_lab-confirmed,7,55035
+"Eau Claire, Wisconsin",55035,county,2026-12-11,case_lab-confirmed,6,55035
+"Eau Claire, Wisconsin",55035,county,2026-12-15,case_lab-confirmed,5,55035
+"Eau Claire, Wisconsin",55035,county,2026-12-18,case_lab-confirmed,8,55035
+"Ector, Texas",48135,county,2025-02-21,case_lab-confirmed,1,48135
+"Ector, Texas",48135,county,2025-02-25,case_lab-confirmed,1,48135
+"Ector, Texas",48135,county,2025-03-20,case_lab-confirmed,2,48135
+"Ector, Texas",48135,county,2025-04-02,case_lab-confirmed,1,48135
+"Ector, Texas",48135,county,2025-04-04,case_lab-confirmed,3,48135
+"Ector, Texas",48135,county,2025-04-18,case_lab-confirmed,1,48135
+"Ector, Texas",48135,county,2025-04-23,case_lab-confirmed,1,48135
+"Ector, Texas",48135,county,2025-05-02,case_lab-confirmed,1,48135
+"Ector, Texas",48135,county,2025-05-30,case_lab-confirmed,1,48135
+"Eddy, New Mexico",35015,county,2025-03-31,case_lab-confirmed,1,35015
+"Eddy, New Mexico",35015,county,2025-04-04,case_lab-confirmed,1,35015
+"Eddy, New Mexico",35015,county,2025-04-25,case_lab-confirmed,1,35015
+"Eddy, New Mexico",35015,county,2026-08-11,case_lab-confirmed,1,35015
+"Edmunds, South Dakota",46045,county,2026-06-27,case_lab-confirmed,1,46045
+"El Paso, Colorado",8041,county,2025-06-02,case_lab-confirmed,3,
+"El Paso, Colorado",8041,county,2025-06-09,case_lab-confirmed,1,
+"El Paso, Texas",48141,county,2025-04-09,case_lab-confirmed,2,48141
+"El Paso, Texas",48141,county,2025-04-10,case_lab-confirmed,1,48141
+"El Paso, Texas",48141,county,2025-04-15,case_lab-confirmed,4,48141
+"El Paso, Texas",48141,county,2025-04-18,case_lab-confirmed,11,48141
+"El Paso, Texas",48141,county,2025-04-23,case_lab-confirmed,2,48141
+"El Paso, Texas",48141,county,2025-04-25,case_lab-confirmed,2,48141
+"El Paso, Texas",48141,county,2025-04-29,case_lab-confirmed,10,48141
+"El Paso, Texas",48141,county,2025-05-02,case_lab-confirmed,6,48141
+"El Paso, Texas",48141,county,2025-05-06,case_lab-confirmed,6,48141
+"El Paso, Texas",48141,county,2025-05-09,case_lab-confirmed,6,48141
+"El Paso, Texas",48141,county,2025-05-13,case_lab-confirmed,2,48141
+"El Paso, Texas",48141,county,2025-05-20,case_lab-confirmed,2,48141
+"El Paso, Texas",48141,county,2025-05-23,case_lab-confirmed,2,48141
+"El Paso, Texas",48141,county,2025-05-27,case_lab-confirmed,1,48141
+"El Paso, Texas",48141,county,2025-05-30,case_lab-confirmed,2,48141
+"El Paso, Texas",48141,county,2025-06-10,case_lab-confirmed,1,48141
+"El Paso, Texas",48141,county,2025-07-01,case_lab-confirmed,1,48141
+"El Paso, Texas",48141,county,2026-02-25,case_lab-confirmed,21,48141
+"El Paso, Texas",48141,county,2026-03-18,case_lab-confirmed,2,48141
+"El Paso, Texas",48141,county,2026-03-25,case_lab-confirmed,1,48141
+"Elk, Pennsylvania",42047,county,2026-08-21,case_lab-confirmed,4,42047
+"Elk, Pennsylvania",42047,county,2026-09-25,case_lab-confirmed,2,42047
+"Elk, Pennsylvania",42047,county,2026-10-16,case_lab-confirmed,1,42047
+"Elk, Pennsylvania",42047,county,2026-10-21,case_lab-confirmed,1,42047
+"Elk, Pennsylvania",42047,county,2026-10-28,case_lab-confirmed,1,42047
+"Elk, Pennsylvania",42047,county,2026-11-06,case_lab-confirmed,1,42047
+"Elkhart, Indiana",18039,county,2026-10-30,case_lab-confirmed,3,18039
+"Elkhart, Indiana",18039,county,2026-11-12,case_lab-confirmed,1,18039
+"Elkhart, Indiana",18039,county,2026-11-17,case_lab-confirmed,3,18039
+"Elkhart, Indiana",18039,county,2026-11-24,case_lab-confirmed,2,18039
+"Elkhart, Indiana",18039,county,2026-12-11,case_lab-confirmed,2,18039
+"Elkhart, Indiana",18039,county,2026-12-15,case_lab-confirmed,3,18039
+"Elkhart, Indiana",18039,county,2026-12-18,case_lab-confirmed,1,18039
+"Erath, Texas",48143,county,2025-03-20,case_lab-confirmed,1,48143
+"Erie, New York",36029,county,2026-06-04,case_lab-confirmed,1,36029
+"Erie, New York",36029,county,2026-06-10,case_lab-confirmed,1,36029
+"Erie, New York",36029,county,2026-12-12,case_lab-confirmed,2,36029
+"Erie, Pennsylvania",42049,county,2025-03-25,case_lab-confirmed,2,42049
+"Erie, Pennsylvania",42049,county,2025-03-30,case_lab-confirmed,1,42049
+"Erie, Pennsylvania",42049,county,2025-04-15,case_lab-confirmed,2,42049
+"Erie, Pennsylvania",42049,county,2025-05-09,case_lab-confirmed,3,42049
+"Escambia, Florida",12033,county,2026-02-07,case_lab-confirmed,3,12033
+"Escambia, Florida",12033,county,2026-02-14,case_lab-confirmed,2,12033
+"Essex, New York",36031,county,2026-09-19,case_lab-confirmed,1,36031
+"Fannin, Texas",48147,county,2025-07-15,case_lab-confirmed,4,48147
+"Faulkner, Arkansas",5045,county,2025-04-10,case_lab-confirmed,1,
+"Faulkner, Arkansas",5045,county,2025-04-29,case_lab-confirmed,1,
+"Faulkner, Arkansas",5045,county,2025-05-09,case_lab-confirmed,2,
+"Faulkner, Arkansas",5045,county,2025-05-20,case_lab-confirmed,1,
+"Faulkner, Arkansas",5045,county,2025-05-27,case_lab-confirmed,1,
+"Fayette, Indiana",18041,county,2026-11-12,case_lab-confirmed,1,18041
+"Fayette, Indiana",18041,county,2026-11-17,case_lab-confirmed,1,18041
+"Fayette, Indiana",18041,county,2026-11-24,case_lab-confirmed,2,18041
+"Fayette, Indiana",18041,county,2026-11-30,case_lab-confirmed,1,18041
+"Fayette, Indiana",18041,county,2026-12-07,case_lab-confirmed,1,18041
+"Fayette, Indiana",18041,county,2026-12-11,case_lab-confirmed,1,18041
+"Fayette, Kentucky",21067,county,2025-06-30,case_lab-confirmed,1,21067
+"Fayette, Kentucky",21067,county,2025-07-07,case_lab-confirmed,4,21067
+"Fayette, Kentucky",21067,county,2025-07-10,case_lab-confirmed,1,21067
+"Fergus, Montana",30027,county,2026-09-20,case_lab-confirmed,1,30027
+"Fillmore, Minnesota",27045,county,2026-09-17,case_lab-confirmed,1,27045
+"Fillmore, Minnesota",27045,county,2026-10-01,case_lab-confirmed,2,27045
+"Fillmore, Minnesota",27045,county,2026-10-15,case_lab-confirmed,3,27045
+"Flathead, Montana",30029,county,2025-05-21,case_lab-confirmed,1,30029
+"Flathead, Montana",30029,county,2025-05-29,case_lab-confirmed,1,30029
+"Fort Bend, Texas",48157,county,2025-04-02,case_lab-confirmed,1,48157
+"Fountain, Indiana",18045,county,2026-12-04,case_lab-confirmed,1,18045
+"Franklin, Indiana",18047,county,2026-12-02,case_lab-confirmed,1,18047
+"Franklin, Kentucky",21073,county,2025-02-26,case_lab-confirmed,1,21073
+"Franklin, Missouri",29071,county,2026-10-16,case_lab-confirmed,1,29071
+"Franklin, Ohio",39049,county,2025-05-20,case_lab-confirmed,1,39049
+"Franklin, Ohio",39049,county,2025-09-15,case_lab-confirmed,1,39049
+"Franklin, Ohio",39049,county,2025-09-24,case_lab-confirmed,1,39049
+"Franklin, Ohio",39049,county,2025-09-29,case_lab-confirmed,2,39049
+"Franklin, Ohio",39049,county,2025-10-08,case_lab-confirmed,1,39049
+"Franklin, Ohio",39049,county,2025-10-22,case_lab-confirmed,1,39049
+"Franklin, Ohio",39049,county,2026-02-01,case_lab-confirmed,1,39049
+"Franklin, Ohio",39049,county,2026-02-04,case_lab-confirmed,1,39049
+"Franklin, Ohio",39049,county,2026-02-09,case_lab-confirmed,1,39049
+"Franklin, Ohio",39049,county,2026-02-13,case_lab-confirmed,1,39049
+"Franklin, Ohio",39049,county,2026-02-15,case_lab-confirmed,1,39049
+"Franklin, Ohio",39049,county,2026-02-18,case_lab-confirmed,1,39049
+"Franklin, Ohio",39049,county,2026-03-11,case_lab-confirmed,1,39049
+"Franklin, Ohio",39049,county,2026-10-13,case_lab-confirmed,1,39049
+"Franklin, Pennsylvania",42055,county,2026-08-28,case_lab-confirmed,1,42055
+"Franklin, Pennsylvania",42055,county,2026-09-04,case_lab-confirmed,1,42055
+"Franklin, Pennsylvania",42055,county,2026-09-18,case_lab-confirmed,1,42055
+"Franklin, Pennsylvania",42055,county,2026-09-25,case_lab-confirmed,1,42055
+"Franklin, Pennsylvania",42055,county,2026-10-02,case_lab-confirmed,1,42055
+"Franklin, Pennsylvania",42055,county,2026-10-09,case_lab-confirmed,2,42055
+"Franklin, Pennsylvania",42055,county,2026-10-16,case_lab-confirmed,2,42055
+"Franklin, Pennsylvania",42055,county,2026-10-28,case_lab-confirmed,3,42055
+"Franklin, Pennsylvania",42055,county,2026-11-06,case_lab-confirmed,1,42055
+"Franklin, Pennsylvania",42055,county,2026-11-20,case_lab-confirmed,2,42055
+"Franklin, Pennsylvania",42055,county,2026-12-02,case_lab-confirmed,3,42055
+"Fremont, Wyoming",56013,county,2025-12-18,case_lab-confirmed,5,56013
+"Fremont, Wyoming",56013,county,2026-05-01,case_lab-confirmed,1,56013
+"Fresno, California",6019,county,2025-03-11,case_lab-confirmed,1,
+"Fresno, California",6019,county,2025-03-19,case_lab-confirmed,1,
+"Frio, Texas",48163,county,2026-03-13,case_lab-confirmed,2,48163
+"Fulton, Georgia",13121,county,2025-01-28,case_lab-confirmed,1,13121
+"Fulton, Georgia",13121,county,2025-03-31,case_lab-confirmed,2,13121
+"Fulton, Georgia",13121,county,2025-05-19,case_lab-confirmed,1,13121
+"Fulton, Georgia",13121,county,2025-06-06,case_lab-confirmed,1,13121
+"Fulton, Georgia",13121,county,2025-06-18,case_lab-confirmed,1,13121
+"Fulton, Georgia",13121,county,2025-09-12,case_lab-confirmed,1,13121
+"Fulton, Georgia",13121,county,2025-09-23,case_lab-confirmed,3,13121
+"Fulton, Georgia",13121,county,2026-05-19,case_lab-confirmed,3,13121
+"Fulton, Georgia",13121,county,2026-08-19,case_lab-confirmed,2,13121
+"Fulton, Georgia",13121,county,2026-08-28,case_lab-confirmed,4,13121
+"Fulton, Georgia",13121,county,2026-09-04,case_lab-confirmed,3,13121
+"Fulton, Georgia",13121,county,2026-09-11,case_lab-confirmed,2,13121
+"Gaines, Texas",48165,county,2025-02-05,case_lab-confirmed,6,48165
+"Gaines, Texas",48165,county,2025-02-11,case_lab-confirmed,18,48165
+"Gaines, Texas",48165,county,2025-02-14,case_lab-confirmed,18,48165
+"Gaines, Texas",48165,county,2025-02-18,case_lab-confirmed,3,48165
+"Gaines, Texas",48165,county,2025-02-21,case_lab-confirmed,12,48165
+"Gaines, Texas",48165,county,2025-02-25,case_lab-confirmed,23,48165
+"Gaines, Texas",48165,county,2025-02-28,case_lab-confirmed,18,48165
+"Gaines, Texas",48165,county,2025-03-04,case_lab-confirmed,9,48165
+"Gaines, Texas",48165,county,2025-03-11,case_lab-confirmed,49,48165
+"Gaines, Texas",48165,county,2025-03-18,case_lab-confirmed,35,48165
+"Gaines, Texas",48165,county,2025-03-20,case_lab-confirmed,79,48165
+"Gaines, Texas",48165,county,2025-04-02,case_lab-confirmed,10,48165
+"Gaines, Texas",48165,county,2025-04-04,case_lab-confirmed,35,48165
+"Gaines, Texas",48165,county,2025-04-08,case_lab-confirmed,13,48165
+"Gaines, Texas",48165,county,2025-04-11,case_lab-confirmed,27,48165
+"Gaines, Texas",48165,county,2025-04-15,case_lab-confirmed,9,48165
+"Gaines, Texas",48165,county,2025-04-18,case_lab-confirmed,7,48165
+"Gaines, Texas",48165,county,2025-04-23,case_lab-confirmed,15,48165
+"Gaines, Texas",48165,county,2025-04-25,case_lab-confirmed,7,48165
+"Gaines, Texas",48165,county,2025-04-29,case_lab-confirmed,3,48165
+"Gaines, Texas",48165,county,2025-05-06,case_lab-confirmed,7,48165
+"Gaines, Texas",48165,county,2025-05-13,case_lab-confirmed,2,48165
+"Gaines, Texas",48165,county,2025-05-16,case_lab-confirmed,1,48165
+"Gaines, Texas",48165,county,2025-05-23,case_lab-confirmed,2,48165
+"Gaines, Texas",48165,county,2025-05-30,case_lab-confirmed,1,48165
+"Gaines, Texas",48165,county,2025-06-03,case_lab-confirmed,2,48165
+"Gaines, Texas",48165,county,2025-06-17,case_lab-confirmed,2,48165
+"Gaines, Texas",48165,county,2025-07-01,case_lab-confirmed,1,48165
+"Gallatin, Montana",30031,county,2025-04-17,case_lab-confirmed,5,30031
+"Gallatin, Montana",30031,county,2025-04-29,case_lab-confirmed,2,30031
+"Gallatin, Montana",30031,county,2025-05-05,case_lab-confirmed,1,30031
+"Gallatin, Montana",30031,county,2025-05-23,case_lab-confirmed,1,30031
+"Gallatin, Montana",30031,county,2025-05-28,case_lab-confirmed,1,30031
+"Gallatin, Montana",30031,county,2025-06-05,case_lab-confirmed,1,30031
+"Gallatin, Montana",30031,county,2025-06-09,case_lab-confirmed,1,30031
+"Gallatin, Montana",30031,county,2025-06-10,case_lab-confirmed,1,30031
+"Gallatin, Montana",30031,county,2025-06-15,case_lab-confirmed,3,30031
+"Gallatin, Montana",30031,county,2025-06-22,case_lab-confirmed,1,30031
+"Gallatin, Montana",30031,county,2025-07-20,case_lab-confirmed,2,30031
+"Gallatin, Montana",30031,county,2025-11-23,case_lab-confirmed,1,30031
+"Gallatin, Montana",30031,county,2025-11-30,case_lab-confirmed,2,30031
+"Gallatin, Montana",30031,county,2025-12-07,case_lab-confirmed,1,30031
+"Gallia, Ohio",39053,county,2026-09-04,case_lab-confirmed,1,39053
+"Gallia, Ohio",39053,county,2026-09-08,case_lab-confirmed,2,39053
+"Gallia, Ohio",39053,county,2026-11-24,case_lab-confirmed,4,39053
+"Gallia, Ohio",39053,county,2026-12-02,case_lab-confirmed,20,39053
+"Gallia, Ohio",39053,county,2026-12-10,case_lab-confirmed,11,39053
+"Gallia, Ohio",39053,county,2026-12-17,case_lab-confirmed,1,39053
+"Garza, Texas",48169,county,2025-03-20,case_lab-confirmed,1,48169
+"Garza, Texas",48169,county,2025-04-02,case_lab-confirmed,1,48169
+"Geauga, Ohio",39055,county,2026-07-29,case_lab-confirmed,2,39055
+"Geauga, Ohio",39055,county,2026-07-31,case_lab-confirmed,8,39055
+"Geauga, Ohio",39055,county,2026-08-01,case_lab-confirmed,1,39055
+"Geauga, Ohio",39055,county,2026-08-04,case_lab-confirmed,2,39055
+"Geauga, Ohio",39055,county,2026-08-13,case_lab-confirmed,3,39055
+"Geauga, Ohio",39055,county,2026-08-21,case_lab-confirmed,8,39055
+"Geauga, Ohio",39055,county,2026-08-28,case_lab-confirmed,4,39055
+"Geauga, Ohio",39055,county,2026-09-04,case_lab-confirmed,4,39055
+"Geauga, Ohio",39055,county,2026-09-08,case_lab-confirmed,1,39055
+"Geauga, Ohio",39055,county,2026-09-15,case_lab-confirmed,5,39055
+"Geauga, Ohio",39055,county,2026-09-22,case_lab-confirmed,7,39055
+"Geauga, Ohio",39055,county,2026-09-29,case_lab-confirmed,5,39055
+"Geauga, Ohio",39055,county,2026-10-07,case_lab-confirmed,1,39055
+"Geauga, Ohio",39055,county,2026-10-13,case_lab-confirmed,1,39055
+"Geauga, Ohio",39055,county,2026-10-20,case_lab-confirmed,2,39055
+"Geauga, Ohio",39055,county,2026-11-10,case_lab-confirmed,2,39055
+"Geauga, Ohio",39055,county,2026-11-18,case_lab-confirmed,9,39055
+"Geauga, Ohio",39055,county,2026-11-24,case_lab-confirmed,4,39055
+"Geauga, Ohio",39055,county,2026-12-02,case_lab-confirmed,4,39055
+"Geauga, Ohio",39055,county,2026-12-10,case_lab-confirmed,4,39055
+"Geauga, Ohio",39055,county,2026-12-17,case_lab-confirmed,1,39055
+"Golden Valley, Montana",30037,county,2026-12-04,case_lab-confirmed,3,30037
+"Golden Valley, Montana",30037,county,2026-12-15,case_lab-confirmed,1,30037
+"Grand Forks, North Dakota",38035,county,2025-05-16,case_lab-confirmed,1,38035
+"Grand Forks, North Dakota",38035,county,2025-05-17,case_lab-confirmed,1,38035
+"Grand Forks, North Dakota",38035,county,2025-05-20,case_lab-confirmed,1,38035
+"Grand Forks, North Dakota",38035,county,2025-05-22,case_lab-confirmed,1,38035
+"Grand Forks, North Dakota",38035,county,2025-05-25,case_lab-confirmed,2,38035
+"Grand Forks, North Dakota",38035,county,2025-05-26,case_lab-confirmed,1,38035
+"Grand Forks, North Dakota",38035,county,2025-05-28,case_lab-confirmed,2,38035
+"Grand Forks, North Dakota",38035,county,2025-05-30,case_lab-confirmed,1,38035
+"Grand Forks, North Dakota",38035,county,2026-04-12,case_lab-confirmed,1,38035
+"Grand Forks, North Dakota",38035,county,2026-04-15,case_lab-confirmed,2,38035
+"Grand Forks, North Dakota",38035,county,2026-05-11,case_lab-confirmed,1,38035
+"Grand Traverse, Michigan",26055,county,2025-06-18,case_lab-confirmed,1,26055
+"Grand Traverse, Michigan",26055,county,2025-06-20,case_lab-confirmed,1,26055
+"Grand Traverse, Michigan",26055,county,2025-06-23,case_lab-confirmed,1,26055
+"Grand Traverse, Michigan",26055,county,2025-07-02,case_lab-confirmed,1,26055
+"Grant, South Dakota",46051,county,2026-01-17,case_lab-confirmed,5,46051
+"Grant, South Dakota",46051,county,2026-02-04,case_lab-confirmed,1,46051
+"Grant, Washington",53025,county,2026-03-18,case_lab-confirmed,2,53025
+"Grant, Wisconsin",55043,county,2026-08-28,case_lab-confirmed,3,55043
+"Grant, Wisconsin",55043,county,2026-09-04,case_lab-confirmed,12,55043
+"Grant, Wisconsin",55043,county,2026-09-11,case_lab-confirmed,5,55043
+"Grant, Wisconsin",55043,county,2026-09-22,case_lab-confirmed,1,55043
+"Grant, Wisconsin",55043,county,2026-10-02,case_lab-confirmed,35,55043
+"Grant, Wisconsin",55043,county,2026-10-09,case_lab-confirmed,2,55043
+"Grant, Wisconsin",55043,county,2026-10-20,case_lab-confirmed,13,55043
+"Grant, Wisconsin",55043,county,2026-10-30,case_lab-confirmed,63,55043
+"Grant, Wisconsin",55043,county,2026-11-06,case_lab-confirmed,9,55043
+"Grant, Wisconsin",55043,county,2026-11-13,case_lab-confirmed,79,55043
+"Grant, Wisconsin",55043,county,2026-11-17,case_lab-confirmed,11,55043
+"Grant, Wisconsin",55043,county,2026-11-24,case_lab-confirmed,1,55043
+"Grant, Wisconsin",55043,county,2026-12-01,case_lab-confirmed,2,55043
+"Grant, Wisconsin",55043,county,2026-12-04,case_lab-confirmed,15,55043
+"Grant, Wisconsin",55043,county,2026-12-08,case_lab-confirmed,3,55043
+"Grant, Wisconsin",55043,county,2026-12-11,case_lab-confirmed,249,55043
+"Gray, Kansas",20069,county,2025-04-30,case_lab-confirmed,15,20069
+"Gray, Kansas",20069,county,2025-05-14,case_lab-confirmed,6,20069
+"Gray, Kansas",20069,county,2025-05-28,case_lab-confirmed,3,20069
+"Gray, Kansas",20069,county,2025-06-02,case_lab-confirmed,1,20069
+"Gray, Kansas",20069,county,2025-06-11,case_lab-confirmed,1,20069
+"Gray, Kansas",20069,county,2025-07-02,case_lab-confirmed,2,20069
+"Gray, Kansas",20069,county,2025-07-14,case_lab-confirmed,1,20069
+"Greater Boston, Massachusetts",25025,county,2026-02-27,case_lab-confirmed,1,25025
+"Green Lake, Wisconsin",55047,county,2026-11-06,case_lab-confirmed,5,55047
+"Green Lake, Wisconsin",55047,county,2026-11-13,case_lab-confirmed,9,55047
+"Green Lake, Wisconsin",55047,county,2026-11-24,case_lab-confirmed,21,55047
+"Green Lake, Wisconsin",55047,county,2026-12-01,case_lab-confirmed,35,55047
+"Green Lake, Wisconsin",55047,county,2026-12-04,case_lab-confirmed,6,55047
+"Green Lake, Wisconsin",55047,county,2026-12-08,case_lab-confirmed,4,55047
+"Green Lake, Wisconsin",55047,county,2026-12-11,case_lab-confirmed,2,55047
+"Green Lake, Wisconsin",55047,county,2026-12-15,case_lab-confirmed,12,55047
+"Green Lake, Wisconsin",55047,county,2026-12-18,case_lab-confirmed,10,55047
+"Greene, Missouri",29077,county,2026-10-16,case_lab-confirmed,3,29077
+"Greene, Missouri",29077,county,2026-12-17,case_lab-confirmed,1,29077
+"Greenville, South Carolina",45045,county,2026-03-19,case_lab-confirmed,8,45045
+"Greenville, South Carolina",45045,county,2026-12-03,case_lab-confirmed,1,45045
+"Guilford, North Carolina",37081,county,2025-06-24,case_lab-confirmed,1,37081
+"HHS District 3, Iowa",19,county,2026-08-27,case_lab-confirmed,1,
+"HHS District 3, Iowa",19,county,2026-09-11,case_lab-confirmed,2,
+"HHS District 3, Iowa",19,county,2026-09-17,case_lab-confirmed,6,
+"HHS District 3, Iowa",19,county,2026-10-15,case_lab-confirmed,1,
+"HHS District 3, Iowa",19,county,2026-10-29,case_lab-confirmed,1,
+"HHS District 3, Iowa",19,county,2026-11-05,case_lab-confirmed,8,
+"HHS District 3, Iowa",19,county,2026-11-12,case_lab-confirmed,1,
+"HHS District 3, Iowa",19,county,2026-11-19,case_lab-confirmed,1,
+"HHS District 4, Iowa",19,county,2026-08-20,case_lab-confirmed,9,
+"HHS District 4, Iowa",19,county,2026-09-03,case_lab-confirmed,1,
+"HHS District 4, Iowa",19,county,2026-09-17,case_lab-confirmed,7,
+"HHS District 4, Iowa",19,county,2026-10-02,case_lab-confirmed,1,
+"HHS District 5, Iowa",19,county,2026-08-20,case_lab-confirmed,3,
+"HHS District 5, Iowa",19,county,2026-09-03,case_lab-confirmed,2,
+"HHS District 5, Iowa",19,county,2026-09-17,case_lab-confirmed,3,
+"HHS District 5, Iowa",19,county,2026-11-12,case_lab-confirmed,1,
+"HHS District 5, Iowa",19,county,2026-11-25,case_lab-confirmed,2,
+"HHS District 5, Iowa",19,county,2026-12-03,case_lab-confirmed,1,
+"HHS District 6, Iowa",19,county,2026-08-20,case_lab-confirmed,3,
+"HHS District 6, Iowa",19,county,2026-08-27,case_lab-confirmed,1,
+"HHS District 6, Iowa",19,county,2026-11-12,case_lab-confirmed,1,
+"HHS District 6, Iowa",19,county,2026-11-19,case_lab-confirmed,3,
+"HHS District 6, Iowa",19,county,2026-12-10,case_lab-confirmed,18,
+"HHS District 7, Iowa",19,county,2026-10-29,case_lab-confirmed,1,
+"HHS District 7, Iowa",19,county,2026-11-19,case_lab-confirmed,1,
+"HHS District 7, Iowa",19,county,2026-11-25,case_lab-confirmed,1,
+"HHS District 7, Iowa",19,county,2026-12-03,case_lab-confirmed,9,
+"HHS District 7, Iowa",19,county,2026-12-18,case_lab-confirmed,1,
+"Hale, Texas",48189,county,2025-03-20,case_lab-confirmed,1,48189
+"Hale, Texas",48189,county,2025-04-04,case_lab-confirmed,2,48189
+"Hale, Texas",48189,county,2025-04-08,case_lab-confirmed,2,48189
+"Hampshire, West Virginia",54027,county,2026-08-30,case_lab-confirmed,1,54027
+"Hampshire, West Virginia",54027,county,2026-10-30,case_lab-confirmed,3,54027
+"Hampton, South Carolina",45049,county,2026-06-03,case_lab-confirmed,1,45049
+"Hancock, Ohio",39063,county,2026-10-07,case_lab-confirmed,1,39063
+"Hardeman, Texas",48197,county,2025-05-02,case_lab-confirmed,1,48197
+"Hardin, Ohio",39065,county,2026-12-17,case_lab-confirmed,1,39065
+"Harford, Maryland",24025,county,2026-11-30,case_lab-confirmed,1,24025
+"Harris, Texas",48201,county,2025-01-23,case_lab-confirmed,2,48201
+"Harris, Texas",48201,county,2025-03-20,case_lab-confirmed,1,48201
+"Harris, Texas",48201,county,2025-07-15,case_lab-confirmed,1,48201
+"Harris, Texas",48201,county,2025-08-07,case_lab-confirmed,1,48201
+"Harris, Texas",48201,county,2026-04-15,case_lab-confirmed,4,48201
+"Harris, Texas",48201,county,2026-04-29,case_lab-confirmed,1,48201
+"Harris, Texas",48201,county,2026-07-22,case_lab-confirmed,2,48201
+"Harrison, Missouri",29081,county,2026-12-17,case_lab-confirmed,3,29081
+"Harrison, Ohio",39067,county,2026-08-14,case_lab-confirmed,3,39067
+"Harrison, Ohio",39067,county,2026-08-21,case_lab-confirmed,7,39067
+"Harrison, Ohio",39067,county,2026-09-08,case_lab-confirmed,1,39067
+"Harrison, Ohio",39067,county,2026-10-07,case_lab-confirmed,2,39067
+"Harrison, Ohio",39067,county,2026-10-13,case_lab-confirmed,5,39067
+"Harrison, Texas",48203,county,2025-05-20,case_lab-confirmed,1,48203
+"Hartford, Connecticut",9003,county,2026-06-15,case_lab-confirmed,1,
+"Hartford, Connecticut",9003,county,2026-06-29,case_lab-confirmed,1,
+"Hartford, Connecticut",9003,county,2026-08-24,case_lab-confirmed,1,
+"Haskell, Kansas",20081,county,2025-04-09,case_lab-confirmed,8,20081
+"Haskell, Kansas",20081,county,2025-05-21,case_lab-confirmed,2,20081
+"Haskell, Kansas",20081,county,2025-06-02,case_lab-confirmed,1,20081
+"Haskell, Kansas",20081,county,2025-06-09,case_lab-confirmed,1,20081
+"Haskell, Kansas",20081,county,2025-06-11,case_lab-confirmed,3,20081
+"Haskell, Kansas",20081,county,2025-06-16,case_lab-confirmed,1,20081
+"Haskell, Kansas",20081,county,2025-06-18,case_lab-confirmed,1,20081
+"Haskell, Kansas",20081,county,2025-07-02,case_lab-confirmed,1,20081
+"Haskell, Kansas",20081,county,2025-07-07,case_lab-confirmed,1,20081
+"Hays, Texas",48209,county,2025-05-23,case_lab-confirmed,1,48209
+"Henderson, Kentucky",21101,county,2026-11-13,case_lab-confirmed,1,21101
+"Hennepin, Minnesota",27053,county,2025-03-24,case_lab-confirmed,1,27053
+"Hennepin, Minnesota",27053,county,2025-04-23,case_lab-confirmed,1,27053
+"Hennepin, Minnesota",27053,county,2026-10-15,case_lab-confirmed,4,27053
+"Henry, Indiana",18065,county,2026-11-06,case_lab-confirmed,1,18065
+"Henry, Indiana",18065,county,2026-11-25,case_lab-confirmed,1,18065
+"Herkimer, New York",36043,county,2026-09-26,case_lab-confirmed,1,36043
+"Herkimer, New York",36043,county,2026-12-05,case_lab-confirmed,1,36043
+"Hidalgo, New Mexico",35023,county,2026-02-24,case_lab-confirmed,2,35023
+"Hill, Montana",30041,county,2025-05-22,case_lab-confirmed,1,30041
+"Hill, Montana",30041,county,2025-06-02,case_lab-confirmed,2,30041
+"Hill, Montana",30041,county,2025-06-06,case_lab-confirmed,1,30041
+"Hillsborough, Florida",12057,county,2026-01-08,case_lab-confirmed,1,12057
+"Hillsborough, Florida",12057,county,2026-02-07,case_lab-confirmed,1,12057
+"Hillsborough, Florida",12057,county,2026-04-25,case_lab-confirmed,1,12057
+"Hillsdale, Michigan",26059,county,2026-10-29,case_lab-confirmed,2,26059
+"Hillsdale, Michigan",26059,county,2026-11-13,case_lab-confirmed,2,26059
+"Hillsdale, Michigan",26059,county,2026-11-19,case_lab-confirmed,2,26059
+"Hillsdale, Michigan",26059,county,2026-12-03,case_lab-confirmed,1,26059
+"Hillsdale, Michigan",26059,county,2026-12-10,case_lab-confirmed,1,26059
+"Hillsdale, Michigan",26059,county,2026-12-17,case_lab-confirmed,2,26059
+"Hockley, Texas",48219,county,2025-03-20,case_lab-confirmed,1,48219
+"Hockley, Texas",48219,county,2025-03-31,case_lab-confirmed,1,48219
+"Hockley, Texas",48219,county,2025-04-04,case_lab-confirmed,1,48219
+"Hockley, Texas",48219,county,2025-04-18,case_lab-confirmed,2,48219
+"Hockley, Texas",48219,county,2025-05-02,case_lab-confirmed,1,48219
+"Hockley, Texas",48219,county,2025-08-07,case_lab-confirmed,1,48219
+"Holmes, Ohio",39075,county,2025-04-02,case_lab-confirmed,1,39075
+"Holmes, Ohio",39075,county,2026-07-28,case_lab-confirmed,1,39075
+"Holmes, Ohio",39075,county,2026-08-14,case_lab-confirmed,1,39075
+"Holmes, Ohio",39075,county,2026-08-21,case_lab-confirmed,2,39075
+"Holmes, Ohio",39075,county,2026-08-28,case_lab-confirmed,1,39075
+"Holmes, Ohio",39075,county,2026-09-04,case_lab-confirmed,1,39075
+"Holmes, Ohio",39075,county,2026-09-08,case_lab-confirmed,1,39075
+"Holmes, Ohio",39075,county,2026-09-15,case_lab-confirmed,2,39075
+"Holmes, Ohio",39075,county,2026-10-28,case_lab-confirmed,1,39075
+"Holmes, Ohio",39075,county,2026-11-18,case_lab-confirmed,4,39075
+"Holmes, Ohio",39075,county,2026-11-24,case_lab-confirmed,1,39075
+"Holmes, Ohio",39075,county,2026-12-02,case_lab-confirmed,1,39075
+"Holmes, Ohio",39075,county,2026-12-17,case_lab-confirmed,2,39075
+"Honolulu, Hawaii",15003,county,2025-04-08,case_lab-confirmed,1,15003
+"Honolulu, Hawaii",15003,county,2025-04-17,case_lab-confirmed,1,15003
+"Honolulu, Hawaii",15003,county,2026-03-07,case_lab-confirmed,1,15003
+"Howard, Maryland",24027,county,2025-03-09,case_lab-confirmed,1,24027
+"Hudson, New Jersey",34017,county,2025-07-03,case_lab-confirmed,1,34017
+"Hudson, New Jersey",34017,county,2025-08-22,case_lab-confirmed,1,34017
+"Hudson, New Jersey",34017,county,2026-04-22,case_lab-confirmed,1,34017
+"Hudspeth, Texas",48229,county,2026-03-13,case_lab-confirmed,99,48229
+"Hudspeth, Texas",48229,county,2026-03-18,case_lab-confirmed,9,48229
+"Hudspeth, Texas",48229,county,2026-03-25,case_lab-confirmed,22,48229
+"Hudspeth, Texas",48229,county,2026-04-01,case_lab-confirmed,5,48229
+"Hudspeth, Texas",48229,county,2026-04-08,case_lab-confirmed,1,48229
+"Huntingdon, Pennsylvania",42061,county,2026-08-14,case_lab-confirmed,1,42061
+"Huntingdon, Pennsylvania",42061,county,2026-09-18,case_lab-confirmed,1,42061
+"Huntingdon, Pennsylvania",42061,county,2026-09-25,case_lab-confirmed,1,42061
+"Huntingdon, Pennsylvania",42061,county,2026-10-02,case_lab-confirmed,2,42061
+"Huntingdon, Pennsylvania",42061,county,2026-10-09,case_lab-confirmed,2,42061
+"Huntingdon, Pennsylvania",42061,county,2026-10-28,case_lab-confirmed,1,42061
+"Huntingdon, Pennsylvania",42061,county,2026-11-06,case_lab-confirmed,1,42061
+"Indiana, Pennsylvania",42063,county,2026-07-20,case_lab-confirmed,1,42063
+"Indiana, Pennsylvania",42063,county,2026-07-31,case_lab-confirmed,2,42063
+"Indiana, Pennsylvania",42063,county,2026-08-14,case_lab-confirmed,1,42063
+"Indiana, Pennsylvania",42063,county,2026-08-21,case_lab-confirmed,4,42063
+"Indiana, Pennsylvania",42063,county,2026-09-04,case_lab-confirmed,2,42063
+"Indiana, Pennsylvania",42063,county,2026-09-11,case_lab-confirmed,1,42063
+"Indiana, Pennsylvania",42063,county,2026-09-18,case_lab-confirmed,3,42063
+"Indiana, Pennsylvania",42063,county,2026-10-02,case_lab-confirmed,4,42063
+"Indiana, Pennsylvania",42063,county,2026-10-09,case_lab-confirmed,6,42063
+"Indiana, Pennsylvania",42063,county,2026-10-16,case_lab-confirmed,14,42063
+"Indiana, Pennsylvania",42063,county,2026-10-21,case_lab-confirmed,4,42063
+"Indiana, Pennsylvania",42063,county,2026-10-28,case_lab-confirmed,6,42063
+"Indiana, Pennsylvania",42063,county,2026-11-06,case_lab-confirmed,13,42063
+"Indiana, Pennsylvania",42063,county,2026-11-13,case_lab-confirmed,4,42063
+"Indiana, Pennsylvania",42063,county,2026-11-20,case_lab-confirmed,2,42063
+"Indiana, Pennsylvania",42063,county,2026-11-23,case_lab-confirmed,1,42063
+"Indiana, Pennsylvania",42063,county,2026-11-25,case_lab-confirmed,1,42063
+"Indiana, Pennsylvania",42063,county,2026-12-02,case_lab-confirmed,3,42063
+"Indiana, Pennsylvania",42063,county,2026-12-04,case_lab-confirmed,1,42063
+"Indiana, Pennsylvania",42063,county,2026-12-11,case_lab-confirmed,4,42063
+"Indiana, Pennsylvania",42063,county,2026-12-16,case_lab-confirmed,3,42063
+"Ingham, Michigan",26065,county,2025-04-15,case_lab-confirmed,1,26065
+"Iowa, Wisconsin",55049,county,2026-08-13,case_lab-confirmed,20,55049
+"Iowa, Wisconsin",55049,county,2026-08-20,case_lab-confirmed,11,55049
+"Iowa, Wisconsin",55049,county,2026-08-28,case_lab-confirmed,18,55049
+"Iowa, Wisconsin",55049,county,2026-09-04,case_lab-confirmed,10,55049
+"Iowa, Wisconsin",55049,county,2026-10-02,case_lab-confirmed,12,55049
+"Iowa, Wisconsin",55049,county,2026-11-06,case_lab-confirmed,26,55049
+"Iowa, Wisconsin",55049,county,2026-12-04,case_lab-confirmed,1,55049
+"Iowa, Wisconsin",55049,county,2026-12-08,case_lab-confirmed,2,55049
+"Jackson, Missouri",29095,county,2026-03-03,case_lab-confirmed,1,29095
+"Jackson, Ohio",39079,county,2026-11-18,case_lab-confirmed,1,39079
+"Jackson, Ohio",39079,county,2026-12-02,case_lab-confirmed,1,39079
+"Jackson, Wisconsin",55053,county,2026-10-30,case_lab-confirmed,2,55053
+"Jackson, Wisconsin",55053,county,2026-11-13,case_lab-confirmed,43,55053
+"Jackson, Wisconsin",55053,county,2026-11-17,case_lab-confirmed,4,55053
+"Jackson, Wisconsin",55053,county,2026-11-24,case_lab-confirmed,34,55053
+"Jackson, Wisconsin",55053,county,2026-12-01,case_lab-confirmed,45,55053
+"Jackson, Wisconsin",55053,county,2026-12-04,case_lab-confirmed,56,55053
+"Jackson, Wisconsin",55053,county,2026-12-08,case_lab-confirmed,12,55053
+"Jackson, Wisconsin",55053,county,2026-12-11,case_lab-confirmed,2,55053
+"Jackson, Wisconsin",55053,county,2026-12-15,case_lab-confirmed,11,55053
+"Jackson, Wisconsin",55053,county,2026-12-18,case_lab-confirmed,4,55053
+"Jasper, Georgia",13159,county,2026-09-30,case_lab-confirmed,5,13159
+"Jasper, Missouri",29097,county,2026-12-17,case_lab-confirmed,1,29097
+"Jay, Indiana",18075,county,2026-10-30,case_lab-confirmed,1,18075
+"Jay, Indiana",18075,county,2026-11-06,case_lab-confirmed,2,18075
+"Jay, Indiana",18075,county,2026-11-12,case_lab-confirmed,1,18075
+"Jay, Indiana",18075,county,2026-11-24,case_lab-confirmed,1,18075
+"Jay, Indiana",18075,county,2026-11-25,case_lab-confirmed,1,18075
+"Jay, Indiana",18075,county,2026-12-04,case_lab-confirmed,1,18075
+"Jay, Indiana",18075,county,2026-12-07,case_lab-confirmed,2,18075
+"Jay, Indiana",18075,county,2026-12-16,case_lab-confirmed,3,18075
+"Jay, Indiana",18075,county,2026-12-17,case_lab-confirmed,2,18075
+"Jefferson, Colorado",8059,county,2026-10-15,case_lab-confirmed,1,
+"Jefferson, Indiana",18077,county,2026-11-30,case_lab-confirmed,3,18077
+"Jefferson, Indiana",18077,county,2026-12-14,case_lab-confirmed,1,18077
+"Jefferson, Kentucky",21111,county,2025-07-14,case_lab-confirmed,1,21111
+"Jefferson, Kentucky",21111,county,2025-07-28,case_lab-confirmed,1,21111
+"Jefferson, New York",36045,county,2026-10-17,case_lab-confirmed,1,36045
+"Jefferson, New York",36045,county,2026-12-05,case_lab-confirmed,1,36045
+"Jefferson, Pennsylvania",42065,county,2026-08-07,case_lab-confirmed,3,42065
+"Jefferson, Pennsylvania",42065,county,2026-08-14,case_lab-confirmed,1,42065
+"Jefferson, Pennsylvania",42065,county,2026-08-21,case_lab-confirmed,7,42065
+"Jefferson, Pennsylvania",42065,county,2026-08-28,case_lab-confirmed,5,42065
+"Jefferson, Pennsylvania",42065,county,2026-08-31,case_lab-confirmed,2,42065
+"Jefferson, Pennsylvania",42065,county,2026-09-04,case_lab-confirmed,6,42065
+"Jefferson, Pennsylvania",42065,county,2026-09-11,case_lab-confirmed,2,42065
+"Jefferson, Pennsylvania",42065,county,2026-09-18,case_lab-confirmed,6,42065
+"Jefferson, Pennsylvania",42065,county,2026-09-25,case_lab-confirmed,9,42065
+"Jefferson, Pennsylvania",42065,county,2026-10-02,case_lab-confirmed,3,42065
+"Jefferson, Pennsylvania",42065,county,2026-10-09,case_lab-confirmed,19,42065
+"Jefferson, Pennsylvania",42065,county,2026-10-16,case_lab-confirmed,2,42065
+"Jefferson, Pennsylvania",42065,county,2026-10-21,case_lab-confirmed,13,42065
+"Jefferson, Pennsylvania",42065,county,2026-10-28,case_lab-confirmed,9,42065
+"Jefferson, Pennsylvania",42065,county,2026-11-06,case_lab-confirmed,7,42065
+"Jefferson, Pennsylvania",42065,county,2026-11-13,case_lab-confirmed,7,42065
+"Jefferson, Pennsylvania",42065,county,2026-11-20,case_lab-confirmed,11,42065
+"Jefferson, Pennsylvania",42065,county,2026-11-23,case_lab-confirmed,2,42065
+"Jefferson, Pennsylvania",42065,county,2026-11-30,case_lab-confirmed,1,42065
+"Jefferson, Pennsylvania",42065,county,2026-12-04,case_lab-confirmed,7,42065
+"Jefferson, Pennsylvania",42065,county,2026-12-09,case_lab-confirmed,1,42065
+"Jefferson, Pennsylvania",42065,county,2026-12-18,case_lab-confirmed,4,42065
+"Jefferson, Wisconsin",55055,county,2026-12-01,case_lab-confirmed,1,55055
+"Jennings, Indiana",18079,county,2026-10-30,case_lab-confirmed,1,18079
+"Jennings, Indiana",18079,county,2026-11-06,case_lab-confirmed,7,18079
+"Jennings, Indiana",18079,county,2026-11-12,case_lab-confirmed,2,18079
+"Jennings, Indiana",18079,county,2026-11-24,case_lab-confirmed,3,18079
+"Jessamine, Kentucky",21113,county,2026-01-16,case_lab-confirmed,1,21113
+"Jessamine, Kentucky",21113,county,2026-01-30,case_lab-confirmed,3,21113
+"Johnston, North Carolina",37101,county,2026-02-12,case_lab-confirmed,1,37101
+"Juniata, Pennsylvania",42067,county,2026-10-09,case_lab-confirmed,1,42067
+"Juniata, Pennsylvania",42067,county,2026-10-16,case_lab-confirmed,11,42067
+"Juniata, Pennsylvania",42067,county,2026-12-02,case_lab-confirmed,6,42067
+"Juniata, Pennsylvania",42067,county,2026-12-11,case_lab-confirmed,19,42067
+"Juniata, Pennsylvania",42067,county,2026-12-16,case_lab-confirmed,4,42067
+"Juniata, Pennsylvania",42067,county,2026-12-18,case_lab-confirmed,1,42067
+"Kanabec, Minnesota",27065,county,2026-11-19,case_lab-confirmed,1,27065
+"Kanabec, Minnesota",27065,county,2026-12-03,case_lab-confirmed,1,27065
+"Kanabec, Minnesota",27065,county,2026-12-17,case_lab-confirmed,3,27065
+"Kane, Illinois",17089,county,2026-08-25,case_lab-confirmed,1,17089
+"Kane, Illinois",17089,county,2026-09-09,case_lab-confirmed,1,17089
+"Kansas City, Missouri",29,county,2026-10-16,case_lab-confirmed,1,
+"Kenai Peninsula, Alaska",2122,county,2025-01-21,case_lab-confirmed,1,
+"Kendall, Texas",48259,county,2026-03-13,case_lab-confirmed,1,48259
+"Kent, Delaware",10001,county,2026-07-20,case_lab-confirmed,1,10001
+"Kent, Delaware",10001,county,2026-07-21,case_lab-confirmed,1,10001
+"Kent, Delaware",10001,county,2026-07-22,case_lab-confirmed,2,10001
+"Kent, Delaware",10001,county,2026-07-31,case_lab-confirmed,4,10001
+"Kent, Delaware",10001,county,2026-08-14,case_lab-confirmed,14,10001
+"Kent, Delaware",10001,county,2026-09-04,case_lab-confirmed,1,10001
+"Kent, Delaware",10001,county,2026-10-09,case_lab-confirmed,2,10001
+"Kent, Delaware",10001,county,2026-11-24,case_lab-confirmed,1,10001
+"Kent, Michigan",26081,county,2025-04-04,case_lab-confirmed,1,26081
+"Kent, Michigan",26081,county,2025-07-02,case_lab-confirmed,1,26081
+"Kent, Michigan",26081,county,2025-07-24,case_lab-confirmed,2,26081
+"Kern, California",6029,county,2026-08-06,case_lab-confirmed,2,
+"King, Washington",53033,county,2025-02-27,case_lab-confirmed,1,53033
+"King, Washington",53033,county,2025-04-11,case_lab-confirmed,1,53033
+"King, Washington",53033,county,2025-04-24,case_lab-confirmed,1,53033
+"King, Washington",53033,county,2025-05-20,case_lab-confirmed,1,53033
+"King, Washington",53033,county,2025-06-24,case_lab-confirmed,2,53033
+"King, Washington",53033,county,2025-10-28,case_lab-confirmed,1,53033
+"King, Washington",53033,county,2026-04-01,case_lab-confirmed,2,53033
+"King, Washington",53033,county,2026-04-10,case_lab-confirmed,1,53033
+"Kiowa, Kansas",20097,county,2025-03-31,case_lab-confirmed,6,20097
+"Kittitas, Washington",53037,county,2026-01-16,case_lab-confirmed,1,53037
+"Kittitas, Washington",53037,county,2026-04-03,case_lab-confirmed,1,53037
+"Kittitas, Washington",53037,county,2026-04-13,case_lab-confirmed,2,53037
+"Kittitas, Washington",53037,county,2026-04-14,case_lab-confirmed,1,53037
+"Kittitas, Washington",53037,county,2026-04-29,case_lab-confirmed,2,53037
+"Kittson, Minnesota",27069,county,2026-12-10,case_lab-confirmed,1,27069
+"Knox, Ohio",39083,county,2025-03-31,case_lab-confirmed,6,39083
+"Knox, Ohio",39083,county,2025-04-02,case_lab-confirmed,1,39083
+"Knox, Ohio",39083,county,2025-04-06,case_lab-confirmed,1,39083
+"Knox, Ohio",39083,county,2025-04-09,case_lab-confirmed,6,39083
+"Knox, Ohio",39083,county,2026-07-25,case_lab-confirmed,1,39083
+"Knox, Ohio",39083,county,2026-08-21,case_lab-confirmed,1,39083
+"Knox, Ohio",39083,county,2026-08-28,case_lab-confirmed,2,39083
+"Knox, Ohio",39083,county,2026-09-08,case_lab-confirmed,1,39083
+"Kootenai, Idaho",16055,county,2025-08-12,case_lab-confirmed,1,16055
+"Kootenai, Idaho",16055,county,2026-03-09,case_lab-confirmed,1,16055
+"Kosciusko, Indiana",18085,county,2026-10-30,case_lab-confirmed,1,18085
+"Kosciusko, Indiana",18085,county,2026-11-12,case_lab-confirmed,1,18085
+"Kosciusko, Indiana",18085,county,2026-11-25,case_lab-confirmed,3,18085
+"LaGrange, Indiana",18087,county,2026-10-02,case_lab-confirmed,2,18087
+"LaGrange, Indiana",18087,county,2026-10-09,case_lab-confirmed,1,18087
+"LaGrange, Indiana",18087,county,2026-10-16,case_lab-confirmed,2,18087
+"LaGrange, Indiana",18087,county,2026-10-22,case_lab-confirmed,3,18087
+"LaGrange, Indiana",18087,county,2026-10-30,case_lab-confirmed,14,18087
+"LaGrange, Indiana",18087,county,2026-11-06,case_lab-confirmed,9,18087
+"LaGrange, Indiana",18087,county,2026-11-12,case_lab-confirmed,5,18087
+"LaGrange, Indiana",18087,county,2026-11-17,case_lab-confirmed,2,18087
+"LaGrange, Indiana",18087,county,2026-11-24,case_lab-confirmed,6,18087
+"LaGrange, Indiana",18087,county,2026-12-02,case_lab-confirmed,22,18087
+"LaGrange, Indiana",18087,county,2026-12-04,case_lab-confirmed,5,18087
+"LaGrange, Indiana",18087,county,2026-12-07,case_lab-confirmed,5,18087
+"LaGrange, Indiana",18087,county,2026-12-11,case_lab-confirmed,10,18087
+"LaGrange, Indiana",18087,county,2026-12-16,case_lab-confirmed,3,18087
+"LaGrange, Indiana",18087,county,2026-12-18,case_lab-confirmed,7,18087
+"Lafayette, Wisconsin",55065,county,2026-08-13,case_lab-confirmed,1,55065
+"Lafayette, Wisconsin",55065,county,2026-08-20,case_lab-confirmed,9,55065
+"Lafayette, Wisconsin",55065,county,2026-08-28,case_lab-confirmed,30,55065
+"Lafayette, Wisconsin",55065,county,2026-09-04,case_lab-confirmed,22,55065
+"Lafayette, Wisconsin",55065,county,2026-09-11,case_lab-confirmed,14,55065
+"Lafayette, Wisconsin",55065,county,2026-09-22,case_lab-confirmed,3,55065
+"Lafayette, Wisconsin",55065,county,2026-10-02,case_lab-confirmed,1,55065
+"Lafayette, Wisconsin",55065,county,2026-10-09,case_lab-confirmed,19,55065
+"Lafayette, Wisconsin",55065,county,2026-10-30,case_lab-confirmed,13,55065
+"Lafayette, Wisconsin",55065,county,2026-11-06,case_lab-confirmed,10,55065
+"Lafayette, Wisconsin",55065,county,2026-11-17,case_lab-confirmed,2,55065
+"Lafayette, Wisconsin",55065,county,2026-11-24,case_lab-confirmed,12,55065
+"Lafayette, Wisconsin",55065,county,2026-12-01,case_lab-confirmed,1,55065
+"Lafayette, Wisconsin",55065,county,2026-12-04,case_lab-confirmed,38,55065
+"Lafayette, Wisconsin",55065,county,2026-12-08,case_lab-confirmed,100,55065
+"Lafayette, Wisconsin",55065,county,2026-12-11,case_lab-confirmed,182,55065
+"Lake, Colorado",8065,county,2026-04-22,case_lab-confirmed,1,
+"Lake, Colorado",8065,county,2026-04-23,case_lab-confirmed,3,
+"Lake, Colorado",8065,county,2026-05-19,case_lab-confirmed,2,
+"Lake, Indiana",18089,county,2025-10-17,case_lab-confirmed,1,18089
+"Lake, Indiana",18089,county,2025-10-31,case_lab-confirmed,1,18089
+"Lamar, Texas",48277,county,2025-03-20,case_lab-confirmed,10,48277
+"Lamar, Texas",48277,county,2025-04-04,case_lab-confirmed,1,48277
+"Lamar, Texas",48277,county,2025-04-25,case_lab-confirmed,3,48277
+"Lamar, Texas",48277,county,2025-04-29,case_lab-confirmed,3,48277
+"Lamar, Texas",48277,county,2025-05-06,case_lab-confirmed,1,48277
+"Lamar, Texas",48277,county,2025-05-09,case_lab-confirmed,1,48277
+"Lamar, Texas",48277,county,2025-05-23,case_lab-confirmed,1,48277
+"Lamar, Texas",48277,county,2025-06-03,case_lab-confirmed,1,48277
+"Lamar, Texas",48277,county,2025-06-17,case_lab-confirmed,2,48277
+"Lamar, Texas",48277,county,2025-07-01,case_lab-confirmed,3,48277
+"Lamar, Texas",48277,county,2025-07-08,case_lab-confirmed,2,48277
+"Lamb, Texas",48279,county,2025-03-20,case_lab-confirmed,1,48279
+"Lamoille, Vermont",50015,county,2025-03-11,case_lab-confirmed,1,50015
+"Lancaster, Nebraska",31109,county,2026-01-30,case_lab-confirmed,1,31109
+"Lancaster, Pennsylvania",42071,county,2025-04-13,case_lab-confirmed,1,42071
+"Lancaster, Pennsylvania",42071,county,2026-02-03,case_lab-confirmed,5,42071
+"Lancaster, Pennsylvania",42071,county,2026-02-12,case_lab-confirmed,1,42071
+"Lancaster, Pennsylvania",42071,county,2026-02-20,case_lab-confirmed,1,42071
+"Lancaster, Pennsylvania",42071,county,2026-02-25,case_lab-confirmed,1,42071
+"Lancaster, Pennsylvania",42071,county,2026-05-27,case_lab-confirmed,10,42071
+"Lancaster, Pennsylvania",42071,county,2026-06-05,case_lab-confirmed,16,42071
+"Lancaster, Pennsylvania",42071,county,2026-06-12,case_lab-confirmed,4,42071
+"Lancaster, Pennsylvania",42071,county,2026-06-18,case_lab-confirmed,2,42071
+"Lancaster, Pennsylvania",42071,county,2026-06-26,case_lab-confirmed,9,42071
+"Lancaster, Pennsylvania",42071,county,2026-07-01,case_lab-confirmed,2,42071
+"Lancaster, Pennsylvania",42071,county,2026-07-10,case_lab-confirmed,12,42071
+"Lancaster, Pennsylvania",42071,county,2026-07-17,case_lab-confirmed,5,42071
+"Lancaster, Pennsylvania",42071,county,2026-07-20,case_lab-confirmed,1,42071
+"Lancaster, Pennsylvania",42071,county,2026-07-22,case_lab-confirmed,10,42071
+"Lancaster, Pennsylvania",42071,county,2026-07-31,case_lab-confirmed,19,42071
+"Lancaster, Pennsylvania",42071,county,2026-08-07,case_lab-confirmed,34,42071
+"Lancaster, Pennsylvania",42071,county,2026-08-14,case_lab-confirmed,28,42071
+"Lancaster, Pennsylvania",42071,county,2026-08-21,case_lab-confirmed,20,42071
+"Lancaster, Pennsylvania",42071,county,2026-08-28,case_lab-confirmed,30,42071
+"Lancaster, Pennsylvania",42071,county,2026-08-31,case_lab-confirmed,17,42071
+"Lancaster, Pennsylvania",42071,county,2026-09-04,case_lab-confirmed,19,42071
+"Lancaster, Pennsylvania",42071,county,2026-09-11,case_lab-confirmed,49,42071
+"Lancaster, Pennsylvania",42071,county,2026-09-18,case_lab-confirmed,29,42071
+"Lancaster, Pennsylvania",42071,county,2026-09-25,case_lab-confirmed,35,42071
+"Lancaster, Pennsylvania",42071,county,2026-10-02,case_lab-confirmed,32,42071
+"Lancaster, Pennsylvania",42071,county,2026-10-09,case_lab-confirmed,24,42071
+"Lancaster, Pennsylvania",42071,county,2026-10-16,case_lab-confirmed,37,42071
+"Lancaster, Pennsylvania",42071,county,2026-10-21,case_lab-confirmed,15,42071
+"Lancaster, Pennsylvania",42071,county,2026-10-28,case_lab-confirmed,20,42071
+"Lancaster, Pennsylvania",42071,county,2026-11-06,case_lab-confirmed,21,42071
+"Lancaster, Pennsylvania",42071,county,2026-11-13,case_lab-confirmed,20,42071
+"Lancaster, Pennsylvania",42071,county,2026-11-20,case_lab-confirmed,29,42071
+"Lancaster, Pennsylvania",42071,county,2026-11-25,case_lab-confirmed,14,42071
+"Lancaster, Pennsylvania",42071,county,2026-12-02,case_lab-confirmed,36,42071
+"Lancaster, Pennsylvania",42071,county,2026-12-04,case_lab-confirmed,17,42071
+"Lancaster, Pennsylvania",42071,county,2026-12-11,case_lab-confirmed,42,42071
+"Lancaster, Pennsylvania",42071,county,2026-12-16,case_lab-confirmed,25,42071
+"Lancaster, Pennsylvania",42071,county,2026-12-18,case_lab-confirmed,9,42071
+"Langlade, Wisconsin",55067,county,2026-12-04,case_lab-confirmed,1,55067
+"Langlade, Wisconsin",55067,county,2026-12-11,case_lab-confirmed,10,55067
+"Larimer, Colorado",8069,county,2026-07-03,case_lab-confirmed,1,
+"Laurel, Kentucky",21125,county,2026-10-09,case_lab-confirmed,7,21125
+"Laurel, Kentucky",21125,county,2026-10-16,case_lab-confirmed,49,21125
+"Lea, New Mexico",35025,county,2025-02-11,case_lab-confirmed,1,35025
+"Lea, New Mexico",35025,county,2025-02-14,case_lab-confirmed,2,35025
+"Lea, New Mexico",35025,county,2025-03-07,case_lab-confirmed,27,35025
+"Lea, New Mexico",35025,county,2025-03-11,case_lab-confirmed,2,35025
+"Lea, New Mexico",35025,county,2025-04-04,case_lab-confirmed,20,35025
+"Lea, New Mexico",35025,county,2025-04-08,case_lab-confirmed,1,35025
+"Lea, New Mexico",35025,county,2025-04-11,case_lab-confirmed,2,35025
+"Lea, New Mexico",35025,county,2025-04-15,case_lab-confirmed,4,35025
+"Lea, New Mexico",35025,county,2025-04-23,case_lab-confirmed,2,35025
+"Lea, New Mexico",35025,county,2025-05-09,case_lab-confirmed,3,35025
+"Lea, New Mexico",35025,county,2025-05-16,case_lab-confirmed,1,35025
+"Lea, New Mexico",35025,county,2025-05-27,case_lab-confirmed,1,35025
+"Lea, New Mexico",35025,county,2025-06-03,case_lab-confirmed,1,35025
+"Lebanon, Pennsylvania",42075,county,2026-05-06,case_lab-confirmed,11,42075
+"Lebanon, Pennsylvania",42075,county,2026-05-27,case_lab-confirmed,3,42075
+"Lebanon, Pennsylvania",42075,county,2026-06-05,case_lab-confirmed,5,42075
+"Lebanon, Pennsylvania",42075,county,2026-06-18,case_lab-confirmed,1,42075
+"Lebanon, Pennsylvania",42075,county,2026-08-21,case_lab-confirmed,1,42075
+"Lebanon, Pennsylvania",42075,county,2026-10-28,case_lab-confirmed,1,42075
+"Lebanon, Pennsylvania",42075,county,2026-11-20,case_lab-confirmed,1,42075
+"Lebanon, Pennsylvania",42075,county,2026-12-09,case_lab-confirmed,1,42075
+"Lee, Florida",12071,county,2026-01-30,case_lab-confirmed,1,12071
+"Lee, Florida",12071,county,2026-02-21,case_lab-confirmed,1,12071
+"Lee, Florida",12071,county,2026-03-14,case_lab-confirmed,1,12071
+"Lehigh, Pennsylvania",42077,county,2026-08-07,case_lab-confirmed,2,42077
+"Leon, Florida",12073,county,2025-06-07,case_lab-confirmed,1,12073
+"Leon, Florida",12073,county,2025-06-28,case_lab-confirmed,1,12073
+"Lewis and Clark, Montana",30049,county,2025-08-12,case_lab-confirmed,1,30049
+"Lewis and Clark, Montana",30049,county,2025-08-24,case_lab-confirmed,1,30049
+"Lewis and Clark, Montana",30049,county,2026-03-15,case_lab-confirmed,3,30049
+"Lewis and Clark, Montana",30049,county,2026-03-22,case_lab-confirmed,2,30049
+"Lewis, Kentucky",21135,county,2026-09-18,case_lab-confirmed,2,21135
+"Lewis, Missouri",29111,county,2026-12-10,case_lab-confirmed,6,29111
+"Lewis, Missouri",29111,county,2026-12-17,case_lab-confirmed,3,29111
+"Lewis, New York",36049,county,2026-10-06,case_lab-confirmed,2,36049
+"Lewis, New York",36049,county,2026-10-10,case_lab-confirmed,11,36049
+"Lewis, New York",36049,county,2026-10-17,case_lab-confirmed,2,36049
+"Lewis, New York",36049,county,2026-11-07,case_lab-confirmed,1,36049
+"Lincoln, North Carolina",37109,county,2026-02-06,case_lab-confirmed,1,37109
+"Lincoln, South Dakota",46083,county,2025-06-21,case_lab-confirmed,2,46083
+"Lincoln, South Dakota",46083,county,2025-06-28,case_lab-confirmed,6,46083
+"Linn, Oregon",41043,county,2026-01-12,case_lab-confirmed,2,41043
+"Logan, Kentucky",21141,county,2026-12-07,case_lab-confirmed,5,21141
+"Logan, Kentucky",21141,county,2026-12-10,case_lab-confirmed,23,21141
+"Logan, Kentucky",21141,county,2026-12-18,case_lab-confirmed,1,21141
+"Logan, Ohio",39091,county,2026-12-17,case_lab-confirmed,1,39091
+"Los Angeles, California",6037,county,2025-03-11,case_lab-confirmed,1,
+"Los Angeles, California",6037,county,2025-04-25,case_lab-confirmed,1,
+"Los Angeles, California",6037,county,2025-05-07,case_lab-confirmed,1,
+"Los Angeles, California",6037,county,2025-06-06,case_lab-confirmed,1,
+"Los Angeles, California",6037,county,2025-06-12,case_lab-confirmed,1,
+"Los Angeles, California",6037,county,2026-01-30,case_lab-confirmed,1,
+"Los Angeles, California",6037,county,2026-01-31,case_lab-confirmed,1,
+"Los Angeles, California",6037,county,2026-02-02,case_lab-confirmed,1,
+"Los Angeles, California",6037,county,2026-02-19,case_lab-confirmed,1,
+"Los Angeles, California",6037,county,2026-05-18,case_lab-confirmed,1,
+"Los Angeles, California",6037,county,2026-06-24,case_lab-confirmed,1,
+"Los Angeles, California",6037,county,2026-07-08,case_lab-confirmed,1,
+"Lubbock, Texas",48303,county,2025-02-18,case_lab-confirmed,1,48303
+"Lubbock, Texas",48303,county,2025-02-28,case_lab-confirmed,1,48303
+"Lubbock, Texas",48303,county,2025-03-18,case_lab-confirmed,3,48303
+"Lubbock, Texas",48303,county,2025-03-20,case_lab-confirmed,18,48303
+"Lubbock, Texas",48303,county,2025-04-02,case_lab-confirmed,4,48303
+"Lubbock, Texas",48303,county,2025-04-04,case_lab-confirmed,6,48303
+"Lubbock, Texas",48303,county,2025-04-08,case_lab-confirmed,3,48303
+"Lubbock, Texas",48303,county,2025-04-11,case_lab-confirmed,2,48303
+"Lubbock, Texas",48303,county,2025-04-15,case_lab-confirmed,3,48303
+"Lubbock, Texas",48303,county,2025-04-18,case_lab-confirmed,1,48303
+"Lubbock, Texas",48303,county,2025-04-23,case_lab-confirmed,5,48303
+"Lubbock, Texas",48303,county,2025-04-29,case_lab-confirmed,1,48303
+"Lubbock, Texas",48303,county,2025-05-02,case_lab-confirmed,2,48303
+"Lubbock, Texas",48303,county,2025-05-06,case_lab-confirmed,1,48303
+"Lubbock, Texas",48303,county,2025-05-13,case_lab-confirmed,1,48303
+"Lubbock, Texas",48303,county,2026-03-13,case_lab-confirmed,1,48303
+"Luna, New Mexico",35029,county,2025-06-27,case_lab-confirmed,5,35029
+"Luna, New Mexico",35029,county,2025-07-01,case_lab-confirmed,8,35029
+"Luna, New Mexico",35029,county,2025-07-03,case_lab-confirmed,1,35029
+"Luna, New Mexico",35029,county,2026-02-24,case_lab-confirmed,2,35029
+"Luna, New Mexico",35029,county,2026-03-09,case_lab-confirmed,3,35029
+"Luna, New Mexico",35029,county,2026-03-11,case_lab-confirmed,3,35029
+"Luna, New Mexico",35029,county,2026-03-22,case_lab-confirmed,3,35029
+"Luna, New Mexico",35029,county,2026-05-26,case_lab-confirmed,1,35029
+"Lycoming, Pennsylvania",42081,county,2026-08-21,case_lab-confirmed,1,42081
+"Lycoming, Pennsylvania",42081,county,2026-08-28,case_lab-confirmed,2,42081
+"Lycoming, Pennsylvania",42081,county,2026-09-25,case_lab-confirmed,1,42081
+"Lycoming, Pennsylvania",42081,county,2026-10-16,case_lab-confirmed,1,42081
+"Lycoming, Pennsylvania",42081,county,2026-10-28,case_lab-confirmed,1,42081
+"Lycoming, Pennsylvania",42081,county,2026-11-06,case_lab-confirmed,2,42081
+"Lycoming, Pennsylvania",42081,county,2026-11-20,case_lab-confirmed,5,42081
+"Lycoming, Pennsylvania",42081,county,2026-11-25,case_lab-confirmed,3,42081
+"Lycoming, Pennsylvania",42081,county,2026-12-07,case_lab-confirmed,1,42081
+"Lycoming, Pennsylvania",42081,county,2026-12-16,case_lab-confirmed,2,42081
+"Lynn, Texas",48305,county,2025-02-14,case_lab-confirmed,1,48305
+"Lynn, Texas",48305,county,2025-02-28,case_lab-confirmed,1,48305
+"Macomb, Michigan",26099,county,2025-04-04,case_lab-confirmed,1,26099
+"Macomb, Michigan",26099,county,2025-06-11,case_lab-confirmed,1,26099
+"Macomb, Michigan",26099,county,2026-04-23,case_lab-confirmed,1,26099
+"Macomb, Michigan",26099,county,2026-05-07,case_lab-confirmed,1,26099
+"Macon, Georgia",13193,county,2026-10-13,case_lab-confirmed,1,13193
+"Macon, Georgia",13193,county,2026-10-27,case_lab-confirmed,3,13193
+"Macon, Georgia",13193,county,2026-11-10,case_lab-confirmed,3,13193
+"Macon, Missouri",29121,county,2026-12-10,case_lab-confirmed,3,29121
+"Macon, Missouri",29121,county,2026-12-17,case_lab-confirmed,1,29121
+"Madison, Idaho",16065,county,2025-12-31,case_lab-confirmed,1,16065
+"Madison, Idaho",16065,county,2026-01-11,case_lab-confirmed,2,16065
+"Madison, Illinois",17119,county,2026-09-24,case_lab-confirmed,3,17119
+"Madison, Indiana",18095,county,2026-12-07,case_lab-confirmed,1,18095
+"Madison, New York",36053,county,2026-09-19,case_lab-confirmed,1,36053
+"Madison, New York",36053,county,2026-10-06,case_lab-confirmed,2,36053
+"Madison, New York",36053,county,2026-10-17,case_lab-confirmed,7,36053
+"Mahoning, Ohio",39099,county,2026-11-10,case_lab-confirmed,1,39099
+"Mahoning, Ohio",39099,county,2026-11-18,case_lab-confirmed,1,39099
+"Manatee, Florida",12081,county,2026-01-06,case_lab-confirmed,1,12081
+"Manatee, Florida",12081,county,2026-02-07,case_lab-confirmed,2,12081
+"Marathon, Wisconsin",55073,county,2026-09-15,case_lab-confirmed,1,55073
+"Marathon, Wisconsin",55073,county,2026-10-02,case_lab-confirmed,4,55073
+"Marathon, Wisconsin",55073,county,2026-10-09,case_lab-confirmed,1,55073
+"Marathon, Wisconsin",55073,county,2026-11-24,case_lab-confirmed,2,55073
+"Marathon, Wisconsin",55073,county,2026-12-01,case_lab-confirmed,1,55073
+"Marathon, Wisconsin",55073,county,2026-12-04,case_lab-confirmed,1,55073
+"Marathon, Wisconsin",55073,county,2026-12-11,case_lab-confirmed,3,55073
+"Marathon, Wisconsin",55073,county,2026-12-15,case_lab-confirmed,3,55073
+"Marathon, Wisconsin",55073,county,2026-12-18,case_lab-confirmed,3,55073
+"Maricopa, Arizona",4013,county,2026-01-20,case_lab-confirmed,1,
+"Maricopa, Arizona",4013,county,2026-02-03,case_lab-confirmed,2,
+"Maricopa, Arizona",4013,county,2026-02-17,case_lab-confirmed,1,
+"Maricopa, Arizona",4013,county,2026-04-14,case_lab-confirmed,1,
+"Maricopa, Arizona",4013,county,2026-04-21,case_lab-confirmed,4,
+"Maricopa, Arizona",4013,county,2026-04-28,case_lab-confirmed,1,
+"Maricopa, Arizona",4013,county,2026-05-12,case_lab-confirmed,4,
+"Maricopa, Arizona",4013,county,2026-05-19,case_lab-confirmed,1,
+"Maricopa, Arizona",4013,county,2026-06-23,case_lab-confirmed,1,
+"Maricopa, Arizona",4013,county,2026-07-07,case_lab-confirmed,1,
+"Maricopa, Arizona",4013,county,2026-07-14,case_lab-confirmed,1,
+"Maricopa, Arizona",4013,county,2026-07-17,case_lab-confirmed,3,
+"Maricopa, Arizona",4013,county,2026-07-22,case_lab-confirmed,4,
+"Maricopa, Arizona",4013,county,2026-08-04,case_lab-confirmed,1,
+"Maricopa, Arizona",4013,county,2026-08-11,case_lab-confirmed,1,
+"Maricopa, Arizona",4013,county,2026-09-15,case_lab-confirmed,1,
+"Marquette, Michigan",26103,county,2025-05-30,case_lab-confirmed,1,26103
+"Marquette, Michigan",26103,county,2025-06-02,case_lab-confirmed,1,26103
+"Marquette, Wisconsin",55077,county,2026-10-30,case_lab-confirmed,1,55077
+"Marquette, Wisconsin",55077,county,2026-11-06,case_lab-confirmed,1,55077
+"Marquette, Wisconsin",55077,county,2026-11-13,case_lab-confirmed,8,55077
+"Marquette, Wisconsin",55077,county,2026-11-17,case_lab-confirmed,20,55077
+"Marquette, Wisconsin",55077,county,2026-11-24,case_lab-confirmed,40,55077
+"Marquette, Wisconsin",55077,county,2026-12-01,case_lab-confirmed,19,55077
+"Marquette, Wisconsin",55077,county,2026-12-04,case_lab-confirmed,9,55077
+"Marquette, Wisconsin",55077,county,2026-12-11,case_lab-confirmed,5,55077
+"Marquette, Wisconsin",55077,county,2026-12-15,case_lab-confirmed,10,55077
+"Marquette, Wisconsin",55077,county,2026-12-18,case_lab-confirmed,2,55077
+"Martin, Texas",48317,county,2025-02-25,case_lab-confirmed,3,48317
+"McKean, Pennsylvania",42083,county,2026-09-04,case_lab-confirmed,3,42083
+"McKean, Pennsylvania",42083,county,2026-09-08,case_lab-confirmed,5,42083
+"McKean, Pennsylvania",42083,county,2026-09-18,case_lab-confirmed,1,42083
+"McKean, Pennsylvania",42083,county,2026-10-02,case_lab-confirmed,2,42083
+"McKean, Pennsylvania",42083,county,2026-10-09,case_lab-confirmed,1,42083
+"McKean, Pennsylvania",42083,county,2026-10-21,case_lab-confirmed,5,42083
+"McKean, Pennsylvania",42083,county,2026-11-06,case_lab-confirmed,2,42083
+"McLennan, Texas",48309,county,2025-05-23,case_lab-confirmed,1,48309
+"McLennan, Texas",48309,county,2025-05-30,case_lab-confirmed,7,48309
+"McLennan, Texas",48309,county,2025-06-17,case_lab-confirmed,1,48309
+"Meade, South Dakota",46093,county,2025-06-02,case_lab-confirmed,1,46093
+"Meade, South Dakota",46093,county,2025-06-14,case_lab-confirmed,1,46093
+"Mecklenburg, North Carolina",37119,county,2026-01-23,case_lab-confirmed,2,37119
+"Mecklenburg, North Carolina",37119,county,2026-01-30,case_lab-confirmed,1,37119
+"Mecosta, Michigan",26107,county,2026-12-10,case_lab-confirmed,3,26107
+"Mecosta, Michigan",26107,county,2026-12-17,case_lab-confirmed,3,26107
+"Medina, Ohio",39103,county,2026-10-13,case_lab-confirmed,15,39103
+"Medina, Ohio",39103,county,2026-10-20,case_lab-confirmed,3,39103
+"Medina, Ohio",39103,county,2026-10-28,case_lab-confirmed,9,39103
+"Medina, Ohio",39103,county,2026-11-10,case_lab-confirmed,1,39103
+"Medina, Ohio",39103,county,2026-11-24,case_lab-confirmed,12,39103
+"Medina, Ohio",39103,county,2026-12-02,case_lab-confirmed,13,39103
+"Medina, Ohio",39103,county,2026-12-10,case_lab-confirmed,1,39103
+"Medina, Ohio",39103,county,2026-12-17,case_lab-confirmed,20,39103
+"Meigs, Ohio",39105,county,2026-08-21,case_lab-confirmed,4,39105
+"Memphis-Shelby County Region, Tennessee",,county,2026-07-05,case_lab-confirmed,1,
+"Mercer, Ohio",39107,county,2026-11-04,case_lab-confirmed,4,39107
+"Mercer, Ohio",39107,county,2026-11-24,case_lab-confirmed,4,39107
+"Mercer, Ohio",39107,county,2026-12-02,case_lab-confirmed,2,39107
+"Mercer, Ohio",39107,county,2026-12-10,case_lab-confirmed,1,39107
+"Mercer, Ohio",39107,county,2026-12-17,case_lab-confirmed,5,39107
+"Mercer, Pennsylvania",42085,county,2026-08-21,case_lab-confirmed,1,42085
+"Mercer, Pennsylvania",42085,county,2026-08-28,case_lab-confirmed,2,42085
+"Mercer, Pennsylvania",42085,county,2026-09-04,case_lab-confirmed,1,42085
+"Mercer, Pennsylvania",42085,county,2026-09-18,case_lab-confirmed,3,42085
+"Mercer, Pennsylvania",42085,county,2026-09-25,case_lab-confirmed,13,42085
+"Mercer, Pennsylvania",42085,county,2026-10-09,case_lab-confirmed,5,42085
+"Mercer, Pennsylvania",42085,county,2026-10-16,case_lab-confirmed,1,42085
+"Mercer, Pennsylvania",42085,county,2026-10-28,case_lab-confirmed,3,42085
+"Mercer, Pennsylvania",42085,county,2026-11-06,case_lab-confirmed,2,42085
+"Mercer, Pennsylvania",42085,county,2026-11-13,case_lab-confirmed,1,42085
+"Mercer, Pennsylvania",42085,county,2026-11-20,case_lab-confirmed,2,42085
+"Mercer, Pennsylvania",42085,county,2026-12-09,case_lab-confirmed,2,42085
+"Mesa, Colorado",8077,county,2025-08-15,case_lab-confirmed,1,
+"Mesa, Colorado",8077,county,2025-08-18,case_lab-confirmed,1,
+"Mesa, Colorado",8077,county,2025-08-30,case_lab-confirmed,5,
+"Mesa, Colorado",8077,county,2025-10-15,case_lab-confirmed,4,
+"Miami, Indiana",18103,county,2026-10-09,case_lab-confirmed,1,18103
+"Miami, Indiana",18103,county,2026-10-22,case_lab-confirmed,9,18103
+"Miami-Dade, Florida",12086,county,2025-03-06,case_lab-confirmed,1,12086
+"Miami-Dade, Florida",12086,county,2026-01-27,case_lab-confirmed,1,12086
+"Mid-Cumberland Region, Tennessee",0,county,2025-03-17,case_lab-confirmed,1,
+"Mid-Cumberland Region, Tennessee",0,county,2025-03-28,case_lab-confirmed,1,
+"Mid-Cumberland Region, Tennessee",0,county,2025-09-08,case_lab-confirmed,1,
+"Mid-Cumberland Region, Tennessee",0,county,2026-07-10,case_lab-confirmed,1,
+"Midland, Texas",48329,county,2025-03-20,case_lab-confirmed,1,48329
+"Midland, Texas",48329,county,2025-04-15,case_lab-confirmed,1,48329
+"Midland, Texas",48329,county,2025-04-23,case_lab-confirmed,1,48329
+"Midland, Texas",48329,county,2025-05-23,case_lab-confirmed,2,48329
+"Midland, Texas",48329,county,2025-06-10,case_lab-confirmed,1,48329
+"Midland, Texas",48329,county,2025-08-07,case_lab-confirmed,1,48329
+"Mifflin, Pennsylvania",42087,county,2026-07-22,case_lab-confirmed,1,42087
+"Mifflin, Pennsylvania",42087,county,2026-08-07,case_lab-confirmed,5,42087
+"Mifflin, Pennsylvania",42087,county,2026-08-14,case_lab-confirmed,8,42087
+"Mifflin, Pennsylvania",42087,county,2026-08-21,case_lab-confirmed,11,42087
+"Mifflin, Pennsylvania",42087,county,2026-08-28,case_lab-confirmed,18,42087
+"Mifflin, Pennsylvania",42087,county,2026-09-04,case_lab-confirmed,14,42087
+"Mifflin, Pennsylvania",42087,county,2026-09-11,case_lab-confirmed,17,42087
+"Mifflin, Pennsylvania",42087,county,2026-09-18,case_lab-confirmed,19,42087
+"Mifflin, Pennsylvania",42087,county,2026-09-25,case_lab-confirmed,9,42087
+"Mifflin, Pennsylvania",42087,county,2026-10-02,case_lab-confirmed,15,42087
+"Mifflin, Pennsylvania",42087,county,2026-10-09,case_lab-confirmed,50,42087
+"Mifflin, Pennsylvania",42087,county,2026-10-16,case_lab-confirmed,26,42087
+"Mifflin, Pennsylvania",42087,county,2026-10-28,case_lab-confirmed,5,42087
+"Mifflin, Pennsylvania",42087,county,2026-11-06,case_lab-confirmed,7,42087
+"Mifflin, Pennsylvania",42087,county,2026-11-25,case_lab-confirmed,4,42087
+"Mifflin, Pennsylvania",42087,county,2026-12-02,case_lab-confirmed,3,42087
+"Mifflin, Pennsylvania",42087,county,2026-12-09,case_lab-confirmed,4,42087
+"Mifflin, Pennsylvania",42087,county,2026-12-16,case_lab-confirmed,1,42087
+"Mille Lacs, Minnesota",27095,county,2026-12-03,case_lab-confirmed,1,27095
+"Mille Lacs, Minnesota",27095,county,2026-12-10,case_lab-confirmed,1,27095
+"Mille Lacs, Minnesota",27095,county,2026-12-17,case_lab-confirmed,4,27095
+"Missaukee, Michigan",26113,county,2026-08-13,case_lab-confirmed,1,26113
+"Mohave, Arizona",4015,county,2025-08-12,case_lab-confirmed,1,
+"Mohave, Arizona",4015,county,2025-08-19,case_lab-confirmed,8,
+"Mohave, Arizona",4015,county,2025-08-26,case_lab-confirmed,3,
+"Mohave, Arizona",4015,county,2025-09-02,case_lab-confirmed,12,
+"Mohave, Arizona",4015,county,2025-09-09,case_lab-confirmed,6,
+"Mohave, Arizona",4015,county,2025-09-16,case_lab-confirmed,12,
+"Mohave, Arizona",4015,county,2025-09-23,case_lab-confirmed,6,
+"Mohave, Arizona",4015,county,2025-09-30,case_lab-confirmed,7,
+"Mohave, Arizona",4015,county,2025-10-07,case_lab-confirmed,4,
+"Mohave, Arizona",4015,county,2025-10-14,case_lab-confirmed,14,
+"Mohave, Arizona",4015,county,2025-10-21,case_lab-confirmed,7,
+"Mohave, Arizona",4015,county,2025-10-28,case_lab-confirmed,13,
+"Mohave, Arizona",4015,county,2025-11-04,case_lab-confirmed,14,
+"Mohave, Arizona",4015,county,2025-11-11,case_lab-confirmed,17,
+"Mohave, Arizona",4015,county,2025-11-18,case_lab-confirmed,9,
+"Mohave, Arizona",4015,county,2025-11-25,case_lab-confirmed,16,
+"Mohave, Arizona",4015,county,2025-12-02,case_lab-confirmed,2,
+"Mohave, Arizona",4015,county,2025-12-09,case_lab-confirmed,21,
+"Mohave, Arizona",4015,county,2025-12-16,case_lab-confirmed,14,
+"Mohave, Arizona",4015,county,2025-12-23,case_lab-confirmed,5,
+"Mohave, Arizona",4015,county,2025-12-30,case_lab-confirmed,9,
+"Mohave, Arizona",4015,county,2025-12-31,case_lab-confirmed,16,
+"Mohave, Arizona",4015,county,2026-01-13,case_lab-confirmed,1,
+"Mohave, Arizona",4015,county,2026-01-20,case_lab-confirmed,5,
+"Mohave, Arizona",4015,county,2026-01-27,case_lab-confirmed,9,
+"Mohave, Arizona",4015,county,2026-02-03,case_lab-confirmed,8,
+"Mohave, Arizona",4015,county,2026-02-10,case_lab-confirmed,10,
+"Mohave, Arizona",4015,county,2026-02-17,case_lab-confirmed,5,
+"Mohave, Arizona",4015,county,2026-02-24,case_lab-confirmed,6,
+"Mohave, Arizona",4015,county,2026-03-03,case_lab-confirmed,1,
+"Mohave, Arizona",4015,county,2026-03-17,case_lab-confirmed,2,
+"Mohave, Arizona",4015,county,2026-03-24,case_lab-confirmed,1,
+"Mohave, Arizona",4015,county,2026-03-31,case_lab-confirmed,10,
+"Mohave, Arizona",4015,county,2026-04-07,case_lab-confirmed,1,
+"Mohave, Arizona",4015,county,2026-04-14,case_lab-confirmed,6,
+"Mohave, Arizona",4015,county,2026-04-21,case_lab-confirmed,1,
+"Mohave, Arizona",4015,county,2026-05-06,case_lab-confirmed,3,
+"Monroe, Michigan",26115,county,2026-04-02,case_lab-confirmed,1,26115
+"Monroe, Ohio",39111,county,2026-11-24,case_lab-confirmed,1,39111
+"Monroe, Wisconsin",55081,county,2026-11-13,case_lab-confirmed,1,55081
+"Monroe, Wisconsin",55081,county,2026-11-24,case_lab-confirmed,5,55081
+"Monroe, Wisconsin",55081,county,2026-12-01,case_lab-confirmed,30,55081
+"Monroe, Wisconsin",55081,county,2026-12-04,case_lab-confirmed,40,55081
+"Monroe, Wisconsin",55081,county,2026-12-11,case_lab-confirmed,185,55081
+"Monroe, Wisconsin",55081,county,2026-12-15,case_lab-confirmed,179,55081
+"Monroe, Wisconsin",55081,county,2026-12-18,case_lab-confirmed,9,55081
+"Montcalm, Michigan",26117,county,2025-04-10,case_lab-confirmed,1,26117
+"Montcalm, Michigan",26117,county,2025-04-17,case_lab-confirmed,2,26117
+"Montcalm, Michigan",26117,county,2025-04-23,case_lab-confirmed,1,26117
+"Montezuma, Colorado",8083,county,2025-11-13,case_lab-confirmed,1,
+"Montezuma, Colorado",8083,county,2025-12-05,case_lab-confirmed,1,
+"Montezuma, Colorado",8083,county,2025-12-15,case_lab-confirmed,2,
+"Montgomery, Indiana",18107,county,2026-11-17,case_lab-confirmed,1,18107
+"Montgomery, New York",36057,county,2026-09-19,case_lab-confirmed,2,36057
+"Montgomery, New York",36057,county,2026-10-24,case_lab-confirmed,4,36057
+"Montgomery, New York",36057,county,2026-10-31,case_lab-confirmed,1,36057
+"Montgomery, New York",36057,county,2026-11-07,case_lab-confirmed,4,36057
+"Montgomery, New York",36057,county,2026-12-12,case_lab-confirmed,1,36057
+"Montgomery, Pennsylvania",42091,county,2025-03-02,case_lab-confirmed,1,42091
+"Montgomery, Pennsylvania",42091,county,2026-09-18,case_lab-confirmed,3,42091
+"Montgomery, Texas",48339,county,2026-07-21,case_lab-confirmed,3,48339
+"Montgomery, Texas",48339,county,2026-08-07,case_lab-confirmed,1,48339
+"Montour, Pennsylvania",42093,county,2026-08-31,case_lab-confirmed,1,42093
+"Montour, Pennsylvania",42093,county,2026-09-18,case_lab-confirmed,1,42093
+"Montour, Pennsylvania",42093,county,2026-09-25,case_lab-confirmed,1,42093
+"Montour, Pennsylvania",42093,county,2026-10-07,case_lab-confirmed,1,42093
+"Montour, Pennsylvania",42093,county,2026-12-04,case_lab-confirmed,1,42093
+"Morgan, Ohio",39115,county,2026-09-04,case_lab-confirmed,1,39115
+"Morgan, Ohio",39115,county,2026-09-15,case_lab-confirmed,2,39115
+"Morrison, Minnesota",27097,county,2026-12-03,case_lab-confirmed,1,27097
+"Morrison, Minnesota",27097,county,2026-12-10,case_lab-confirmed,3,27097
+"Morrison, Minnesota",27097,county,2026-12-17,case_lab-confirmed,6,27097
+"Morrow, Ohio",39117,county,2026-09-22,case_lab-confirmed,8,39117
+"Morrow, Ohio",39117,county,2026-09-29,case_lab-confirmed,1,39117
+"Morrow, Ohio",39117,county,2026-10-07,case_lab-confirmed,3,39117
+"Morrow, Ohio",39117,county,2026-10-13,case_lab-confirmed,1,39117
+"Moultrie, Illinois",17139,county,2026-09-24,case_lab-confirmed,5,17139
+"Moultrie, Illinois",17139,county,2026-11-12,case_lab-confirmed,3,17139
+"Multnomah, Oregon",41051,county,2025-06-24,case_lab-confirmed,1,41051
+"Muskegon, Michigan",26121,county,2025-06-26,case_lab-confirmed,1,26121
+"Muskegon, Michigan",26121,county,2025-10-09,case_lab-confirmed,1,26121
+"Muskegon, Michigan",26121,county,2025-10-23,case_lab-confirmed,1,26121
+"Muskingum, Ohio",39119,county,2025-08-29,case_lab-confirmed,3,39119
+"Napa, California",6055,county,2026-01-21,case_lab-confirmed,1,
+"Nash, North Carolina",37127,county,2026-01-30,case_lab-confirmed,1,37127
+"Nashville-Davidson County Region, Tennessee",0,county,2025-11-02,case_lab-confirmed,1,
+"Nashville-Davidson County Region, Tennessee",0,county,2026-07-10,case_lab-confirmed,1,
+"Nashville-Davidson County Region, Tennessee",0,county,2026-11-06,case_lab-confirmed,1,
+"Nassau, New York",36059,county,2026-09-19,case_lab-confirmed,1,36059
+"Nassau, New York",36059,county,2026-10-17,case_lab-confirmed,1,36059
+"Natrona, Wyoming",56025,county,2025-07-01,case_lab-confirmed,1,56025
+"Navajo, Arizona",4017,county,2025-06-09,case_lab-confirmed,4,
+"New Madrid, Missouri",29143,county,2025-05-06,case_lab-confirmed,1,29143
+"New York City, New York",36061,county,2025-01-31,case_lab-confirmed,1,36061
+"New York City, New York",36061,county,2025-02-26,case_lab-confirmed,1,36061
+"New York City, New York",36061,county,2025-03-20,case_lab-confirmed,1,36061
+"New York City, New York",36061,county,2025-05-16,case_lab-confirmed,3,36061
+"New York City, New York",36061,county,2025-07-11,case_lab-confirmed,1,36061
+"New York City, New York",36061,county,2025-08-01,case_lab-confirmed,1,36061
+"New York City, New York",36061,county,2025-08-18,case_lab-confirmed,1,36061
+"New York City, New York",36061,county,2025-09-08,case_lab-confirmed,3,36061
+"New York City, New York",36061,county,2025-09-12,case_lab-confirmed,1,36061
+"New York City, New York",36061,county,2025-09-19,case_lab-confirmed,2,36061
+"New York City, New York",36061,county,2025-09-26,case_lab-confirmed,1,36061
+"New York City, New York",36061,county,2025-10-17,case_lab-confirmed,2,36061
+"New York City, New York",36061,county,2025-11-28,case_lab-confirmed,1,36061
+"New York City, New York",36061,county,2025-12-05,case_lab-confirmed,1,36061
+"New York City, New York",36061,county,2026-02-13,case_lab-confirmed,1,36061
+"New York City, New York",36061,county,2026-03-12,case_lab-confirmed,2,36061
+"New York City, New York",36061,county,2026-03-27,case_lab-confirmed,1,36061
+"New York City, New York",36061,county,2026-05-08,case_lab-confirmed,2,36061
+"New York City, New York",36061,county,2026-09-25,case_lab-confirmed,1,36061
+"New York City, New York",36061,county,2026-10-30,case_lab-confirmed,1,36061
+"Nicholas, Kentucky",21181,county,2026-11-20,case_lab-confirmed,4,21181
+"Nicholas, Kentucky",21181,county,2026-12-01,case_lab-confirmed,1,21181
+"Nicholas, Kentucky",21181,county,2026-12-04,case_lab-confirmed,3,21181
+"Nicholas, Kentucky",21181,county,2026-12-17,case_lab-confirmed,2,21181
+"Niobrara, Wyoming",56027,county,2025-07-11,case_lab-confirmed,1,56027
+"Noble, Indiana",18113,county,2026-10-30,case_lab-confirmed,1,18113
+"Noble, Indiana",18113,county,2026-11-12,case_lab-confirmed,1,18113
+"Noble, Indiana",18113,county,2026-11-24,case_lab-confirmed,1,18113
+"Noble, Ohio",39121,county,2026-12-17,case_lab-confirmed,1,39121
+"North, Alabama",1,county,2025-08-25,case_lab-confirmed,1,
+"North, Alabama",1,county,2026-10-13,case_lab-confirmed,1,
+"Northern Region, Virginia",0,county,2026-01-10,case_lab-confirmed,1,
+"Northern Region, Virginia",0,county,2026-01-20,case_lab-confirmed,2,
+"Northern Region, Virginia",0,county,2026-01-22,case_lab-confirmed,2,
+"Northern Region, Virginia",0,county,2026-02-13,case_lab-confirmed,1,
+"Northern Region, Virginia",0,county,2026-02-19,case_lab-confirmed,3,
+"Northumberland, Pennsylvania",42097,county,2026-06-26,case_lab-confirmed,6,42097
+"Northumberland, Pennsylvania",42097,county,2026-07-31,case_lab-confirmed,1,42097
+"Northumberland, Pennsylvania",42097,county,2026-09-11,case_lab-confirmed,1,42097
+"Northumberland, Pennsylvania",42097,county,2026-09-25,case_lab-confirmed,1,42097
+"Northumberland, Pennsylvania",42097,county,2026-10-21,case_lab-confirmed,1,42097
+"Northumberland, Pennsylvania",42097,county,2026-10-28,case_lab-confirmed,3,42097
+"Northumberland, Pennsylvania",42097,county,2026-11-06,case_lab-confirmed,1,42097
+"Northumberland, Pennsylvania",42097,county,2026-11-20,case_lab-confirmed,1,42097
+"Northumberland, Pennsylvania",42097,county,2026-12-11,case_lab-confirmed,1,42097
+"Northwest Region, Virginia",0,county,2025-04-15,case_lab-confirmed,1,
+"Northwest Region, Virginia",0,county,2025-05-23,case_lab-confirmed,1,
+"Northwest Region, Virginia",0,county,2025-06-05,case_lab-confirmed,1,
+"Northwest Region, Virginia",0,county,2026-04-21,case_lab-confirmed,2,
+"Northwest Region, Virginia",0,county,2026-04-29,case_lab-confirmed,2,
+"Northwest Region, Virginia",0,county,2026-05-05,case_lab-confirmed,2,
+"Northwest Region, Virginia",0,county,2026-10-22,case_lab-confirmed,1,
+"Northwest Region, Virginia",0,county,2026-12-15,case_lab-confirmed,3,
+"Oakland, Michigan",26125,county,2025-03-14,case_lab-confirmed,1,26125
+"Oakland, Michigan",26125,county,2025-12-16,case_lab-confirmed,1,26125
+"Ocean, New Jersey",34029,county,2025-07-10,case_lab-confirmed,1,34029
+"Oconto, Wisconsin",55083,county,2025-07-13,case_lab-confirmed,1,55083
+"Oconto, Wisconsin",55083,county,2025-07-20,case_lab-confirmed,4,55083
+"Oconto, Wisconsin",55083,county,2025-07-27,case_lab-confirmed,4,55083
+"Oconto, Wisconsin",55083,county,2025-08-10,case_lab-confirmed,2,55083
+"Oconto, Wisconsin",55083,county,2025-08-17,case_lab-confirmed,13,55083
+"Oconto, Wisconsin",55083,county,2025-08-24,case_lab-confirmed,3,55083
+"Oconto, Wisconsin",55083,county,2025-08-31,case_lab-confirmed,8,55083
+"Oconto, Wisconsin",55083,county,2025-09-07,case_lab-confirmed,1,55083
+"Ohio, Indiana",18115,county,2026-10-02,case_lab-confirmed,1,18115
+"Ohio, Indiana",18115,county,2026-11-24,case_lab-confirmed,1,18115
+"Ohio, Indiana",18115,county,2026-12-16,case_lab-confirmed,1,18115
+"Okaloosa, Florida",12091,county,2025-11-11,case_lab-confirmed,1,12091
+"Olmsted, Minnesota",27109,county,2025-10-17,case_lab-confirmed,1,27109
+"Oneida, New York",36065,county,2026-10-10,case_lab-confirmed,2,36065
+"Ontario, New York",36069,county,2025-05-27,case_lab-confirmed,1,36069
+"Ontario, New York",36069,county,2026-09-19,case_lab-confirmed,3,36069
+"Ontario, New York",36069,county,2026-10-10,case_lab-confirmed,1,36069
+"Ontario, New York",36069,county,2026-10-17,case_lab-confirmed,3,36069
+"Ontario, New York",36069,county,2026-12-12,case_lab-confirmed,18,36069
+"Orange, California",6059,county,2025-02-25,case_lab-confirmed,1,
+"Orange, California",6059,county,2025-09-29,case_lab-confirmed,1,
+"Orange, California",6059,county,2026-01-28,case_lab-confirmed,1,
+"Orange, California",6059,county,2026-01-30,case_lab-confirmed,1,
+"Orange, California",6059,county,2026-04-30,case_lab-confirmed,1,
+"Orange, California",6059,county,2026-07-23,case_lab-confirmed,1,
+"Orange, California",6059,county,2026-08-04,case_lab-confirmed,1,
+"Orange, California",6059,county,2026-08-19,case_lab-confirmed,1,
+"Orange, Florida",12095,county,2026-05-16,case_lab-confirmed,2,12095
+"Orange, Florida",12095,county,2026-05-23,case_lab-confirmed,1,12095
+"Orange, New York",36071,county,2025-05-10,case_lab-confirmed,3,36071
+"Orange, New York",36071,county,2025-05-27,case_lab-confirmed,1,36071
+"Orleans, Vermont",50019,county,2026-11-24,case_lab-confirmed,13,50019
+"Orleans, Vermont",50019,county,2026-12-03,case_lab-confirmed,2,50019
+"Osage, Kansas",20139,county,2026-05-31,case_lab-confirmed,1,20139
+"Osage, Kansas",20139,county,2026-09-16,case_lab-confirmed,1,20139
+"Osage, Kansas",20139,county,2026-09-23,case_lab-confirmed,1,20139
+"Osage, Kansas",20139,county,2026-09-30,case_lab-confirmed,1,20139
+"Osage, Kansas",20139,county,2026-10-07,case_lab-confirmed,1,20139
+"Osage, Kansas",20139,county,2026-11-04,case_lab-confirmed,4,20139
+"Osage, Kansas",20139,county,2026-11-11,case_lab-confirmed,5,20139
+"Osage, Kansas",20139,county,2026-11-18,case_lab-confirmed,6,20139
+"Osage, Kansas",20139,county,2026-11-25,case_lab-confirmed,4,20139
+"Osage, Kansas",20139,county,2026-12-10,case_lab-confirmed,6,20139
+"Osceola, Florida",12097,county,2026-03-14,case_lab-confirmed,1,12097
+"Osceola, Michigan",26133,county,2025-07-24,case_lab-confirmed,2,26133
+"Osceola, Michigan",26133,county,2025-07-31,case_lab-confirmed,5,26133
+"Osceola, Michigan",26133,county,2026-08-06,case_lab-confirmed,1,26133
+"Oswego, New York",36075,county,2026-10-06,case_lab-confirmed,1,36075
+"Oswego, New York",36075,county,2026-10-10,case_lab-confirmed,1,36075
+"Oswego, New York",36075,county,2026-10-17,case_lab-confirmed,9,36075
+"Oswego, New York",36075,county,2026-10-24,case_lab-confirmed,1,36075
+"Oswego, New York",36075,county,2026-10-31,case_lab-confirmed,10,36075
+"Oswego, New York",36075,county,2026-11-07,case_lab-confirmed,1,36075
+"Otsego, New York",36077,county,2026-08-19,case_lab-confirmed,1,36077
+"Otsego, New York",36077,county,2026-09-19,case_lab-confirmed,7,36077
+"Otsego, New York",36077,county,2026-09-26,case_lab-confirmed,9,36077
+"Otsego, New York",36077,county,2026-10-06,case_lab-confirmed,3,36077
+"Otsego, New York",36077,county,2026-10-10,case_lab-confirmed,1,36077
+"Otsego, New York",36077,county,2026-10-31,case_lab-confirmed,7,36077
+"Otsego, New York",36077,county,2026-11-14,case_lab-confirmed,8,36077
+"Ottawa, Michigan",26139,county,2026-04-23,case_lab-confirmed,1,26139
+"Ottawa, Michigan",26139,county,2026-05-07,case_lab-confirmed,2,26139
+"Ottawa, Michigan",26139,county,2026-05-21,case_lab-confirmed,1,26139
+"Ottawa, Ohio",39123,county,2026-03-09,case_lab-confirmed,1,39123
+"Owen, Kentucky",21187,county,2026-08-21,case_lab-confirmed,1,21187
+"Owen, Kentucky",21187,county,2026-09-04,case_lab-confirmed,1,21187
+"Palm Beach, Florida",12099,county,2026-04-25,case_lab-confirmed,1,12099
+"Palm Beach, Florida",12099,county,2026-05-02,case_lab-confirmed,1,12099
+"Palm Beach, Florida",12099,county,2026-05-09,case_lab-confirmed,1,12099
+"Palm Beach, Florida",12099,county,2026-11-28,case_lab-confirmed,1,12099
+"Park, Wyoming",56029,county,2025-12-19,case_lab-confirmed,1,56029
+"Parke, Indiana",18121,county,2026-08-04,case_lab-confirmed,2,18121
+"Parke, Indiana",18121,county,2026-08-25,case_lab-confirmed,1,18121
+"Parke, Indiana",18121,county,2026-10-02,case_lab-confirmed,1,18121
+"Parke, Indiana",18121,county,2026-10-16,case_lab-confirmed,1,18121
+"Parke, Indiana",18121,county,2026-10-30,case_lab-confirmed,1,18121
+"Parke, Indiana",18121,county,2026-11-06,case_lab-confirmed,2,18121
+"Parke, Indiana",18121,county,2026-11-12,case_lab-confirmed,1,18121
+"Parke, Indiana",18121,county,2026-11-17,case_lab-confirmed,1,18121
+"Parke, Indiana",18121,county,2026-11-24,case_lab-confirmed,1,18121
+"Parke, Indiana",18121,county,2026-12-02,case_lab-confirmed,12,18121
+"Parke, Indiana",18121,county,2026-12-04,case_lab-confirmed,2,18121
+"Parke, Indiana",18121,county,2026-12-11,case_lab-confirmed,14,18121
+"Parke, Indiana",18121,county,2026-12-16,case_lab-confirmed,9,18121
+"Parke, Indiana",18121,county,2026-12-17,case_lab-confirmed,3,18121
+"Parmer, Texas",48369,county,2025-04-18,case_lab-confirmed,4,48369
+"Parmer, Texas",48369,county,2025-05-06,case_lab-confirmed,1,48369
+"Pasco, Florida",12101,county,2026-03-07,case_lab-confirmed,1,12101
+"Pasco, Florida",12101,county,2026-03-21,case_lab-confirmed,2,12101
+"Passaic, New Jersey",34031,county,2025-08-02,case_lab-confirmed,1,34031
+"Paulding, Ohio",39125,county,2026-11-18,case_lab-confirmed,1,39125
+"Pawnee, Kansas",20145,county,2025-06-02,case_lab-confirmed,7,20145
+"Pembina, North Dakota",38067,county,2026-02-09,case_lab-confirmed,1,38067
+"Pembina, North Dakota",38067,county,2026-02-10,case_lab-confirmed,1,38067
+"Pembina, North Dakota",38067,county,2026-02-11,case_lab-confirmed,7,38067
+"Pembina, North Dakota",38067,county,2026-02-13,case_lab-confirmed,3,38067
+"Pembina, North Dakota",38067,county,2026-02-15,case_lab-confirmed,1,38067
+"Pembina, North Dakota",38067,county,2026-02-19,case_lab-confirmed,2,38067
+"Pembina, North Dakota",38067,county,2026-02-20,case_lab-confirmed,1,38067
+"Pembina, North Dakota",38067,county,2026-02-24,case_lab-confirmed,3,38067
+"Pembina, North Dakota",38067,county,2026-02-25,case_lab-confirmed,2,38067
+"Pembina, North Dakota",38067,county,2026-03-05,case_lab-confirmed,2,38067
+"Pennington, South Dakota",46103,county,2025-05-31,case_lab-confirmed,1,46103
+"Pennington, South Dakota",46103,county,2025-06-07,case_lab-confirmed,1,46103
+"Penobscot, Maine",23019,county,2026-02-06,case_lab-confirmed,1,23019
+"Penobscot, Maine",23019,county,2026-02-17,case_lab-confirmed,4,23019
+"Pepin, Wisconsin",55091,county,2026-11-24,case_lab-confirmed,2,55091
+"Pepin, Wisconsin",55091,county,2026-12-01,case_lab-confirmed,4,55091
+"Pepin, Wisconsin",55091,county,2026-12-04,case_lab-confirmed,1,55091
+"Pepin, Wisconsin",55091,county,2026-12-11,case_lab-confirmed,11,55091
+"Pepin, Wisconsin",55091,county,2026-12-18,case_lab-confirmed,11,55091
+"Perry, Pennsylvania",42099,county,2026-07-31,case_lab-confirmed,1,42099
+"Perry, Pennsylvania",42099,county,2026-08-07,case_lab-confirmed,3,42099
+"Perry, Pennsylvania",42099,county,2026-11-13,case_lab-confirmed,1,42099
+"Perry, Pennsylvania",42099,county,2026-11-30,case_lab-confirmed,1,42099
+"Pettis, Missouri",29159,county,2026-12-03,case_lab-confirmed,1,29159
+"Philadelphia, Pennsylvania",42101,county,2025-03-31,case_lab-confirmed,1,42101
+"Philadelphia, Pennsylvania",42101,county,2025-04-11,case_lab-confirmed,1,42101
+"Pickens, South Carolina",45077,county,2026-03-19,case_lab-confirmed,6,45077
+"Pike, Ohio",39131,county,2026-10-13,case_lab-confirmed,1,39131
+"Pike, Ohio",39131,county,2026-10-20,case_lab-confirmed,1,39131
+"Pike, Ohio",39131,county,2026-10-28,case_lab-confirmed,20,39131
+"Pike, Ohio",39131,county,2026-11-04,case_lab-confirmed,1,39131
+"Pike, Ohio",39131,county,2026-11-10,case_lab-confirmed,1,39131
+"Pike, Ohio",39131,county,2026-11-18,case_lab-confirmed,2,39131
+"Pike, Ohio",39131,county,2026-11-24,case_lab-confirmed,1,39131
+"Pike, Ohio",39131,county,2026-12-10,case_lab-confirmed,1,39131
+"Pima, Arizona",4019,county,2025-12-31,case_lab-confirmed,1,
+"Pima, Arizona",4019,county,2026-01-20,case_lab-confirmed,1,
+"Pima, Arizona",4019,county,2026-02-10,case_lab-confirmed,1,
+"Pima, Arizona",4019,county,2026-07-22,case_lab-confirmed,1,
+"Pinal, Arizona",4021,county,2026-01-20,case_lab-confirmed,2,
+"Pinal, Arizona",4021,county,2026-01-27,case_lab-confirmed,1,
+"Pinal, Arizona",4021,county,2026-04-28,case_lab-confirmed,1,
+"Pinal, Arizona",4021,county,2026-05-26,case_lab-confirmed,1,
+"Pinal, Arizona",4021,county,2026-06-23,case_lab-confirmed,1,
+"Pinal, Arizona",4021,county,2026-06-30,case_lab-confirmed,3,
+"Pinal, Arizona",4021,county,2026-07-07,case_lab-confirmed,7,
+"Pinal, Arizona",4021,county,2026-07-14,case_lab-confirmed,1,
+"Pinal, Arizona",4021,county,2026-07-28,case_lab-confirmed,1,
+"Pinellas, Florida",12103,county,2026-02-07,case_lab-confirmed,1,12103
+"Pinellas, Florida",12103,county,2026-02-14,case_lab-confirmed,2,12103
+"Pinellas, Florida",12103,county,2026-02-21,case_lab-confirmed,2,12103
+"Pinellas, Florida",12103,county,2026-03-07,case_lab-confirmed,1,12103
+"Placer, California",6061,county,2025-03-31,case_lab-confirmed,1,
+"Placer, California",6061,county,2026-03-02,case_lab-confirmed,3,
+"Placer, California",6061,county,2026-03-05,case_lab-confirmed,1,
+"Placer, California",6061,county,2026-03-25,case_lab-confirmed,4,
+"Platte, Nebraska",31141,county,2025-12-30,case_lab-confirmed,1,31141
+"Polk, Florida",12105,county,2026-06-06,case_lab-confirmed,1,12105
+"Polk, Minnesota",27119,county,2026-10-15,case_lab-confirmed,2,27119
+"Polk, North Carolina",37149,county,2025-12-31,case_lab-confirmed,1,37149
+"Polk, North Carolina",37149,county,2026-01-23,case_lab-confirmed,1,37149
+"Polk, North Carolina",37149,county,2026-02-06,case_lab-confirmed,1,37149
+"Polk, North Carolina",37149,county,2026-02-12,case_lab-confirmed,1,37149
+"Polk, North Carolina",37149,county,2026-02-20,case_lab-confirmed,1,37149
+"Portage, Ohio",39133,county,2026-09-08,case_lab-confirmed,1,39133
+"Portage, Wisconsin",55097,county,2026-12-01,case_lab-confirmed,2,55097
+"Portage, Wisconsin",55097,county,2026-12-11,case_lab-confirmed,1,55097
+"Porter, Indiana",18127,county,2026-11-25,case_lab-confirmed,1,18127
+"Potter, Pennsylvania",42105,county,2026-08-28,case_lab-confirmed,4,42105
+"Potter, Pennsylvania",42105,county,2026-09-04,case_lab-confirmed,2,42105
+"Potter, Texas",48375,county,2025-04-18,case_lab-confirmed,1,48375
+"Potter, Texas",48375,county,2026-08-07,case_lab-confirmed,1,48375
+"Price, Wisconsin",55099,county,2026-11-24,case_lab-confirmed,21,55099
+"Price, Wisconsin",55099,county,2026-12-01,case_lab-confirmed,6,55099
+"Price, Wisconsin",55099,county,2026-12-11,case_lab-confirmed,4,55099
+"Prince George's, Maryland",24033,county,2025-03-10,case_lab-confirmed,2,24033
+"Prince George's, Maryland",24033,county,2026-06-20,case_lab-confirmed,1,24033
+"Providence, Rhode Island",44007,county,2025-01-18,case_lab-confirmed,1,44007
+"Providence, Rhode Island",44007,county,2026-04-18,case_lab-confirmed,1,44007
+"Providence, Rhode Island",44007,county,2026-04-25,case_lab-confirmed,1,44007
+"Pueblo, Colorado",8101,county,2025-03-31,case_lab-confirmed,1,
+"Putnam, Indiana",18133,county,2025-07-08,case_lab-confirmed,1,18133
+"Putnam, Indiana",18133,county,2026-11-06,case_lab-confirmed,1,18133
+"Putnam, New York",36079,county,2025-06-03,case_lab-confirmed,1,36079
+"Putnam, Ohio",39137,county,2026-12-10,case_lab-confirmed,1,39137
+"Rains, Texas",48379,county,2025-09-04,case_lab-confirmed,1,48379
+"Ramsey, Minnesota",27123,county,2026-11-19,case_lab-confirmed,1,27123
+"Ramsey, Minnesota",27123,county,2026-12-03,case_lab-confirmed,1,27123
+"Ramsey, Minnesota",27123,county,2026-12-10,case_lab-confirmed,2,27123
+"Randall, Texas",48381,county,2025-04-08,case_lab-confirmed,1,48381
+"Randall, Texas",48381,county,2025-05-20,case_lab-confirmed,1,48381
+"Randall, Texas",48381,county,2025-05-23,case_lab-confirmed,1,48381
+"Randall, Texas",48381,county,2026-07-16,case_lab-confirmed,1,48381
+"Randolph, Indiana",18135,county,2026-09-25,case_lab-confirmed,1,18135
+"Randolph, Indiana",18135,county,2026-10-22,case_lab-confirmed,1,18135
+"Randolph, Indiana",18135,county,2026-11-12,case_lab-confirmed,2,18135
+"Ransom, North Dakota",38073,county,2026-03-23,case_lab-confirmed,1,38073
+"Ransom, North Dakota",38073,county,2026-03-30,case_lab-confirmed,1,38073
+"Ransom, North Dakota",38073,county,2026-03-31,case_lab-confirmed,2,38073
+"Ransom, North Dakota",38073,county,2026-04-01,case_lab-confirmed,2,38073
+"Reeves, Texas",48389,county,2025-04-15,case_lab-confirmed,1,48389
+"Reeves, Texas",48389,county,2025-05-30,case_lab-confirmed,1,48389
+"Region 1, Louisiana",22071,county,2025-04-19,case_lab-confirmed,1,22071
+"Region 1, Louisiana",22071,county,2025-04-22,case_lab-confirmed,1,22071
+"Region 1, Louisiana",22071,county,2026-04-22,case_lab-confirmed,1,22071
+"Region 9, Louisiana",0,county,2025-11-10,case_lab-confirmed,1,
+"Richland, Ohio",39139,county,2026-12-17,case_lab-confirmed,1,39139
+"Richland, Wisconsin",55103,county,2026-10-20,case_lab-confirmed,1,55103
+"Richland, Wisconsin",55103,county,2026-12-18,case_lab-confirmed,1,55103
+"Ripley, Indiana",18137,county,2026-11-06,case_lab-confirmed,1,18137
+"Ripley, Indiana",18137,county,2026-12-09,case_lab-confirmed,1,18137
+"Riverside, California",6065,county,2025-04-03,case_lab-confirmed,1,
+"Riverside, California",6065,county,2026-02-09,case_lab-confirmed,1,
+"Riverside, California",6065,county,2026-02-13,case_lab-confirmed,2,
+"Riverside, California",6065,county,2026-04-27,case_lab-confirmed,2,
+"Rock, Wisconsin",55105,county,2026-10-20,case_lab-confirmed,5,55105
+"Rockland, New York",36087,county,2025-08-25,case_lab-confirmed,1,36087
+"Rockland, New York",36087,county,2025-10-24,case_lab-confirmed,1,36087
+"Rockland, New York",36087,county,2025-11-07,case_lab-confirmed,1,36087
+"Rockland, New York",36087,county,2025-11-12,case_lab-confirmed,2,36087
+"Rockland, New York",36087,county,2025-11-21,case_lab-confirmed,3,36087
+"Rockland, New York",36087,county,2025-11-28,case_lab-confirmed,1,36087
+"Rockland, New York",36087,county,2025-12-05,case_lab-confirmed,4,36087
+"Rockland, New York",36087,county,2025-12-12,case_lab-confirmed,4,36087
+"Rockland, New York",36087,county,2025-12-16,case_lab-confirmed,1,36087
+"Rockland, New York",36087,county,2025-12-19,case_lab-confirmed,3,36087
+"Rockland, New York",36087,county,2026-03-02,case_lab-confirmed,3,36087
+"Rockland, New York",36087,county,2026-03-13,case_lab-confirmed,1,36087
+"Rockwall, Texas",48397,county,2025-03-20,case_lab-confirmed,1,48397
+"Rockwall, Texas",48397,county,2025-04-23,case_lab-confirmed,1,48397
+"Rockwall, Texas",48397,county,2026-02-23,case_lab-confirmed,6,48397
+"Rutherford, North Carolina",37161,county,2025-01-23,case_lab-confirmed,1,37161
+"Sacramento, California",6067,county,2025-06-16,case_lab-confirmed,1,
+"Sacramento, California",6067,county,2026-03-04,case_lab-confirmed,2,
+"Sacramento, California",6067,county,2026-04-06,case_lab-confirmed,2,
+"Sacramento, California",6067,county,2026-04-13,case_lab-confirmed,4,
+"Sacramento, California",6067,county,2026-04-20,case_lab-confirmed,3,
+"Sacramento, California",6067,county,2026-04-27,case_lab-confirmed,1,
+"Saguache, Colorado",8109,county,2026-03-30,case_lab-confirmed,1,
+"Saline, Arkansas",5125,county,2025-04-10,case_lab-confirmed,1,
+"Saline, Illinois",17165,county,2026-12-10,case_lab-confirmed,1,17165
+"Salt Lake, Utah",49035,county,2025-11-18,case_lab-confirmed,1,49035
+"Salt Lake, Utah",49035,county,2025-11-25,case_lab-confirmed,1,49035
+"Salt Lake, Utah",49035,county,2025-12-09,case_lab-confirmed,1,49035
+"Salt Lake, Utah",49035,county,2025-12-23,case_lab-confirmed,1,49035
+"Salt Lake, Utah",49035,county,2025-12-30,case_lab-confirmed,1,49035
+"Salt Lake, Utah",49035,county,2026-01-13,case_lab-confirmed,1,49035
+"Salt Lake, Utah",49035,county,2026-01-20,case_lab-confirmed,2,49035
+"Salt Lake, Utah",49035,county,2026-01-27,case_lab-confirmed,10,49035
+"Salt Lake, Utah",49035,county,2026-02-03,case_lab-confirmed,6,49035
+"Salt Lake, Utah",49035,county,2026-02-10,case_lab-confirmed,2,49035
+"Salt Lake, Utah",49035,county,2026-02-17,case_lab-confirmed,6,49035
+"Salt Lake, Utah",49035,county,2026-02-24,case_lab-confirmed,2,49035
+"Salt Lake, Utah",49035,county,2026-03-03,case_lab-confirmed,10,49035
+"Salt Lake, Utah",49035,county,2026-03-10,case_lab-confirmed,4,49035
+"Salt Lake, Utah",49035,county,2026-03-17,case_lab-confirmed,4,49035
+"Salt Lake, Utah",49035,county,2026-03-24,case_lab-confirmed,1,49035
+"Salt Lake, Utah",49035,county,2026-03-31,case_lab-confirmed,7,49035
+"Salt Lake, Utah",49035,county,2026-04-07,case_lab-confirmed,2,49035
+"Salt Lake, Utah",49035,county,2026-06-30,case_lab-confirmed,1,49035
+"Salt Lake, Utah",49035,county,2026-07-07,case_lab-confirmed,1,49035
+"Salt Lake, Utah",49035,county,2026-07-14,case_lab-confirmed,1,49035
+"Salt Lake, Utah",49035,county,2026-07-21,case_lab-confirmed,1,49035
+"Saluda, South Carolina",45081,county,2026-04-17,case_lab-confirmed,1,45081
+"Saluda, South Carolina",45081,county,2026-05-04,case_lab-confirmed,1,45081
+"San Diego, California",6073,county,2025-08-11,case_lab-confirmed,1,
+"San Francisco, California",6075,county,2026-04-15,case_lab-confirmed,1,
+"San Juan, New Mexico",35045,county,2025-06-03,case_lab-confirmed,1,35045
+"San Juan, Utah",49037,county,2026-02-03,case_lab-confirmed,3,49037
+"San Luis Obispo, California",6079,county,2025-12-17,case_lab-confirmed,1,
+"San Luis Obispo, California",6079,county,2026-10-08,case_lab-confirmed,1,
+"San Mateo, California",6081,county,2025-03-31,case_lab-confirmed,1,
+"San Mateo, California",6081,county,2026-01-21,case_lab-confirmed,1,
+"San Mateo, California",6081,county,2026-01-28,case_lab-confirmed,1,
+"Sandoval, New Mexico",35043,county,2025-05-16,case_lab-confirmed,2,35043
+"Sandoval, New Mexico",35043,county,2025-05-23,case_lab-confirmed,4,35043
+"Sanilac, Michigan",26151,county,2026-10-29,case_lab-confirmed,1,26151
+"Sanilac, Michigan",26151,county,2026-11-19,case_lab-confirmed,2,26151
+"Santa Barbara, California",6083,county,2026-08-21,case_lab-confirmed,1,
+"Santa Clara, California",6085,county,2025-05-25,case_lab-confirmed,1,
+"Santa Clara, California",6085,county,2026-02-25,case_lab-confirmed,1,
+"Santa Clara, California",6085,county,2026-06-08,case_lab-confirmed,1,
+"Santa Fe, New Mexico",35049,county,2025-07-22,case_lab-confirmed,1,35049
+"Santa Fe, New Mexico",35049,county,2025-07-28,case_lab-confirmed,1,35049
+"Santa Fe, New Mexico",35049,county,2025-08-10,case_lab-confirmed,3,35049
+"Sauk, Wisconsin",55111,county,2026-11-13,case_lab-confirmed,11,55111
+"Sauk, Wisconsin",55111,county,2026-11-17,case_lab-confirmed,5,55111
+"Sauk, Wisconsin",55111,county,2026-11-24,case_lab-confirmed,1,55111
+"Schuyler, Missouri",29197,county,2026-12-03,case_lab-confirmed,2,29197
+"Schuyler, Missouri",29197,county,2026-12-17,case_lab-confirmed,5,29197
+"Schuyler, New York",36097,county,2026-11-14,case_lab-confirmed,1,36097
+"Schuyler, New York",36097,county,2026-11-21,case_lab-confirmed,1,36097
+"Schuylkill, Pennsylvania",42107,county,2026-09-25,case_lab-confirmed,1,42107
+"Schuylkill, Pennsylvania",42107,county,2026-10-09,case_lab-confirmed,1,42107
+"Schuylkill, Pennsylvania",42107,county,2026-10-16,case_lab-confirmed,1,42107
+"Schuylkill, Pennsylvania",42107,county,2026-10-21,case_lab-confirmed,4,42107
+"Schuylkill, Pennsylvania",42107,county,2026-11-20,case_lab-confirmed,1,42107
+"Scott, Indiana",18143,county,2026-12-09,case_lab-confirmed,1,18143
+"Scott, Minnesota",27139,county,2026-10-22,case_lab-confirmed,1,27139
+"Scott, Minnesota",27139,county,2026-11-12,case_lab-confirmed,1,27139
+"Scurry, Texas",48415,county,2025-05-23,case_lab-confirmed,1,48415
+"Seneca, New York",36099,county,2026-09-19,case_lab-confirmed,10,36099
+"Seneca, New York",36099,county,2026-09-26,case_lab-confirmed,6,36099
+"Seneca, New York",36099,county,2026-10-06,case_lab-confirmed,2,36099
+"Seneca, New York",36099,county,2026-10-10,case_lab-confirmed,4,36099
+"Seneca, New York",36099,county,2026-10-17,case_lab-confirmed,8,36099
+"Seneca, New York",36099,county,2026-10-31,case_lab-confirmed,18,36099
+"Seneca, New York",36099,county,2026-11-07,case_lab-confirmed,22,36099
+"Seneca, New York",36099,county,2026-11-14,case_lab-confirmed,11,36099
+"Seneca, New York",36099,county,2026-11-21,case_lab-confirmed,32,36099
+"Seneca, New York",36099,county,2026-12-01,case_lab-confirmed,32,36099
+"Seneca, New York",36099,county,2026-12-05,case_lab-confirmed,15,36099
+"Seneca, New York",36099,county,2026-12-12,case_lab-confirmed,35,36099
+"Shackelford, Texas",48417,county,2025-04-29,case_lab-confirmed,1,48417
+"Shasta, California",6089,county,2026-01-31,case_lab-confirmed,1,
+"Shasta, California",6089,county,2026-02-10,case_lab-confirmed,7,
+"Shasta, California",6089,county,2026-02-19,case_lab-confirmed,1,
+"Shasta, California",6089,county,2026-03-25,case_lab-confirmed,1,
+"Shawano, Wisconsin",55115,county,2026-11-13,case_lab-confirmed,1,55115
+"Shawano, Wisconsin",55115,county,2026-11-24,case_lab-confirmed,5,55115
+"Shawano, Wisconsin",55115,county,2026-12-01,case_lab-confirmed,11,55115
+"Shawano, Wisconsin",55115,county,2026-12-04,case_lab-confirmed,3,55115
+"Shawano, Wisconsin",55115,county,2026-12-11,case_lab-confirmed,6,55115
+"Shawano, Wisconsin",55115,county,2026-12-18,case_lab-confirmed,8,55115
+"Sheridan, Nebraska",31161,county,2025-05-28,case_lab-confirmed,1,31161
+"Snohomish, Washington",53061,county,2025-03-18,case_lab-confirmed,1,53061
+"Snohomish, Washington",53061,county,2025-04-02,case_lab-confirmed,1,53061
+"Snohomish, Washington",53061,county,2026-01-13,case_lab-confirmed,3,53061
+"Snohomish, Washington",53061,county,2026-01-15,case_lab-confirmed,1,53061
+"Snohomish, Washington",53061,county,2026-01-20,case_lab-confirmed,1,53061
+"Snohomish, Washington",53061,county,2026-01-23,case_lab-confirmed,1,53061
+"Snohomish, Washington",53061,county,2026-01-27,case_lab-confirmed,1,53061
+"Snohomish, Washington",53061,county,2026-02-04,case_lab-confirmed,2,53061
+"Snohomish, Washington",53061,county,2026-02-06,case_lab-confirmed,2,53061
+"Snohomish, Washington",53061,county,2026-02-09,case_lab-confirmed,1,53061
+"Snohomish, Washington",53061,county,2026-02-26,case_lab-confirmed,2,53061
+"Snyder, Pennsylvania",42109,county,2026-07-20,case_lab-confirmed,1,42109
+"Snyder, Pennsylvania",42109,county,2026-08-07,case_lab-confirmed,1,42109
+"Snyder, Pennsylvania",42109,county,2026-08-14,case_lab-confirmed,2,42109
+"Snyder, Pennsylvania",42109,county,2026-08-21,case_lab-confirmed,9,42109
+"Snyder, Pennsylvania",42109,county,2026-08-28,case_lab-confirmed,8,42109
+"Snyder, Pennsylvania",42109,county,2026-08-31,case_lab-confirmed,1,42109
+"Snyder, Pennsylvania",42109,county,2026-09-04,case_lab-confirmed,2,42109
+"Snyder, Pennsylvania",42109,county,2026-09-11,case_lab-confirmed,3,42109
+"Snyder, Pennsylvania",42109,county,2026-09-18,case_lab-confirmed,8,42109
+"Snyder, Pennsylvania",42109,county,2026-09-25,case_lab-confirmed,6,42109
+"Snyder, Pennsylvania",42109,county,2026-10-09,case_lab-confirmed,6,42109
+"Snyder, Pennsylvania",42109,county,2026-10-16,case_lab-confirmed,3,42109
+"Snyder, Pennsylvania",42109,county,2026-10-28,case_lab-confirmed,2,42109
+"Snyder, Pennsylvania",42109,county,2026-11-25,case_lab-confirmed,1,42109
+"Snyder, Pennsylvania",42109,county,2026-12-11,case_lab-confirmed,2,42109
+"Somerset, Maine",23025,county,2026-09-16,case_lab-confirmed,1,23025
+"Somerset, Pennsylvania",42111,county,2026-08-21,case_lab-confirmed,3,42111
+"Somerset, Pennsylvania",42111,county,2026-08-28,case_lab-confirmed,1,42111
+"Somerset, Pennsylvania",42111,county,2026-08-31,case_lab-confirmed,1,42111
+"Somerset, Pennsylvania",42111,county,2026-09-04,case_lab-confirmed,7,42111
+"Somerset, Pennsylvania",42111,county,2026-09-11,case_lab-confirmed,1,42111
+"Somerset, Pennsylvania",42111,county,2026-09-25,case_lab-confirmed,1,42111
+"South Central Connecticut, Connecticut",9170,county,2025-12-11,case_lab-confirmed,1,
+"Southeast Health District, Utah",0,county,2025-09-08,case_lab-confirmed,1,
+"Southeast Health District, Utah",0,county,2025-09-11,case_lab-confirmed,2,
+"Southeast Health District, Utah",0,county,2026-03-10,case_lab-confirmed,1,
+"Southeast Health District, Utah",0,county,2026-03-24,case_lab-confirmed,1,
+"Southwest Health District, Utah",0,county,2025-06-24,case_lab-confirmed,1,
+"Southwest Health District, Utah",0,county,2025-06-26,case_lab-confirmed,1,
+"Southwest Health District, Utah",0,county,2025-07-16,case_lab-confirmed,1,
+"Southwest Health District, Utah",0,county,2025-07-22,case_lab-confirmed,1,
+"Southwest Health District, Utah",0,county,2025-08-22,case_lab-confirmed,2,
+"Southwest Health District, Utah",0,county,2025-08-28,case_lab-confirmed,1,
+"Southwest Health District, Utah",0,county,2025-09-04,case_lab-confirmed,3,
+"Southwest Health District, Utah",0,county,2025-09-08,case_lab-confirmed,4,
+"Southwest Health District, Utah",0,county,2025-09-11,case_lab-confirmed,1,
+"Southwest Health District, Utah",0,county,2025-09-12,case_lab-confirmed,5,
+"Southwest Health District, Utah",0,county,2025-09-16,case_lab-confirmed,1,
+"Southwest Health District, Utah",0,county,2025-09-22,case_lab-confirmed,4,
+"Southwest Health District, Utah",0,county,2025-09-25,case_lab-confirmed,5,
+"Southwest Health District, Utah",0,county,2025-10-03,case_lab-confirmed,3,
+"Southwest Health District, Utah",0,county,2025-10-09,case_lab-confirmed,7,
+"Southwest Health District, Utah",0,county,2025-10-16,case_lab-confirmed,3,
+"Southwest Health District, Utah",0,county,2025-10-23,case_lab-confirmed,1,
+"Southwest Health District, Utah",0,county,2025-10-31,case_lab-confirmed,5,
+"Southwest Health District, Utah",0,county,2025-11-04,case_lab-confirmed,2,
+"Southwest Health District, Utah",0,county,2025-11-14,case_lab-confirmed,7,
+"Southwest Health District, Utah",0,county,2025-11-18,case_lab-confirmed,10,
+"Southwest Health District, Utah",0,county,2025-11-25,case_lab-confirmed,6,
+"Southwest Health District, Utah",0,county,2025-12-02,case_lab-confirmed,2,
+"Southwest Health District, Utah",0,county,2025-12-09,case_lab-confirmed,6,
+"Southwest Health District, Utah",0,county,2025-12-16,case_lab-confirmed,9,
+"Southwest Health District, Utah",0,county,2025-12-23,case_lab-confirmed,10,
+"Southwest Health District, Utah",0,county,2025-12-30,case_lab-confirmed,13,
+"Southwest Health District, Utah",0,county,2025-12-31,case_lab-confirmed,41,
+"Southwest Health District, Utah",0,county,2026-01-27,case_lab-confirmed,3,
+"Southwest Health District, Utah",0,county,2026-02-03,case_lab-confirmed,5,
+"Southwest Health District, Utah",0,county,2026-02-10,case_lab-confirmed,15,
+"Southwest Health District, Utah",0,county,2026-02-17,case_lab-confirmed,16,
+"Southwest Health District, Utah",0,county,2026-02-24,case_lab-confirmed,3,
+"Southwest Health District, Utah",0,county,2026-03-03,case_lab-confirmed,6,
+"Southwest Health District, Utah",0,county,2026-03-10,case_lab-confirmed,5,
+"Southwest Health District, Utah",0,county,2026-03-17,case_lab-confirmed,11,
+"Southwest Health District, Utah",0,county,2026-03-24,case_lab-confirmed,14,
+"Southwest Health District, Utah",0,county,2026-03-31,case_lab-confirmed,9,
+"Southwest Health District, Utah",0,county,2026-04-07,case_lab-confirmed,7,
+"Southwest Health District, Utah",0,county,2026-04-14,case_lab-confirmed,7,
+"Southwest Health District, Utah",0,county,2026-04-21,case_lab-confirmed,2,
+"Southwest Health District, Utah",0,county,2026-04-28,case_lab-confirmed,2,
+"Southwest Health District, Utah",0,county,2026-05-05,case_lab-confirmed,2,
+"Southwest Health District, Utah",0,county,2026-05-12,case_lab-confirmed,1,
+"Southwest Health District, Utah",0,county,2026-05-19,case_lab-confirmed,1,
+"Southwest Health District, Utah",0,county,2026-05-26,case_lab-confirmed,1,
+"Southwest Health District, Utah",0,county,2026-06-23,case_lab-confirmed,1,
+"Southwest Health District, Utah",0,county,2026-08-11,case_lab-confirmed,1,
+"Southwest Region, Virginia",,county,2026-03-06,case_lab-confirmed,3,
+"Southwest Region, Virginia",,county,2026-03-13,case_lab-confirmed,1,
+"Southwest Region, Virginia",,county,2026-03-25,case_lab-confirmed,2,
+"Southwest Region, Virginia",,county,2026-08-27,case_lab-confirmed,2,
+"Southwest Region, Virginia",,county,2026-11-24,case_lab-confirmed,2,
+"Southwest Region, Virginia",,county,2026-12-08,case_lab-confirmed,1,
+"Southwest Region, Virginia",,county,2026-12-15,case_lab-confirmed,2,
+"Spartanburg, South Carolina",45083,county,2025-09-08,case_lab-confirmed,1,45083
+"Spartanburg, South Carolina",45083,county,2025-09-26,case_lab-confirmed,1,45083
+"Spartanburg, South Carolina",45083,county,2025-10-02,case_lab-confirmed,4,45083
+"Spartanburg, South Carolina",45083,county,2025-10-07,case_lab-confirmed,2,45083
+"Spartanburg, South Carolina",45083,county,2025-10-14,case_lab-confirmed,6,45083
+"Spartanburg, South Carolina",45083,county,2025-10-17,case_lab-confirmed,1,45083
+"Spartanburg, South Carolina",45083,county,2025-10-21,case_lab-confirmed,4,45083
+"Spartanburg, South Carolina",45083,county,2025-10-24,case_lab-confirmed,2,45083
+"Spartanburg, South Carolina",45083,county,2025-10-28,case_lab-confirmed,8,45083
+"Spartanburg, South Carolina",45083,county,2025-10-31,case_lab-confirmed,4,45083
+"Spartanburg, South Carolina",45083,county,2025-11-07,case_lab-confirmed,1,45083
+"Spartanburg, South Carolina",45083,county,2025-11-14,case_lab-confirmed,10,45083
+"Spartanburg, South Carolina",45083,county,2025-11-21,case_lab-confirmed,8,45083
+"Spartanburg, South Carolina",45083,county,2025-11-25,case_lab-confirmed,3,45083
+"Spartanburg, South Carolina",45083,county,2025-11-28,case_lab-confirmed,7,45083
+"Spartanburg, South Carolina",45083,county,2025-12-03,case_lab-confirmed,14,45083
+"Spartanburg, South Carolina",45083,county,2025-12-05,case_lab-confirmed,8,45083
+"Spartanburg, South Carolina",45083,county,2025-12-09,case_lab-confirmed,27,45083
+"Spartanburg, South Carolina",45083,county,2025-12-12,case_lab-confirmed,15,45083
+"Spartanburg, South Carolina",45083,county,2025-12-16,case_lab-confirmed,9,45083
+"Spartanburg, South Carolina",45083,county,2025-12-19,case_lab-confirmed,9,45083
+"Spartanburg, South Carolina",45083,county,2025-12-23,case_lab-confirmed,9,45083
+"Spartanburg, South Carolina",45083,county,2025-12-26,case_lab-confirmed,3,45083
+"Spartanburg, South Carolina",45083,county,2025-12-30,case_lab-confirmed,20,45083
+"Spartanburg, South Carolina",45083,county,2025-12-31,case_lab-confirmed,154,45083
+"Spartanburg, South Carolina",45083,county,2026-01-09,case_lab-confirmed,63,45083
+"Spartanburg, South Carolina",45083,county,2026-01-13,case_lab-confirmed,41,45083
+"Spartanburg, South Carolina",45083,county,2026-01-16,case_lab-confirmed,124,45083
+"Spartanburg, South Carolina",45083,county,2026-01-20,case_lab-confirmed,88,45083
+"Spartanburg, South Carolina",45083,county,2026-01-23,case_lab-confirmed,54,45083
+"Spartanburg, South Carolina",45083,county,2026-01-27,case_lab-confirmed,89,45083
+"Spartanburg, South Carolina",45083,county,2026-01-30,case_lab-confirmed,58,45083
+"Spartanburg, South Carolina",45083,county,2026-02-03,case_lab-confirmed,29,45083
+"Spartanburg, South Carolina",45083,county,2026-02-06,case_lab-confirmed,44,45083
+"Spartanburg, South Carolina",45083,county,2026-02-10,case_lab-confirmed,13,45083
+"Spartanburg, South Carolina",45083,county,2026-03-19,case_lab-confirmed,7,45083
+"Spokane, Washington",53063,county,2025-08-25,case_lab-confirmed,1,53063
+"Spokane, Washington",53063,county,2026-03-27,case_lab-confirmed,1,53063
+"St. Croix, Wisconsin",55109,county,2026-12-04,case_lab-confirmed,8,55109
+"St. Croix, Wisconsin",55109,county,2026-12-11,case_lab-confirmed,37,55109
+"St. Croix, Wisconsin",55109,county,2026-12-15,case_lab-confirmed,9,55109
+"St. Croix, Wisconsin",55109,county,2026-12-18,case_lab-confirmed,2,55109
+"St. Johns, Florida",12109,county,2026-01-10,case_lab-confirmed,1,12109
+"St. Johns, Florida",12109,county,2026-02-07,case_lab-confirmed,1,12109
+"St. Johns, Florida",12109,county,2026-02-28,case_lab-confirmed,1,12109
+"St. Joseph, Michigan",26149,county,2026-11-13,case_lab-confirmed,4,26149
+"St. Joseph, Michigan",26149,county,2026-11-19,case_lab-confirmed,2,26149
+"St. Joseph, Michigan",26149,county,2026-11-25,case_lab-confirmed,1,26149
+"St. Joseph, Michigan",26149,county,2026-12-03,case_lab-confirmed,5,26149
+"St. Joseph, Michigan",26149,county,2026-12-10,case_lab-confirmed,1,26149
+"St. Joseph, Michigan",26149,county,2026-12-17,case_lab-confirmed,12,26149
+"St. Lawrence, New York",36089,county,2026-10-17,case_lab-confirmed,1,36089
+"St. Lawrence, New York",36089,county,2026-11-07,case_lab-confirmed,5,36089
+"St. Louis, Missouri",29189,county,2026-09-17,case_lab-confirmed,1,29189
+"St. Mary's, Maryland",24037,county,2026-07-22,case_lab-confirmed,2,24037
+"St. Mary's, Maryland",24037,county,2026-08-24,case_lab-confirmed,11,24037
+"St. Mary's, Maryland",24037,county,2026-11-30,case_lab-confirmed,24,24037
+"Stark, Ohio",39151,county,2026-09-29,case_lab-confirmed,1,39151
+"Starke, Indiana",18149,county,2026-11-30,case_lab-confirmed,1,18149
+"Steuben, Indiana",18151,county,2026-11-06,case_lab-confirmed,1,18151
+"Steuben, Indiana",18151,county,2026-11-12,case_lab-confirmed,1,18151
+"Steuben, Indiana",18151,county,2026-11-17,case_lab-confirmed,1,18151
+"Steuben, Indiana",18151,county,2026-11-25,case_lab-confirmed,1,18151
+"Steuben, Indiana",18151,county,2026-12-10,case_lab-confirmed,1,18151
+"Steuben, New York",36101,county,2026-08-18,case_lab-confirmed,1,36101
+"Steuben, New York",36101,county,2026-08-21,case_lab-confirmed,1,36101
+"Steuben, New York",36101,county,2026-08-28,case_lab-confirmed,2,36101
+"Steuben, New York",36101,county,2026-08-31,case_lab-confirmed,2,36101
+"Steuben, New York",36101,county,2026-09-02,case_lab-confirmed,2,36101
+"Steuben, New York",36101,county,2026-09-04,case_lab-confirmed,1,36101
+"Steuben, New York",36101,county,2026-09-08,case_lab-confirmed,1,36101
+"Steuben, New York",36101,county,2026-09-26,case_lab-confirmed,2,36101
+"Steuben, New York",36101,county,2026-10-06,case_lab-confirmed,2,36101
+"Steuben, New York",36101,county,2026-10-10,case_lab-confirmed,4,36101
+"Steuben, New York",36101,county,2026-10-17,case_lab-confirmed,1,36101
+"Steuben, New York",36101,county,2026-10-31,case_lab-confirmed,1,36101
+"Steuben, New York",36101,county,2026-11-21,case_lab-confirmed,1,36101
+"Steuben, New York",36101,county,2026-12-01,case_lab-confirmed,1,36101
+"Steuben, New York",36101,county,2026-12-05,case_lab-confirmed,1,36101
+"Steuben, New York",36101,county,2026-12-12,case_lab-confirmed,14,36101
+"Stevens, Kansas",20189,county,2025-03-31,case_lab-confirmed,6,20189
+"Stevens, Kansas",20189,county,2025-04-09,case_lab-confirmed,1,20189
+"Stevens, Kansas",20189,county,2025-07-07,case_lab-confirmed,2,20189
+"Stevens, Kansas",20189,county,2025-07-16,case_lab-confirmed,1,20189
+"Stevens, Washington",53065,county,2026-02-06,case_lab-confirmed,1,53065
+"Stevens, Washington",53065,county,2026-02-13,case_lab-confirmed,2,53065
+"Suffolk, New York",36103,county,2025-03-11,case_lab-confirmed,1,36103
+"Summit, Utah",49043,county,2026-01-13,case_lab-confirmed,1,49043
+"Summit, Utah",49043,county,2026-03-17,case_lab-confirmed,2,49043
+"Summit, Utah",49043,county,2026-03-31,case_lab-confirmed,2,49043
+"Sumter, South Carolina",45085,county,2025-11-25,case_lab-confirmed,3,45085
+"Switzerland, Indiana",18155,county,2026-08-25,case_lab-confirmed,1,18155
+"Switzerland, Indiana",18155,county,2026-09-02,case_lab-confirmed,2,18155
+"Switzerland, Indiana",18155,county,2026-09-11,case_lab-confirmed,1,18155
+"Switzerland, Indiana",18155,county,2026-09-18,case_lab-confirmed,2,18155
+"Switzerland, Indiana",18155,county,2026-12-02,case_lab-confirmed,1,18155
+"Switzerland, Indiana",18155,county,2026-12-04,case_lab-confirmed,1,18155
+"Switzerland, Indiana",18155,county,2026-12-11,case_lab-confirmed,2,18155
+"Switzerland, Indiana",18155,county,2026-12-14,case_lab-confirmed,1,18155
+"Switzerland, Indiana",18155,county,2026-12-18,case_lab-confirmed,5,18155
+"Taney, Missouri",29213,county,2025-04-18,case_lab-confirmed,1,29213
+"Tarrant, Texas",48439,county,2025-05-06,case_lab-confirmed,2,48439
+"Tarrant, Texas",48439,county,2025-05-27,case_lab-confirmed,2,48439
+"Taylor, Wisconsin",55119,county,2026-12-01,case_lab-confirmed,6,55119
+"Taylor, Wisconsin",55119,county,2026-12-04,case_lab-confirmed,12,55119
+"Taylor, Wisconsin",55119,county,2026-12-11,case_lab-confirmed,6,55119
+"Taylor, Wisconsin",55119,county,2026-12-15,case_lab-confirmed,1,55119
+"Taylor, Wisconsin",55119,county,2026-12-18,case_lab-confirmed,2,55119
+"Terry, Texas",48445,county,2025-02-14,case_lab-confirmed,3,48445
+"Terry, Texas",48445,county,2025-02-18,case_lab-confirmed,6,48445
+"Terry, Texas",48445,county,2025-02-21,case_lab-confirmed,11,48445
+"Terry, Texas",48445,county,2025-02-25,case_lab-confirmed,1,48445
+"Terry, Texas",48445,county,2025-03-18,case_lab-confirmed,15,48445
+"Terry, Texas",48445,county,2025-03-20,case_lab-confirmed,2,48445
+"Terry, Texas",48445,county,2025-04-02,case_lab-confirmed,3,48445
+"Terry, Texas",48445,county,2025-04-04,case_lab-confirmed,2,48445
+"Terry, Texas",48445,county,2025-04-08,case_lab-confirmed,3,48445
+"Terry, Texas",48445,county,2025-04-11,case_lab-confirmed,1,48445
+"Terry, Texas",48445,county,2025-04-18,case_lab-confirmed,5,48445
+"Terry, Texas",48445,county,2025-04-23,case_lab-confirmed,2,48445
+"Terry, Texas",48445,county,2025-04-25,case_lab-confirmed,5,48445
+"Terry, Texas",48445,county,2025-05-06,case_lab-confirmed,1,48445
+"Teton, Idaho",16081,county,2026-07-10,case_lab-confirmed,1,16081
+"Teton, Wyoming",56039,county,2026-06-28,case_lab-confirmed,1,56039
+"Texas, Missouri",29215,county,2026-12-03,case_lab-confirmed,1,29215
+"Texas, Missouri",29215,county,2026-12-10,case_lab-confirmed,1,29215
+"Tioga, New York",36107,county,2026-08-21,case_lab-confirmed,1,36107
+"Todd, Kentucky",21219,county,2025-06-30,case_lab-confirmed,1,21219
+"Todd, Kentucky",21219,county,2026-08-21,case_lab-confirmed,1,21219
+"Todd, Kentucky",21219,county,2026-10-30,case_lab-confirmed,2,21219
+"Todd, Kentucky",21219,county,2026-11-20,case_lab-confirmed,1,21219
+"Todd, Kentucky",21219,county,2026-12-02,case_lab-confirmed,2,21219
+"Todd, Kentucky",21219,county,2026-12-04,case_lab-confirmed,5,21219
+"Todd, Kentucky",21219,county,2026-12-18,case_lab-confirmed,1,21219
+"Todd, Minnesota",27153,county,2026-01-22,case_lab-confirmed,12,27153
+"Todd, Minnesota",27153,county,2026-02-13,case_lab-confirmed,1,27153
+"Todd, Minnesota",27153,county,2026-02-18,case_lab-confirmed,3,27153
+"Todd, Minnesota",27153,county,2026-10-08,case_lab-confirmed,4,27153
+"Todd, Minnesota",27153,county,2026-10-29,case_lab-confirmed,37,27153
+"Todd, Minnesota",27153,county,2026-11-05,case_lab-confirmed,58,27153
+"Todd, Minnesota",27153,county,2026-11-12,case_lab-confirmed,21,27153
+"Todd, Minnesota",27153,county,2026-11-19,case_lab-confirmed,41,27153
+"Todd, Minnesota",27153,county,2026-11-25,case_lab-confirmed,24,27153
+"Todd, Minnesota",27153,county,2026-12-03,case_lab-confirmed,10,27153
+"Todd, Minnesota",27153,county,2026-12-10,case_lab-confirmed,48,27153
+"Todd, Minnesota",27153,county,2026-12-17,case_lab-confirmed,7,27153
+"Tooele, Utah",49045,county,2026-02-17,case_lab-confirmed,2,49045
+"Tooele, Utah",49045,county,2026-02-24,case_lab-confirmed,4,49045
+"Tooele, Utah",49045,county,2026-03-10,case_lab-confirmed,5,49045
+"Tooele, Utah",49045,county,2026-03-24,case_lab-confirmed,5,49045
+"Tooele, Utah",49045,county,2026-04-07,case_lab-confirmed,2,49045
+"Tooele, Utah",49045,county,2026-05-05,case_lab-confirmed,1,49045
+"Traill, North Dakota",38097,county,2026-03-05,case_lab-confirmed,1,38097
+"Travis, Texas",48453,county,2025-03-20,case_lab-confirmed,1,48453
+"Travis, Texas",48453,county,2025-05-02,case_lab-confirmed,1,48453
+"Travis, Texas",48453,county,2026-05-20,case_lab-confirmed,1,48453
+"Travis, Texas",48453,county,2026-09-09,case_lab-confirmed,1,48453
+"Trempealeau, Wisconsin",55121,county,2026-12-04,case_lab-confirmed,1,55121
+"Trempealeau, Wisconsin",55121,county,2026-12-08,case_lab-confirmed,5,55121
+"Tricounty, Utah",0,county,2026-03-03,case_lab-confirmed,2,
+"Tricounty, Utah",0,county,2026-03-10,case_lab-confirmed,3,
+"Tricounty, Utah",0,county,2026-03-17,case_lab-confirmed,8,
+"Tricounty, Utah",0,county,2026-03-24,case_lab-confirmed,10,
+"Tricounty, Utah",0,county,2026-03-31,case_lab-confirmed,33,
+"Tricounty, Utah",0,county,2026-04-07,case_lab-confirmed,3,
+"Tricounty, Utah",0,county,2026-04-14,case_lab-confirmed,10,
+"Tricounty, Utah",0,county,2026-04-21,case_lab-confirmed,1,
+"Tricounty, Utah",0,county,2026-04-28,case_lab-confirmed,1,
+"Tricounty, Utah",0,county,2026-05-05,case_lab-confirmed,2,
+"Tricounty, Utah",0,county,2026-06-02,case_lab-confirmed,1,
+"Tricounty, Utah",0,county,2026-07-07,case_lab-confirmed,4,
+"Tricounty, Utah",0,county,2026-07-21,case_lab-confirmed,2,
+"Trigg, Kentucky",21221,county,2026-08-21,case_lab-confirmed,2,21221
+"Trigg, Kentucky",21221,county,2026-08-28,case_lab-confirmed,1,21221
+"Trigg, Kentucky",21221,county,2026-09-01,case_lab-confirmed,3,21221
+"Trigg, Kentucky",21221,county,2026-09-11,case_lab-confirmed,2,21221
+"Trigg, Kentucky",21221,county,2026-09-18,case_lab-confirmed,1,21221
+"Trigg, Kentucky",21221,county,2026-09-25,case_lab-confirmed,4,21221
+"Trigg, Kentucky",21221,county,2026-10-02,case_lab-confirmed,10,21221
+"Trigg, Kentucky",21221,county,2026-10-09,case_lab-confirmed,2,21221
+"Trigg, Kentucky",21221,county,2026-10-16,case_lab-confirmed,5,21221
+"Trigg, Kentucky",21221,county,2026-10-23,case_lab-confirmed,1,21221
+"Trigg, Kentucky",21221,county,2026-11-06,case_lab-confirmed,1,21221
+"Trigg, Kentucky",21221,county,2026-11-20,case_lab-confirmed,1,21221
+"Trigg, Kentucky",21221,county,2026-11-24,case_lab-confirmed,6,21221
+"Trigg, Kentucky",21221,county,2026-12-01,case_lab-confirmed,1,21221
+"Trigg, Kentucky",21221,county,2026-12-04,case_lab-confirmed,2,21221
+"Trimble, Kentucky",21223,county,2026-09-18,case_lab-confirmed,1,21223
+"Trumbull, Ohio",39155,county,2026-07-31,case_lab-confirmed,1,39155
+"Trumbull, Ohio",39155,county,2026-08-02,case_lab-confirmed,1,39155
+"Trumbull, Ohio",39155,county,2026-08-21,case_lab-confirmed,1,39155
+"Trumbull, Ohio",39155,county,2026-09-04,case_lab-confirmed,2,39155
+"Trumbull, Ohio",39155,county,2026-09-08,case_lab-confirmed,1,39155
+"Trumbull, Ohio",39155,county,2026-09-15,case_lab-confirmed,1,39155
+"Trumbull, Ohio",39155,county,2026-09-22,case_lab-confirmed,1,39155
+"Trumbull, Ohio",39155,county,2026-10-13,case_lab-confirmed,1,39155
+"Trumbull, Ohio",39155,county,2026-10-20,case_lab-confirmed,1,39155
+"Trumbull, Ohio",39155,county,2026-10-28,case_lab-confirmed,1,39155
+"Trumbull, Ohio",39155,county,2026-11-04,case_lab-confirmed,2,39155
+"Trumbull, Ohio",39155,county,2026-11-10,case_lab-confirmed,2,39155
+"Trumbull, Ohio",39155,county,2026-11-18,case_lab-confirmed,1,39155
+"Trumbull, Ohio",39155,county,2026-11-24,case_lab-confirmed,3,39155
+"Trumbull, Ohio",39155,county,2026-12-02,case_lab-confirmed,1,39155
+"Trumbull, Ohio",39155,county,2026-12-10,case_lab-confirmed,1,39155
+"Trumbull, Ohio",39155,county,2026-12-17,case_lab-confirmed,1,39155
+"Tulare, California",6107,county,2025-07-22,case_lab-confirmed,1,
+"Tulare, California",6107,county,2025-07-24,case_lab-confirmed,1,
+"Tuolumne, California",6109,county,2025-03-19,case_lab-confirmed,2,
+"Tuscarawas, Ohio",39157,county,2026-07-19,case_lab-confirmed,1,39157
+"Tuscarawas, Ohio",39157,county,2026-07-27,case_lab-confirmed,2,39157
+"Tuscarawas, Ohio",39157,county,2026-07-29,case_lab-confirmed,1,39157
+"Tuscarawas, Ohio",39157,county,2026-07-30,case_lab-confirmed,2,39157
+"Tuscarawas, Ohio",39157,county,2026-08-01,case_lab-confirmed,1,39157
+"Tuscarawas, Ohio",39157,county,2026-08-03,case_lab-confirmed,1,39157
+"Tuscarawas, Ohio",39157,county,2026-08-21,case_lab-confirmed,4,39157
+"Tuscarawas, Ohio",39157,county,2026-09-15,case_lab-confirmed,1,39157
+"Tuscarawas, Ohio",39157,county,2026-11-10,case_lab-confirmed,2,39157
+"Tuscola, Michigan",26157,county,2026-09-24,case_lab-confirmed,1,26157
+"Twin Cities Metro Area, Minnesota",27,county,2025-10-01,case_lab-confirmed,10,
+"Union, North Carolina",37179,county,2026-02-12,case_lab-confirmed,1,37179
+"Union, North Carolina",37179,county,2026-03-13,case_lab-confirmed,1,37179
+"Union, Pennsylvania",42119,county,2026-08-21,case_lab-confirmed,1,42119
+"Union, Pennsylvania",42119,county,2026-08-28,case_lab-confirmed,1,42119
+"Union, Pennsylvania",42119,county,2026-08-31,case_lab-confirmed,2,42119
+"Union, Pennsylvania",42119,county,2026-09-11,case_lab-confirmed,3,42119
+"Union, Pennsylvania",42119,county,2026-09-25,case_lab-confirmed,10,42119
+"Union, Pennsylvania",42119,county,2026-10-02,case_lab-confirmed,1,42119
+"Union, Pennsylvania",42119,county,2026-10-28,case_lab-confirmed,1,42119
+"Union, Pennsylvania",42119,county,2026-11-13,case_lab-confirmed,1,42119
+"Union, Pennsylvania",42119,county,2026-11-30,case_lab-confirmed,1,42119
+"Unknown County, Alabama",1,county,2026-11-24,case_lab-confirmed,1,
+"Unknown County, Alaska",2,county,2026-12-10,case_lab-confirmed,1,
+"Unknown County, California",6,county,2025-06-16,case_lab-confirmed,1,
+"Unknown County, California",6,county,2025-10-13,case_lab-confirmed,1,
+"Unknown County, California",6,county,2025-12-08,case_lab-confirmed,1,
+"Unknown County, California",6,county,2026-05-04,case_lab-confirmed,1,
+"Unknown County, Georgia",13,county,2026-12-07,case_lab-confirmed,1,
+"Unknown County, Illinois",17,county,2025-10-22,case_lab-confirmed,2,
+"Unknown County, Kansas",20,county,2025-03-31,case_lab-confirmed,9,
+"Unknown County, Kansas",20,county,2025-04-05,case_lab-confirmed,1,
+"Unknown County, Kansas",20,county,2025-04-09,case_lab-confirmed,2,
+"Unknown County, Kansas",20,county,2025-04-16,case_lab-confirmed,3,
+"Unknown County, Kansas",20,county,2025-06-16,case_lab-confirmed,1,
+"Unknown County, Kansas",20,county,2025-06-17,case_lab-confirmed,1,
+"Unknown County, Kansas",20,county,2025-11-02,case_lab-confirmed,3,
+"Unknown County, Kentucky",21,county,2025-06-30,case_lab-confirmed,1,
+"Unknown County, Maryland",24,county,2026-09-03,case_lab-confirmed,9,
+"Unknown County, Maryland",24,county,2026-09-17,case_lab-confirmed,1,
+"Unknown County, Maryland",24,county,2026-09-24,case_lab-confirmed,10,
+"Unknown County, Maryland",24,county,2026-10-01,case_lab-confirmed,4,
+"Unknown County, Maryland",24,county,2026-10-08,case_lab-confirmed,1,
+"Unknown County, Maryland",24,county,2026-10-15,case_lab-confirmed,6,
+"Unknown County, Maryland",24,county,2026-10-22,case_lab-confirmed,1,
+"Unknown County, Maryland",24,county,2026-10-29,case_lab-confirmed,3,
+"Unknown County, Maryland",24,county,2026-11-05,case_lab-confirmed,1,
+"Unknown County, Maryland",24,county,2026-12-03,case_lab-confirmed,2,
+"Unknown County, Maryland",24,county,2026-12-10,case_lab-confirmed,6,
+"Unknown County, Massachusetts",25,county,2026-02-27,case_lab-confirmed,1,
+"Unknown County, Minnesota",27,county,2025-06-11,case_lab-confirmed,1,
+"Unknown County, Minnesota",27,county,2025-09-25,case_lab-confirmed,3,
+"Unknown County, Minnesota",27,county,2025-10-09,case_lab-confirmed,2,
+"Unknown County, Minnesota",27,county,2025-10-31,case_lab-confirmed,2,
+"Unknown County, Minnesota",27,county,2025-11-13,case_lab-confirmed,1,
+"Unknown County, Minnesota",27,county,2025-12-05,case_lab-confirmed,2,
+"Unknown County, Minnesota",27,county,2026-12-10,case_lab-confirmed,1,
+"Unknown County, Nebraska",31,county,2025-12-31,case_lab-confirmed,1,
+"Unknown County, Nebraska",31,county,2026-01-08,case_lab-confirmed,2,
+"Unknown County, New Jersey",34,county,2025-08-29,case_lab-confirmed,2,
+"Unknown County, New Jersey",34,county,2025-10-29,case_lab-confirmed,1,
+"Unknown County, New Jersey",34,county,2026-10-06,case_lab-confirmed,1,
+"Unknown County, Oklahoma",40109,county,2025-03-25,case_lab-confirmed,7,40109
+"Unknown County, Oklahoma",40109,county,2025-04-02,case_lab-confirmed,1,40109
+"Unknown County, Oklahoma",40109,county,2025-04-15,case_lab-confirmed,1,40109
+"Unknown County, Oklahoma",40109,county,2025-04-23,case_lab-confirmed,1,40109
+"Unknown County, Oklahoma",40109,county,2025-04-25,case_lab-confirmed,2,40109
+"Unknown County, Oklahoma",40109,county,2025-05-02,case_lab-confirmed,1,40109
+"Unknown County, Oklahoma",40109,county,2025-05-06,case_lab-confirmed,1,40109
+"Unknown County, Oklahoma",40109,county,2025-06-03,case_lab-confirmed,1,40109
+"Unknown County, Oklahoma",40109,county,2025-06-06,case_lab-confirmed,1,40109
+"Unknown County, Oklahoma",40109,county,2025-06-13,case_lab-confirmed,1,40109
+"Unknown County, Oklahoma",40109,county,2026-01-30,case_lab-confirmed,1,40109
+"Unknown County, Oregon",41,county,2026-01-29,case_lab-confirmed,2,
+"Unknown County, Oregon",41,county,2026-03-19,case_lab-confirmed,4,
+"Unknown County, Oregon",41,county,2026-03-26,case_lab-confirmed,1,
+"Unknown County, Oregon",41,county,2026-04-02,case_lab-confirmed,2,
+"Unknown County, Oregon",41,county,2026-04-09,case_lab-confirmed,1,
+"Unknown County, Oregon",41,county,2026-04-16,case_lab-confirmed,6,
+"Unknown County, Oregon",41,county,2026-04-30,case_lab-confirmed,2,
+"Unknown County, Oregon",41,county,2026-05-21,case_lab-confirmed,1,
+"Unknown County, Oregon",41,county,2026-06-25,case_lab-confirmed,1,
+"Unknown County, Oregon",41,county,2026-07-15,case_lab-confirmed,6,
+"Unknown County, Oregon",41,county,2026-07-16,case_lab-confirmed,1,
+"Unknown County, Oregon",41,county,2026-08-05,case_lab-confirmed,8,
+"Unknown County, Oregon",41,county,2026-08-12,case_lab-confirmed,6,
+"Unknown County, Oregon",41,county,2026-08-19,case_lab-confirmed,1,
+"Unknown County, Oregon",41,county,2026-08-26,case_lab-confirmed,4,
+"Unknown County, Oregon",41,county,2026-09-02,case_lab-confirmed,4,
+"Unknown County, Oregon",41,county,2026-09-09,case_lab-confirmed,3,
+"Unknown County, Oregon",41,county,2026-09-16,case_lab-confirmed,1,
+"Unknown County, Oregon",41,county,2026-09-30,case_lab-confirmed,2,
+"Unknown County, Pennsylvania",42,county,2025-08-21,case_lab-confirmed,1,
+"Unknown County, South Carolina",45,county,2026-03-19,case_lab-confirmed,7,
+"Unknown County, Texas",48,county,2025-10-30,case_lab-confirmed,1,
+"Unknown County, Vermont",,county,2025-08-28,case_lab-confirmed,1,
+"Upper Cumberland Region, Tennessee",0,county,2025-03-30,case_lab-confirmed,1,
+"Upper Cumberland Region, Tennessee",0,county,2025-03-31,case_lab-confirmed,1,
+"Upper Cumberland Region, Tennessee",0,county,2025-04-14,case_lab-confirmed,1,
+"Upper Cumberland Region, Tennessee",0,county,2025-04-16,case_lab-confirmed,1,
+"Upshur, Texas",48459,county,2025-04-18,case_lab-confirmed,1,48459
+"Upshur, Texas",48459,county,2025-04-25,case_lab-confirmed,1,48459
+"Upshur, Texas",48459,county,2025-05-02,case_lab-confirmed,3,48459
+"Upshur, Texas",48459,county,2026-08-07,case_lab-confirmed,1,48459
+"Utah, Utah",49049,county,2025-06-20,case_lab-confirmed,1,49049
+"Utah, Utah",49049,county,2025-06-24,case_lab-confirmed,1,49049
+"Utah, Utah",49049,county,2025-06-26,case_lab-confirmed,1,49049
+"Utah, Utah",49049,county,2025-06-27,case_lab-confirmed,2,49049
+"Utah, Utah",49049,county,2025-07-01,case_lab-confirmed,2,49049
+"Utah, Utah",49049,county,2025-10-31,case_lab-confirmed,1,49049
+"Utah, Utah",49049,county,2025-11-04,case_lab-confirmed,1,49049
+"Utah, Utah",49049,county,2025-12-09,case_lab-confirmed,1,49049
+"Utah, Utah",49049,county,2025-12-22,case_lab-confirmed,6,49049
+"Utah, Utah",49049,county,2026-01-06,case_lab-confirmed,3,49049
+"Utah, Utah",49049,county,2026-01-13,case_lab-confirmed,5,49049
+"Utah, Utah",49049,county,2026-01-20,case_lab-confirmed,4,49049
+"Utah, Utah",49049,county,2026-01-27,case_lab-confirmed,7,49049
+"Utah, Utah",49049,county,2026-02-10,case_lab-confirmed,3,49049
+"Utah, Utah",49049,county,2026-02-17,case_lab-confirmed,3,49049
+"Utah, Utah",49049,county,2026-02-24,case_lab-confirmed,5,49049
+"Utah, Utah",49049,county,2026-03-03,case_lab-confirmed,4,49049
+"Utah, Utah",49049,county,2026-03-10,case_lab-confirmed,17,49049
+"Utah, Utah",49049,county,2026-03-17,case_lab-confirmed,8,49049
+"Utah, Utah",49049,county,2026-03-24,case_lab-confirmed,3,49049
+"Utah, Utah",49049,county,2026-03-31,case_lab-confirmed,9,49049
+"Utah, Utah",49049,county,2026-04-07,case_lab-confirmed,6,49049
+"Utah, Utah",49049,county,2026-04-14,case_lab-confirmed,2,49049
+"Utah, Utah",49049,county,2026-04-28,case_lab-confirmed,2,49049
+"Utah, Utah",49049,county,2026-05-05,case_lab-confirmed,2,49049
+"Utah, Utah",49049,county,2026-05-12,case_lab-confirmed,10,49049
+"Utah, Utah",49049,county,2026-05-19,case_lab-confirmed,1,49049
+"Utah, Utah",49049,county,2026-05-26,case_lab-confirmed,1,49049
+"Utah, Utah",49049,county,2026-06-09,case_lab-confirmed,3,49049
+"Utah, Utah",49049,county,2026-07-14,case_lab-confirmed,2,49049
+"Van Buren, Michigan",26159,county,2026-12-17,case_lab-confirmed,2,26159
+"Van Wert, Ohio",39161,county,2026-10-20,case_lab-confirmed,1,39161
+"Van Wert, Ohio",39161,county,2026-10-28,case_lab-confirmed,2,39161
+"Van Wert, Ohio",39161,county,2026-12-10,case_lab-confirmed,1,39161
+"Venango, Pennsylvania",42121,county,2026-08-21,case_lab-confirmed,1,42121
+"Ventura, California",6111,county,2026-08-05,case_lab-confirmed,1,
+"Vernon, Wisconsin",55123,county,2026-09-22,case_lab-confirmed,2,55123
+"Vernon, Wisconsin",55123,county,2026-10-02,case_lab-confirmed,8,55123
+"Vernon, Wisconsin",55123,county,2026-10-20,case_lab-confirmed,2,55123
+"Vernon, Wisconsin",55123,county,2026-10-30,case_lab-confirmed,2,55123
+"Vernon, Wisconsin",55123,county,2026-12-01,case_lab-confirmed,14,55123
+"Vernon, Wisconsin",55123,county,2026-12-04,case_lab-confirmed,22,55123
+"Vernon, Wisconsin",55123,county,2026-12-08,case_lab-confirmed,9,55123
+"Vernon, Wisconsin",55123,county,2026-12-18,case_lab-confirmed,2,55123
+"Vinton, Ohio",39163,county,2026-09-29,case_lab-confirmed,1,39163
+"Wabash, Indiana",18169,county,2026-11-17,case_lab-confirmed,1,18169
+"Walla Walla, Washington",53071,county,2026-04-09,case_lab-confirmed,1,53071
+"Walla Walla, Washington",53071,county,2026-04-29,case_lab-confirmed,1,53071
+"Walla Walla, Washington",53071,county,2026-05-08,case_lab-confirmed,3,53071
+"Walla Walla, Washington",53071,county,2026-05-13,case_lab-confirmed,1,53071
+"Walla Walla, Washington",53071,county,2026-05-20,case_lab-confirmed,1,53071
+"Walsh, North Dakota",38099,county,2026-02-19,case_lab-confirmed,1,38099
+"Warren, Pennsylvania",42123,county,2026-08-21,case_lab-confirmed,2,42123
+"Warren, Pennsylvania",42123,county,2026-08-28,case_lab-confirmed,1,42123
+"Warren, Pennsylvania",42123,county,2026-09-04,case_lab-confirmed,3,42123
+"Warren, Pennsylvania",42123,county,2026-09-11,case_lab-confirmed,1,42123
+"Warren, Pennsylvania",42123,county,2026-09-25,case_lab-confirmed,1,42123
+"Warren, Pennsylvania",42123,county,2026-10-02,case_lab-confirmed,2,42123
+"Warren, Pennsylvania",42123,county,2026-10-16,case_lab-confirmed,2,42123
+"Warren, Pennsylvania",42123,county,2026-10-21,case_lab-confirmed,1,42123
+"Warren, Pennsylvania",42123,county,2026-11-06,case_lab-confirmed,6,42123
+"Warren, Pennsylvania",42123,county,2026-11-13,case_lab-confirmed,2,42123
+"Warren, Pennsylvania",42123,county,2026-11-20,case_lab-confirmed,1,42123
+"Warren, Pennsylvania",42123,county,2026-11-30,case_lab-confirmed,1,42123
+"Wasatch, Utah",49051,county,2025-11-25,case_lab-confirmed,8,49051
+"Wasatch, Utah",49051,county,2025-12-09,case_lab-confirmed,1,49051
+"Wasatch, Utah",49051,county,2026-05-12,case_lab-confirmed,1,49051
+"Wasatch, Utah",49051,county,2026-05-19,case_lab-confirmed,1,49051
+"Wasatch, Utah",49051,county,2026-05-26,case_lab-confirmed,1,49051
+"Washburn, Wisconsin",55129,county,2026-12-11,case_lab-confirmed,1,55129
+"Washburn, Wisconsin",55129,county,2026-12-15,case_lab-confirmed,1,55129
+"Washburn, Wisconsin",55129,county,2026-12-18,case_lab-confirmed,10,55129
+"Washington, District of Columbia",11001,county,2025-06-14,case_lab-confirmed,1,11001
+"Washington, District of Columbia",11001,county,2026-06-20,case_lab-confirmed,1,11001
+"Washington, Indiana",18175,county,2026-11-30,case_lab-confirmed,1,18175
+"Washington, Indiana",18175,county,2026-12-04,case_lab-confirmed,1,18175
+"Washington, Indiana",18175,county,2026-12-08,case_lab-confirmed,1,18175
+"Washington, Indiana",18175,county,2026-12-16,case_lab-confirmed,6,18175
+"Washington, Indiana",18175,county,2026-12-17,case_lab-confirmed,1,18175
+"Washington, Kentucky",21229,county,2026-08-21,case_lab-confirmed,5,21229
+"Washington, Minnesota",27163,county,2025-06-02,case_lab-confirmed,1,27163
+"Washington, Pennsylvania",42125,county,2026-10-28,case_lab-confirmed,1,42125
+"Washington, Vermont",50023,county,2026-02-12,case_lab-confirmed,1,50023
+"Washoe, Nevada",32031,county,2025-12-27,case_lab-confirmed,1,32031
+"Washtenaw, Michigan",26161,county,2026-03-11,case_lab-confirmed,1,26161
+"Washtenaw, Michigan",26161,county,2026-03-12,case_lab-confirmed,1,26161
+"Washtenaw, Michigan",26161,county,2026-03-19,case_lab-confirmed,1,26161
+"Washtenaw, Michigan",26161,county,2026-03-26,case_lab-confirmed,4,26161
+"Waukesha, Wisconsin",55133,county,2026-01-18,case_lab-confirmed,1,55133
+"Waupaca, Wisconsin",55135,county,2026-11-24,case_lab-confirmed,5,55135
+"Waupaca, Wisconsin",55135,county,2026-11-27,case_lab-confirmed,18,55135
+"Waupaca, Wisconsin",55135,county,2026-12-01,case_lab-confirmed,5,55135
+"Waupaca, Wisconsin",55135,county,2026-12-04,case_lab-confirmed,37,55135
+"Waupaca, Wisconsin",55135,county,2026-12-11,case_lab-confirmed,24,55135
+"Waupaca, Wisconsin",55135,county,2026-12-15,case_lab-confirmed,2,55135
+"Waushara, Wisconsin",55137,county,2026-12-08,case_lab-confirmed,1,55137
+"Wayne, Indiana",18177,county,2026-08-30,case_lab-confirmed,1,18177
+"Wayne, Indiana",18177,county,2026-09-02,case_lab-confirmed,1,18177
+"Wayne, Indiana",18177,county,2026-09-11,case_lab-confirmed,2,18177
+"Wayne, Indiana",18177,county,2026-09-15,case_lab-confirmed,2,18177
+"Wayne, Indiana",18177,county,2026-10-09,case_lab-confirmed,2,18177
+"Wayne, Indiana",18177,county,2026-10-16,case_lab-confirmed,6,18177
+"Wayne, Indiana",18177,county,2026-10-30,case_lab-confirmed,2,18177
+"Wayne, Indiana",18177,county,2026-11-06,case_lab-confirmed,1,18177
+"Wayne, Indiana",18177,county,2026-11-12,case_lab-confirmed,4,18177
+"Wayne, Indiana",18177,county,2026-11-17,case_lab-confirmed,2,18177
+"Wayne, Indiana",18177,county,2026-11-24,case_lab-confirmed,1,18177
+"Wayne, Indiana",18177,county,2026-12-02,case_lab-confirmed,4,18177
+"Wayne, Indiana",18177,county,2026-12-04,case_lab-confirmed,2,18177
+"Wayne, Indiana",18177,county,2026-12-11,case_lab-confirmed,2,18177
+"Wayne, Indiana",18177,county,2026-12-16,case_lab-confirmed,7,18177
+"Wayne, Indiana",18177,county,2026-12-18,case_lab-confirmed,1,18177
+"Wayne, New York",36117,county,2026-09-19,case_lab-confirmed,5,36117
+"Wayne, New York",36117,county,2026-09-26,case_lab-confirmed,1,36117
+"Wayne, New York",36117,county,2026-10-06,case_lab-confirmed,2,36117
+"Wayne, New York",36117,county,2026-10-17,case_lab-confirmed,1,36117
+"Wayne, New York",36117,county,2026-11-07,case_lab-confirmed,1,36117
+"Wayne, Ohio",39169,county,2026-07-28,case_lab-confirmed,2,39169
+"Wayne, Ohio",39169,county,2026-08-21,case_lab-confirmed,3,39169
+"Wayne, Ohio",39169,county,2026-08-28,case_lab-confirmed,1,39169
+"Wayne, Ohio",39169,county,2026-09-04,case_lab-confirmed,3,39169
+"Wayne, Ohio",39169,county,2026-09-15,case_lab-confirmed,34,39169
+"Wayne, Ohio",39169,county,2026-09-22,case_lab-confirmed,1,39169
+"Wayne, Ohio",39169,county,2026-10-07,case_lab-confirmed,1,39169
+"Wayne, Ohio",39169,county,2026-11-10,case_lab-confirmed,1,39169
+"Wayne, Ohio",39169,county,2026-11-18,case_lab-confirmed,8,39169
+"Wayne, Ohio",39169,county,2026-11-24,case_lab-confirmed,5,39169
+"Wayne, Ohio",39169,county,2026-12-02,case_lab-confirmed,1,39169
+"Wayne, Ohio",39169,county,2026-12-10,case_lab-confirmed,7,39169
+"Wayne, Ohio",39169,county,2026-12-17,case_lab-confirmed,20,39169
+"Weber-Morgan, Utah",49057,county,2026-01-20,case_lab-confirmed,2,49057
+"Webster, Missouri",29225,county,2026-12-03,case_lab-confirmed,3,29225
+"Weld, Colorado",8123,county,2025-12-15,case_lab-confirmed,1,
+"Weld, Colorado",8123,county,2026-03-06,case_lab-confirmed,1,
+"Weld, Colorado",8123,county,2026-03-18,case_lab-confirmed,1,
+"Weld, Colorado",8123,county,2026-04-08,case_lab-confirmed,2,
+"Weld, Colorado",8123,county,2026-04-14,case_lab-confirmed,1,
+"Weld, Colorado",8123,county,2026-11-04,case_lab-confirmed,1,
+"Western, Iowa",19,county,2025-07-22,case_lab-confirmed,1,
+"Westmoreland, Pennsylvania",42129,county,2026-08-28,case_lab-confirmed,1,42129
+"Westmoreland, Pennsylvania",42129,county,2026-09-25,case_lab-confirmed,1,42129
+"Weston, Wyoming",56045,county,2026-12-07,case_lab-confirmed,1,56045
+"Weston, Wyoming",56045,county,2026-12-09,case_lab-confirmed,6,56045
+"Weston, Wyoming",56045,county,2026-12-14,case_lab-confirmed,22,56045
+"Weston, Wyoming",56045,county,2026-12-17,case_lab-confirmed,17,56045
+"Whatcom, Washington",53073,county,2025-06-20,case_lab-confirmed,1,53073
+"Whatcom, Washington",53073,county,2025-06-23,case_lab-confirmed,1,53073
+"Whitley, Indiana",18183,county,2026-12-07,case_lab-confirmed,1,18183
+"Whitley, Indiana",18183,county,2026-12-14,case_lab-confirmed,1,18183
+"Williams, North Dakota",38105,county,2025-04-29,case_lab-confirmed,1,38105
+"Williams, North Dakota",38105,county,2025-05-02,case_lab-confirmed,2,38105
+"Williams, North Dakota",38105,county,2025-05-03,case_lab-confirmed,2,38105
+"Williams, North Dakota",38105,county,2025-05-04,case_lab-confirmed,3,38105
+"Williams, North Dakota",38105,county,2025-05-06,case_lab-confirmed,2,38105
+"Williams, North Dakota",38105,county,2025-05-07,case_lab-confirmed,1,38105
+"Williams, North Dakota",38105,county,2025-05-10,case_lab-confirmed,1,38105
+"Williams, North Dakota",38105,county,2025-05-11,case_lab-confirmed,1,38105
+"Williams, North Dakota",38105,county,2025-05-16,case_lab-confirmed,1,38105
+"Williams, North Dakota",38105,county,2025-05-18,case_lab-confirmed,1,38105
+"Williams, North Dakota",38105,county,2025-05-28,case_lab-confirmed,1,38105
+"Williams, North Dakota",38105,county,2025-07-01,case_lab-confirmed,1,38105
+"Williams, North Dakota",38105,county,2025-07-14,case_lab-confirmed,1,38105
+"Williams, North Dakota",38105,county,2026-02-03,case_lab-confirmed,1,38105
+"Williams, Ohio",39171,county,2026-12-10,case_lab-confirmed,1,39171
+"Williamson, Illinois",17199,county,2025-04-23,case_lab-confirmed,1,17199
+"Williamson, Illinois",17199,county,2025-05-05,case_lab-confirmed,3,17199
+"Williamson, Illinois",17199,county,2026-12-17,case_lab-confirmed,1,17199
+"Williamson, Texas",48491,county,2025-05-30,case_lab-confirmed,6,48491
+"Williamson, Texas",48491,county,2025-08-07,case_lab-confirmed,2,48491
+"Winona, Minnesota",27169,county,2026-12-03,case_lab-confirmed,1,27169
+"Winona, Minnesota",27169,county,2026-12-10,case_lab-confirmed,3,27169
+"Wood, Ohio",39173,county,2026-09-29,case_lab-confirmed,1,39173
+"Wood, Wisconsin",55141,county,2026-12-01,case_lab-confirmed,1,55141
+"Wood, Wisconsin",55141,county,2026-12-11,case_lab-confirmed,2,55141
+"Wood, Wisconsin",55141,county,2026-12-18,case_lab-confirmed,2,55141
+"Woodford, Kentucky",21239,county,2025-06-30,case_lab-confirmed,3,21239
+"Wright, Minnesota",27171,county,2026-10-15,case_lab-confirmed,3,27171
+"Wright, Missouri",29229,county,2026-10-16,case_lab-confirmed,3,29229
+"Wright, Missouri",29229,county,2026-11-05,case_lab-confirmed,2,29229
+"Wright, Missouri",29229,county,2026-11-19,case_lab-confirmed,3,29229
+"Wright, Missouri",29229,county,2026-12-10,case_lab-confirmed,1,29229
+"Yates, New York",36123,county,2026-09-19,case_lab-confirmed,1,36123
+"Yates, New York",36123,county,2026-09-26,case_lab-confirmed,2,36123
+"Yates, New York",36123,county,2026-12-05,case_lab-confirmed,2,36123
+"Yates, New York",36123,county,2026-12-12,case_lab-confirmed,13,36123
+"Yavapai, Arizona",4025,county,2026-07-15,case_lab-confirmed,1,
+"Yellowstone, Montana",30111,county,2025-06-01,case_lab-confirmed,2,30111
+"Yellowstone, Montana",30111,county,2025-07-13,case_lab-confirmed,1,30111
+"Yellowstone, Montana",30111,county,2025-07-20,case_lab-confirmed,1,30111
+"Yoakum, Texas",48501,county,2025-02-14,case_lab-confirmed,2,48501
+"Yoakum, Texas",48501,county,2025-02-21,case_lab-confirmed,2,48501
+"Yoakum, Texas",48501,county,2025-02-25,case_lab-confirmed,1,48501
+"Yoakum, Texas",48501,county,2025-02-28,case_lab-confirmed,1,48501
+"Yoakum, Texas",48501,county,2025-03-18,case_lab-confirmed,5,48501
+"Yoakum, Texas",48501,county,2025-03-20,case_lab-confirmed,4,48501
+"Yoakum, Texas",48501,county,2025-04-02,case_lab-confirmed,1,48501
+"Yoakum, Texas",48501,county,2025-04-04,case_lab-confirmed,1,48501
+"Yoakum, Texas",48501,county,2025-04-11,case_lab-confirmed,1,48501
+"Yoakum, Texas",48501,county,2025-04-18,case_lab-confirmed,1,48501
+"Yoakum, Texas",48501,county,2025-05-06,case_lab-confirmed,1,48501
+"Yolo, California",6113,county,2025-06-06,case_lab-confirmed,1,
+"York, Pennsylvania",42133,county,2026-06-26,case_lab-confirmed,1,42133
+"York, Pennsylvania",42133,county,2026-07-01,case_lab-confirmed,1,42133
+"York, Pennsylvania",42133,county,2026-07-22,case_lab-confirmed,1,42133
+"York, Pennsylvania",42133,county,2026-07-31,case_lab-confirmed,4,42133
+"York, Pennsylvania",42133,county,2026-08-07,case_lab-confirmed,5,42133
+"York, Pennsylvania",42133,county,2026-08-14,case_lab-confirmed,3,42133
+"York, Pennsylvania",42133,county,2026-08-28,case_lab-confirmed,2,42133
+"York, Pennsylvania",42133,county,2026-08-31,case_lab-confirmed,2,42133
+"York, Pennsylvania",42133,county,2026-09-04,case_lab-confirmed,3,42133
+"York, Pennsylvania",42133,county,2026-09-11,case_lab-confirmed,2,42133
+"York, Pennsylvania",42133,county,2026-09-18,case_lab-confirmed,1,42133
+"York, Pennsylvania",42133,county,2026-09-25,case_lab-confirmed,7,42133
+"York, Pennsylvania",42133,county,2026-10-02,case_lab-confirmed,1,42133
+"York, Pennsylvania",42133,county,2026-10-21,case_lab-confirmed,1,42133
+"York, Pennsylvania",42133,county,2026-10-28,case_lab-confirmed,1,42133
+"York, Pennsylvania",42133,county,2026-11-06,case_lab-confirmed,1,42133
+"York, Pennsylvania",42133,county,2026-11-13,case_lab-confirmed,2,42133
+"York, Pennsylvania",42133,county,2026-11-20,case_lab-confirmed,3,42133
+"York, Pennsylvania",42133,county,2026-11-25,case_lab-confirmed,3,42133
+"York, Pennsylvania",42133,county,2026-12-04,case_lab-confirmed,1,42133
+"York, Pennsylvania",42133,county,2026-12-11,case_lab-confirmed,2,42133
+"York, Pennsylvania",42133,county,2026-12-16,case_lab-confirmed,2,42133
