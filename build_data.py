@@ -3,7 +3,7 @@ import pandas as pd
 from pathlib import Path
 from datetime import datetime, timezone
 
-PROJECT_DIR = Path("/Users/ashishmalladi/Documents/Python Coding")
+PROJECT_DIR = Path(__file__).resolve().parent
 DATA_DIR = PROJECT_DIR / "data"
 
 DATA_DIR.mkdir(parents=True, exist_ok=True)
